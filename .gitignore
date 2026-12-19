@@ -1,0 +1,21 @@
+# Dados reais e credenciais nunca vão para o GitHub
+Data/
+MeusDados/
+Credentials/
+
+# Power BI e bancos locais (não usados neste projeto, por segurança)
+*.pbix
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Arquivos temporários do Excel
+~$*.xlsx
+.~lock.*
+
+# Relatório original da faculdade e documentos da participante real (contêm dados pessoais)
+*.pdf
+*.docx
