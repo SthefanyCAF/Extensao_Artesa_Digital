@@ -87,3 +87,45 @@ Arquivos: [`plano_da_capacitacao.md`](./03-Capacitacao/plano_da_capacitacao.md),
 Sessão de análise para identificar os produtos mais lucrativos, os materiais que mais pesam no custo e simular ajustes de preço. Suporte pós-implementação por tempo determinado, com lista de autonomia.
 Arquivos: [`roteiro_da_sessao_de_analise.md`](./04-Analise_Acompanhamento/roteiro_da_sessao_de_analise.md), [`analise_produtos_e_custos.md`](./04-Analise_Acompanhamento/analise_produtos_e_custos.md) e [`plano_de_suporte_pos_implementacao.md`](./04-Analise_Acompanhamento/plano_de_suporte_pos_implementacao.md).
 
+## Estrutura deste capítulo
+
+```text
+01-Projeto_IV_Excel/
+├── README.md
+├── 01-Diagnostico/                  # Etapa 1: entrevista, fluxo antes/depois, escopo
+├── 02-Desenvolvimento/              # Etapa 2: estrutura da planilha e Controle_Artesa.xlsx
+├── 03-Capacitacao/                  # Etapa 3: plano das sessões, guia rápido, prática orientada
+├── 04-Analise_Acompanhamento/       # Etapa 4: sessão de análise, análise de custos, suporte
+├── Dados_Ficticios/                 # Dados brutos, referência, prática, acompanhamento e gabarito
+├── Docs/                            # Passo a passo da planilha, limite do MEI e imagens
+├── Src/gerar_dados_brutos.py        # Gerador de dados reprodutível, com trava do limite do MEI
+├── Src/construir_planilha.py        # Gerador da planilha de referência (12 versões)
+└── Tests/                           # Testes dos dados, testes da planilha e conferidor
+```
+
+## Como reproduzir
+
+Requisitos: Python 3.9 ou superior (testado no 3.12) e Excel (o passo a passo usa as funções em português). Para o conferidor: `pip install openpyxl`.
+
+```powershell
+# (na pasta 01-Projeto_IV_Excel)
+# 1) Gerar os dados fictícios (e o gabarito)
+python Src/gerar_dados_brutos.py
+# Esperado: caderno: vendas=281 (pedidos=217) compras=100 despesas=71
+#           receita jan-ago: R$ 23068.80 | jan-set: R$ 25458.10 | projeção do ano: R$ 33944.13 (41.9% do limite do MEI)
+
+# 2) Rodar os testes
+python -m unittest discover -s Tests -v
+# Esperado: Ran 28 tests ... OK  (sem o openpyxl, 10 testes são ignorados)
+
+# 3) Conferir a planilha pronta (ou a sua, montada à mão com Docs/COMO_CONSTRUIR_A_PLANILHA.md)
+python Tests/conferir_planilha.py 02-Desenvolvimento/Controle_Artesa.xlsx --etapa migracao
+# Esperado: Etapa 'migracao': 191 conferências corretas, 0 divergências.
+python Tests/conferir_planilha.py 02-Desenvolvimento/Controle_Artesa.xlsx --etapa acompanhamento
+# Esperado: Etapa 'acompanhamento': 199 conferências corretas, 0 divergências.
+```
+
+Para gerar a planilha de referência de novo: `python Src/construir_planilha.py --versao 12 --saida 02-Desenvolvimento/Controle_Artesa.xlsx` (abra no Excel e salve antes de conferir).
+
+Os valores exatos da semente 42 foram calibrados no Python 3.12. O que foi testado e como: os dados, o gabarito, a estrutura da planilha, as fórmulas de limpeza e os cálculos das abas foram testados por programa (LibreOffice); nomes de menus do Excel e a leitura de números com vírgula decimal não foram testados no Excel.
+
