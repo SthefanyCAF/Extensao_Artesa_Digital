@@ -48,3 +48,24 @@ O projeto trata isso de três formas:
 
 Regras, valores do DAS, fontes e datas de consulta: [`Docs/LIMITE_MEI.md`](./Docs/LIMITE_MEI.md). *Este material não substitui orientação contábil.*
 
+## Dados fictícios (brutos, de referência e gabarito)
+
+Os dados ficam em [`Dados_Ficticios/`](./Dados_Ficticios) (a pasta não se chama `Data/` de propósito: são dados pequenos e fictícios, pensados para ser públicos). O **caderno** (janeiro a agosto) é **bagunçado como o de verdade**:
+
+- datas às vezes sem o ano (`05/03`), que o Excel completa com o ano errado se você não tomar cuidado;
+- o mesmo produto escrito de várias formas (`bolsinha crochê`, `Bolsa pequena`);
+- valores como `89,90`, `R$ 89,90` e `89,9`; quantidade vazia significando 1;
+- formas de pagamento escritas de vários jeitos (`pix`, `din`, `cartão`);
+- fiado com observação (`recebido 20/03` ou `em aberto`);
+- **4 erros de digitação** que nenhuma tabela resolve, só uma pessoa.
+
+| Pasta | Conteúdo |
+|---|---|
+| `Raw/` | Caderno de vendas (281 linhas, 217 pedidos), compras (100) e despesas (71) |
+| `Referencia/` | Cadastros limpos e tabelas de-para (descrição do caderno → código) |
+| `Pratica/` | Dados de treino da capacitação (8 vendas, 4 compras) |
+| `Acompanhamento/` | Setembro já com códigos e os recebimentos de fiado |
+| `Gabarito/` | Números esperados (`ESPERADO.md` para ler, `esperado.json` para o conferidor) |
+
+A base é **reprodutível**: `python Src/gerar_dados_brutos.py` gera sempre os mesmos arquivos (semente 42). Descrição completa das colunas: [`Dados_Ficticios/LEIA-ME.md`](./Dados_Ficticios/LEIA-ME.md).
+
