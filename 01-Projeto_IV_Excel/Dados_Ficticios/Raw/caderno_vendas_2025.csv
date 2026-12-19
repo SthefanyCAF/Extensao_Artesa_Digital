@@ -1,0 +1,282 @@
+﻿pedido;data;cliente;descricao;qtd;valor;pagamento;obs
+1;04/01/2025;Marcos;jogo porta copo;1;34,90;cartão créd;
+2;04/01/2025;Carla;tapete barbante;1;119,90;din;
+3;04/01/2025;Elaine;porta copos;;34,90;CARTÃO;
+4;04/01/2025;Marina;bolsa pequena;;R$ 89,90;pix;
+4;04/01/2025;Marina;jogo de porta-copos;2;69,80;pix;
+5;12/01/2025;Karina;jogo de porta-copos;;R$ 34,90;pix;
+6;13/01/2025;Daniela;bolsa croche peq;1;89,9;pix;
+7;14/01/2025;Flávia;chaveiro;;14,9;dinheiro vivo;
+7;14/01/2025;Flávia;sousplat de crochê;3;74,70;Dinheiro;
+8;15/01/2025;Débora;manta de bebê;;189,90;Pix;
+9;16/01/2025;Eduarda;chaveiro;2;29,8;pix;
+10;17/01/2025;Lucas;porta-vaso macramê;1;44,9;pix;
+10;17/01/2025;Lucas;painel macramê;;79,90;Pix;
+11;18/01/2025;;sousplat croche;6;149,40;fiado;recebido 13/02
+12;18/01/2025;Vanessa;porta-copos (jogo);;34,90;pix;
+13;18/01/2025;Simone;sousplat croche;6;149,40;pix;
+13;18/01/2025;Simone;chaveiro croche;1;14,90;pix;
+14;18/01/2025;Natália;porta-vaso macramê;;R$ 44,90;Cartao;
+14;18/01/2025;Natália;chaveiro croche;2;29,8;Cartão;
+15;18/01/2025;Joana;coelho amigurumi;2;109,80;din;
+15;18/01;Joana;jogo de porta-copos;2;R$ 69,80;Dinheiro vivo;
+16;18/01/2025;Ana;chaveiro croche;1;14,90;Pix;
+17;25/01/2025;;coelho amigurumi;2;109,80;pix;
+18;25/01;Daniela;gorro de crochê;2;99,80;pix;
+19;01/02;Ana;kit lembrancinha;;R$ 119,00;pix;
+19;01/02/2025;Ana;tapete de barbante redondo;;R$ 119,90;pix;
+20;01/02/2025;Renata;porta-vaso macramê;;44,90;dinheiro vivo;
+20;01/02/2025;Renata;jogo porta copo;1;R$ 34,90;dinheiro;
+21;01/02/2025;Michele;porta copos;1;R$ 34,90;din;
+22;03/02/2025;Paula;chaveiro;3;44,70;pix;
+22;03/02/2025;Paula;bolsa pequena;2;179,80;pix;
+23;06/02/2025;Felipe;painel macramê;;R$ 79,90;pix;
+24;07/02/2025;;chaveiro croche;2;29,80;pix;
+25;10/02;;lembrancinha kit;1;119,0;PIX;
+26;10/02/2025;Rafael;gorro de crochê;;R$ 49,90;pix;
+27;12/02/2025;Renata;sousplat;6;149,40;pix;
+28;15/02/2025;Sabrina;urso amigurumi;1;59,90;Fiad;recebido 27/02
+29;15/02/2025;Ana;lembrancinha kit;1;119,00;pix;
+30;15/02/2025;Heloísa;porta copos;;34,90;cartao;
+31;15/02/2025;Natália;painel macramê;1;79,90;dinheiro vivo;
+32;16/02/2025;Patrícia;gorro de crochê;;49,90;fiad;recebido 20/03
+32;16/02;Patrícia;porta-vaso macramê;2;89,80;fiado;recebido 20/03
+33;16/02/2025;;painel macramê;;79,90;pix;
+34;18/02/2025;Olívia;painel de macramê;1;79,90;pix;
+35;21/02/2025;;porta-copos (jogo);;34,9;pix;
+35;21/02/2025;;chaveiro;;14,90;Pix;
+36;21/02/2025;Aline;gorrinho;2;R$ 99,80;fiado;recebido 06/03
+37;23/02/2025;João;amigurumi coelho;;R$ 54,90;fiado;recebido 21/03
+38;24/02/2025;Giovana;painel macramê;;R$ 79,90;Pix;
+39;26/02/2025;Flávia;bolsa croche peq;1;R$ 89,90;pix;
+40;27/02/2025;Natália;porta vaso macramê;;44,90;DINHEIRO VIVO;
+41;01/03/2025;Marina;bolsa de crochê pequena;;89,90;pix;
+42;01/03/2025;Gustavo;porta vaso;;R$ 44,90;pix;
+43;01/03/2025;;lembrancinha kit;1;119,0;Dinheiro vivo;
+44;03/03;Talita;cesto organizador;;64,90;dinheiro vivo;
+45;04/03/2025;Felipe;lembrancinha kit;1;119,0;pix;
+45;04/03/2025;Felipe;coelhinho;;R$ 54,90;pix;
+46;06/03/2025;Michele;porta-copo jogo;2;R$ 69,80;pix;
+47;06/03/2025;Simone;sousplat;5;R$ 124,50;dinheiro vivo;
+48;13/03/2025;Carlos;bolsinha crochê;1;89,9;fiado;recebido 15/04
+49;14/03/2025;;amigurumi coelho;2;109,80;PIX;
+50;15/03/2025;Beatriz;chaveiro;;R$ 14,90;dinheiro;
+50;15/03/2025;Beatriz;porta vaso;;44,9;din;
+51;15/03/2025;;sousplat;4;99,6;pix;
+52;16/03/2025;Giovana;bolsa croche grande;2;279,8;cartão;
+53;17/03/2025;;sousplat croche;2;49,8;pix;
+54;17/03/2025;Débora;chaveiro;3;44,70;Dinheiro;
+55;20/03;Elaine;porta vaso;2;89,80;dinheiro vivo;
+56;22/03;;tapete barbante;;R$ 119,90;pix;
+56;22/03;;urso amigurumi;;59,90;pix;
+57;22/03/2025;Gabriela;amigurumi urso;;59,90;pix;
+58;25/03/2025;Luana;cesto organizador de barbante;;R$ 64,90;pix;
+59;26/03;Kelly;painel macramê;1;79,90;pix;
+60;31/03/2025;Raquel;bolsa croche grande;;139,90;DINHEIRO;
+60;31/03/2025;Raquel;porta vaso macramê;1;R$ 44,90;din;
+61;01/04/2025;;amigurumi urso;;59,90;pix;
+62;03/04;Sabrina;porta copos;1;R$ 34,90;Pix;
+63;04/04/2025;Sabrina;manta bebe;;189,90;pix;
+63;04/04;Sabrina;chaveiro croche;;14,9;pix;
+64;04/04/2025;Rafael;porta-copos (jogo);;34,90;pix;
+65;05/04;;chaveiro;2;29,80;PIX;
+65;05/04/2025;;lembrancinha kit;1;R$ 119,00;pix;
+66;05/04;Vanessa;jogo porta copo;;R$ 34,90;pix;
+67;05/04/2025;Felipe;chaveiro;2;R$ 29,80;cartão;
+68;05/04/2025;;chaveiro de crochê;3;44,7;din;
+69;05/04/2025;Gabriela;porta copos;1;34,9;pix;
+69;05/04/2025;Gabriela;amigurumi urso;;R$ 59,90;pix;
+70;05/04/2025;;chaveiro croche;3;44,7;dinheiro vivo;
+71;09/04/2025;;kit lembrancinha;;119,00;Pix;
+72;14/04/2025;Tatiana;chaveiro;2;29,8;Dinheiro;
+73;16/04/2025;;urso amigurumi;;59,90;Fiado;recebido 19/05
+74;18/04/2025;Larissa;porta vaso;1;R$ 44,90;pix;
+75;18/04;Michele;chaveiro croche;2;R$ 29,80;fiado;recebido 05/05
+75;18/04/2025;Michele;coelhinho;;54,90;FIADO;recebido 05/05
+76;19/04/2025;;cesto organizador;;R$ 64,90;Pix;
+77;19/04;Daniela;amigurumi coelho;1;54,90;Dinheiro;
+78;19/04/2025;;gorro de crochê;1;R$ 49,90;din;
+79;21/04/2025;;painel macramê;2;R$ 159,80;fiado;recebido 01/05
+80;21/04/2025;Rafael;tapete barbante;1;119,9;PIX;
+81;25/04;;gorro de crochê;;49,90;pix;
+81;25/04/2025;;amigurumi urso;;R$ 59,90;Pix;
+82;25/04/2025;Diego;chaveiro croche;3;R$ 44,70;pix;
+82;25/04/2025;Diego;sousplat;5;124,50;pix;
+83;26/04/2025;;painel macramê;;79,90;cartão déb;
+84;27/04/2025;Henrique;chaveiro;3;44,70;pix;
+84;27/04/2025;Henrique;bolsa pequena;;89,9;Pix;
+85;27/04;;bolsinha crochê;1;R$ 89,90;cartão;
+85;27/04/2025;;sousplat de crochê;3;74,70;cartão déb;
+86;28/04/2025;;porta vaso macramê;;44,90;fiado;recebido 25/05
+87;29/04/2025;;gorro;1;49,9;dinheiro;
+88;01/05/2025;Beatriz;gorro;;49,90;pix;
+89;01/05/2025;Larissa;bolsa grande;;139,90;Pix;
+90;02/05/2025;Renata;cesto barbante;;R$ 64,90;PIX;
+91;03/05;Carla;manta bebe;;189,9;dinheiro;
+92;03/05/2025;Lucas;manta bebê;1;189,90;cartão déb;
+92;03/05/2025;Lucas;gorro;1;49,90;cartão;
+93;03/05/2025;Olívia;coelho amigurumi;1;54,9;Dinheiro;
+94;03/05;João;sousplat de crochê;2;R$ 49,80;cartão déb;
+95;03/05;Vanessa;bolça pequena;1;89,90;pix;
+95;03/05/2025;Vanessa;chaveiro croche;2;29,80;pix;
+96;03/05;;gorrinho;1;49,90;cartão déb;
+96;03/05/2025;;urso amigurumi;;59,90;cartao;
+97;03/05/2025;Tatiana;ursinho;;59,90;Cartao;
+97;03/05/2025;Tatiana;bolsa de crochê grande;1;139,90;cartão;
+98;03/05/2025;Flávia;gorrinho;;R$ 49,90;DIN;
+98;03/05/2025;Flávia;urso amigurumi;2;R$ 119,80;dinheiro;
+99;03/05/2025;Lucas;jogo porta copo;;34,9;pix;
+99;03/05/2025;Lucas;chaveiro;2;29,80;pix;
+100;03/05/2025;;painel macramê;1;R$ 79,90;CARTÃO;
+100;03/05;;gorro de crochê;2;R$ 99,80;cartao;
+101;05/05/2025;Vanessa;bolsa grande;1;R$ 139,90;dinheiro;
+101;05/05;Vanessa;jogo porta copo;1;R$ 34,90;dinheiro vivo;
+102;06/05;Michele;manta bebê;;R$ 189,90;pix;
+103;06/05/2025;;manta bebe;;R$ 189,90;fiad;recebido 02/06
+104;09/05;Eduardo;bolsa pequena;;R$ 89,90;pix;
+104;09/05/2025;Eduardo;coelhinho;;R$ 54,90;pix;
+105;09/05/2025;Diego;gorro;;49,9;pix;
+106;11/05;;sousplat croche;2;49,80;Pix;
+107;12/05/2025;;chaveiro croche;;14,9;din;
+108;12/05;Paula;chaveiro croche;1;R$ 14,90;fiado;recebido 20/05
+109;13/05/2025;Beatriz;chaveiro de crochê;2;29,80;pix;
+110;14/05/2025;;porta-vaso macramê;;44,90;dinheiro vivo;
+111;14/05/2025;Tatiana;porta vaso macramê;2;89,8;din;
+112;15/05/2025;Olívia;gorro;;49,90;dinheiro vivo;
+113;15/05/2025;Renata;sousplat;5;124,5;pix;
+114;15/05/2025;;kit lembrancinha;;119,0;pix;
+115;16/05/2025;;cesto organizador;1;64,90;fiado;em aberto
+116;17/05;Helena;porta vaso;;44,90;pix;
+116;17/05/2025;Helena;gorrinho;;49,90;pix;
+117;17/05/2025;;gorro de crochê;;49,90;pix;
+117;17/05/2025;;porta copos;;R$ 34,90;pix;
+118;17/05/2025;;porta-vaso macramê;1;44,90;din;
+118;17/05/2025;;amigurumi coelho;1;54,90;din;
+119;17/05/2025;;urso amigurumi;;59,90;din;
+120;17/05/2025;Fernanda;sousplat de crochê;2;49,80;pix;
+120;17/05/2025;Fernanda;gorro de crochê;;49,9;pix;
+121;18/05/2025;Sabrina;chaveiro croche;2;29,80;Pix;
+122;19/05/2025;Camila;manta de bebê;2;379,8;fiado;recebido 19/06
+123;22/05/2025;Rafael;macramê painel;;R$ 79,90;pix;
+124;23/05;;chaveiro de crochê;2;29,80;din;
+125;23/05/2025;;amigurumi urso;1;59,90;Pix;
+126;24/05/2025;Patrícia;chaveiro croche;1;R$ 14,90;pix;
+127;28/05/2025;Carla;manta bebe;;R$ 189,90;pix;
+128;31/05;Gustavo;gorrinho;1;49,90;pix;
+129;01/06/2025;Gustavo;chaveiro;2;29,80;pix;
+130;04/06;Daniela;urso amigurumi;;59,90;fiado;recebido 13/06
+131;06/06/2025;Carlos;coelhinho;;54,9;PIX;
+132;06/06/2025;Bruna;sousplat croche;2;R$ 49,80;Pix;
+132;06/06/2025;Bruna;cesto barbante;1;64,9;pix;
+133;07/06/2025;Gustavo;bolsa grande;2;279,8;din;
+134;07/06/2025;Juliana;porta-vaso macramê;1;44,90;pix;
+135;07/06/2025;Marcos;sousplat;2;49,80;pix;
+136;07/06/2025;Bruna;cesto organizador;;R$ 64,90;pix;
+136;07/06/2025;Bruna;gorrinho;;49,90;pix;
+137;12/06;;sousplat de crochê;2;49,80;pix;
+138;13/06/2025;Felipe;chaveiro de crochê;1;14,90;pix;
+139;14/06/2025;Patrícia;tapete barbant;;119,90;pix;
+139;14/06/2025;Patrícia;gorrinho;1;49,90;pix;
+140;14/06/2025;Marina;manta de bebê;1;189,90;pix;
+141;14/06;Raquel;sousplat;3;R$ 74,70;cartão déb;
+142;15/06/2025;Gabriela;macramê painel;2;159,80;fiado;recebido 26/06
+142;15/06/2025;Gabriela;sousplat;3;74,70;fiad;recebido 26/06
+143;16/06/2025;Débora;manta de bebê;;189,90;fiad;recebido 19/07
+144;16/06/2025;;gorrinho;;R$ 49,90;cartao;
+145;16/06/2025;Felipe;sousplat croche;4;99,60;Pix;
+146;17/06/2025;Patrícia;bolsa croche grande;;139,90;pix;
+147;18/06/2025;Patrícia;urso amigurumi;;59,9;dinheiro vivo;
+147;18/06;Patrícia;bolsinha crochê;;R$ 89,90;dinheiro vivo;
+148;20/06/2025;;bolsa grande;1;R$ 139,90;cartão;
+148;20/06/2025;;chaveiro de crochê;3;44,70;cartão créd;
+149;20/06/2025;Gustavo;porta vaso macramê;1;44,90;pix;
+150;20/06;Henrique;gorrinho;;49,90;Dinheiro;
+151;21/06;;manta de bebê;;189,90;Pix;
+152;21/06/2025;Marina;gorro;2;99,80;din;
+153;21/06/2025;;chaveiro de crochê;2;29,80;Cartão déb;
+153;21/06/2025;;coelho amigurumi;;54,90;cartão déb;
+154;21/06/2025;Michele;gorro;1;R$ 49,90;PIX;
+155;24/06;;coelhinho;1;54,90;pix;
+156;27/06/2025;Felipe;amigurumi ursso;1;59,90;PIX;
+156;27/06;Felipe;manta bebê;2;R$ 379,80;pix;
+157;28/06/2025;Joana;bolsa croche grande;;139,90;pix;
+158;28/06/2025;Lucas;chaveiro croche;2;29,80;pix;
+159;30/06/2025;;macramê painel;1;79,90;cartão;
+159;30/06/2025;;chaveiro croche;2;29,80;cartao;
+160;02/07/2025;Marina;gorro de crochê;;R$ 49,90;fiado;recebido 23/07
+161;03/07/2025;Tatiana;gorro;;49,90;cartão créd;
+161;03/07;Tatiana;porta vaso;;44,90;cartão créd;
+162;03/07/2025;;sousplat;5;124,50;pix;
+163;03/07;Talita;gorro de crochê;2;99,80;din;
+164;05/07/2025;;painel de macramê;;79,90;Din;
+165;05/07/2025;Diego;manta bebê;1;R$ 189,90;cartao;
+166;11/07/2025;Tatiana;urso amigurumi;;59,90;Pix;
+166;11/07/2025;Tatiana;cesto organizador;;64,9;pix;
+167;13/07;Eduardo;manta de bebê;2;379,80;PIX;
+168;14/07/2025;;tapete barbante;2;239,80;pix;
+169;17/07/2025;Marcos;chaveiro de crochê;2;29,8;pix;
+170;19/07/2025;;chaveiro;;14,90;pix;
+171;19/07/2025;Felipe;manta bebê;;189,90;cartão déb;
+172;19/07/2025;Marina;macramê painel;1;79,9;pix;
+172;19/07/2025;Marina;chaveiro de crochê;2;29,80;pix;
+173;19/07/2025;Kelly;jogo porta copo;2;69,80;dinheiro;
+173;19/07/2025;Kelly;chaveiro;2;R$ 29,80;dinheiro;
+174;19/07;Lucas;painel de macramê;;R$ 79,90;pix;
+175;19/07/2025;Débora;chaveiro;3;44,7;pix;
+175;19/07/2025;Débora;amigurumi coelho;;R$ 54,90;pix;
+176;23/07/2025;Felipe;manta de bebê;1;R$ 189,90;cartao;
+177;24/07/2025;Paula;bolsa croche peq;1;89,90;pix;
+178;24/07/2025;;coelhinho;;54,9;pix;
+178;24/07/2025;;chaveiro;2;29,80;pix;
+179;25/07/2025;Luana;chaveiro de crochê;2;29,80;Dinheiro vivo;
+179;25/07;Luana;lembrancinha kit;;119,00;dinheiro;
+180;28/07/2025;Diego;macramê painel;;R$ 79,90;Cartão déb;
+181;28/07;Patrícia;manta bebe;2;379,80;Pix;
+182;28/07/2025;Giovana;tapete redondo;1;119,90;Dinheiro;
+183;30/07/2025;Larissa;painel de macramê;1;79,90;dinheiro;
+184;30/07/2025;Marcos;chaveiro croche;1;R$ 14,90;pix;
+185;31/07/2025;Michele;coelhinho;;54,90;pix;
+186;31/07/2025;Flávia;manta bebê;;189,9;pix;
+186;31/07/2025;Flávia;gorro de crochê;1;49,90;Pix;
+187;31/07/2025;;jogo porta copo;;R$ 34,90;fiad;recebido 29/08
+188;02/08/2025;Luana;gorrinho;2;99,80;dinheiro vivo;
+189;02/08/2025;Giovana;gorro de crochê;;R$ 49,90;Dinheiro vivo;
+190;02/08/2025;Tatiana;tapete de barbante redondo;1;R$ 119,90;pix;
+191;05/08/2025;Larissa;bolsa de crochê pequena;1;89,90;fiad;recebido 21/08
+191;05/08/2025;Larissa;gorrinho;1;49,90;fiad;recebido 21/08
+192;05/08/2025;;urso amigurumi;;R$ 59,90;fiado;recebido 26/08
+192;05/08/2025;;manta bebê;;R$ 189,90;fiad;recebido 26/08
+193;05/08/2025;Kelly;cesto barbante;2;129,80;pix;
+194;07/08/2025;Heloísa;sousplat de crochê;2;49,80;pix;
+195;11/08/2025;Ana;amigurumi coelho;;54,90;dinheiro vivo;
+196;11/08/2025;;gorrinho;;49,9;cartão déb;
+197;12/08/2025;;chaveiro de crochê;3;R$ 44,70;fiad;em aberto
+197;12/08/2025;;painel macramê;1;79,90;fiad;em aberto
+198;12/08/2025;;lembrancinha kit;1;R$ 119,00;Pix;
+199;13/08/2025;Daniela;gorrinho;;49,90;pix;
+199;13/08/2025;Daniela;sousplat de crochê;3;R$ 74,70;pix;
+200;16/08/2025;Vanessa;chaveiro croche;3;44,70;Pix;
+200;16/08/2025;Vanessa;gorro;1;49,90;pix;
+201;16/08/2025;Simone;manta de bebê;;R$ 189,90;din;
+201;16/08/2025;Simone;bolsa grande;2;279,80;dinheiro;
+202;16/08/2025;Henrique;amigurumi coelho;;54,9;pix;
+202;16/08/2025;Henrique;gorrinho;;49,90;pix;
+203;16/08;;gorro de crochê;;R$ 49,90;pix;
+203;16/08/2025;;sousplat croche;2;49,80;pix;
+204;16/08/2025;Raquel;manta bebê;1;R$ 189,90;cartão créd;
+205;16/08/2025;Simone;coelho amigurumi;;R$ 54,90;dinheiro vivo;
+206;19/08/2025;Felipe;gorro;1;R$ 49,90;din;
+206;19/08;Felipe;bolsa croche peq;2;179,80;dinheiro vivo;
+207;19/08/2025;Olívia;lembrancinha kit;;119,00;pix;
+208;20/08/2025;Aline;gorrinho;1;49,90;Pix;
+209;22/08;Larissa;chaveiro croche;2;R$ 29,80;Pix;
+210;23/08/2025;Marcos;sousplat de crochê;5;R$ 124,50;pix;
+211;25/08/2025;Daniela;manta de bebê;;R$ 189,90;pix;
+212;27/08/2025;;porta copos;;34,90;FIADO;em aberto
+212;27/08/2025;;coelhinho;1;54,90;fiado;em aberto
+213;27/08/2025;Natália;gorro de crochê;1;49,90;pix;
+214;28/08/2025;Luana;cesto barbante;1;R$ 64,90;pix;
+214;28/08/2025;Luana;tapete redondo;;119,90;Pix;
+215;29/08/2025;Débora;chaveiro;;14,90;Cartao;
+216;30/08/2025;;bolsa croche grande;1;139,90;Pix;
+217;31/08/2025;;porta vaso macramê;;R$ 44,90;pix;
