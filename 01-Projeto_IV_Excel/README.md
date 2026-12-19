@@ -69,3 +69,21 @@ Os dados ficam em [`Dados_Ficticios/`](./Dados_Ficticios) (a pasta não se chama
 
 A base é **reprodutível**: `python Src/gerar_dados_brutos.py` gera sempre os mesmos arquivos (semente 42). Descrição completa das colunas: [`Dados_Ficticios/LEIA-ME.md`](./Dados_Ficticios/LEIA-ME.md).
 
+## As etapas em detalhe
+
+### 1. Diagnóstico e planejamento
+Entrevista inicial para entender o fluxo de trabalho: produtos, controle de estoque e finanças, dificuldades. Observação do caderno com uma lista de verificação (datas, nomes, fiado, despesas misturadas). Definição do escopo: uma planilha de estoque e outra de finanças básicas, juntas num arquivo.
+Arquivos: [`roteiro_de_entrevista.md`](./01-Diagnostico/roteiro_de_entrevista.md), [`fluxo_atual_antes.md`](./01-Diagnostico/fluxo_atual_antes.md) (antes e depois em Mermaid) e [`escopo_do_projeto.md`](./01-Diagnostico/escopo_do_projeto.md).
+
+### 2. Desenvolvimento e personalização
+Modelos de planilha com nomes de colunas e abas que fazem sentido no dia a dia dela ("Entrada de Materiais", "Vendas"). Fórmulas básicas: `SOMASE`/`SOMASES` para totalizar e `PROCV` para buscar preços automaticamente. Formatação condicional que alerta quando o estoque de um material está baixo, e semáforo para o limite do MEI. Migração do caderno com tabelas de-para e fórmulas de limpeza.
+Arquivos: a planilha pronta [`Controle_Artesa.xlsx`](./02-Desenvolvimento/Controle_Artesa.xlsx) (gerada por [`Src/construir_planilha.py`](./Src/construir_planilha.py) em 12 versões), [`02-Desenvolvimento/README.md`](./02-Desenvolvimento/README.md) (estrutura das abas e versões) e [`Docs/COMO_CONSTRUIR_A_PLANILHA.md`](./Docs/COMO_CONSTRUIR_A_PLANILHA.md) (passo a passo à mão, com conferências).
+
+### 3. Capacitação e treinamento
+Sessões de treinamento com **prática orientada**: ela registra vendas e entradas de estoque fictícias para se familiarizar. Ao final, recebe um **guia rápido** com o passo a passo.
+Arquivos: [`plano_da_capacitacao.md`](./03-Capacitacao/plano_da_capacitacao.md), [`guia_rapido.md`](./03-Capacitacao/guia_rapido.md) e [`pratica_orientada.md`](./03-Capacitacao/pratica_orientada.md).
+
+### 4. Análise e acompanhamento
+Sessão de análise para identificar os produtos mais lucrativos, os materiais que mais pesam no custo e simular ajustes de preço. Suporte pós-implementação por tempo determinado, com lista de autonomia.
+Arquivos: [`roteiro_da_sessao_de_analise.md`](./04-Analise_Acompanhamento/roteiro_da_sessao_de_analise.md), [`analise_produtos_e_custos.md`](./04-Analise_Acompanhamento/analise_produtos_e_custos.md) e [`plano_de_suporte_pos_implementacao.md`](./04-Analise_Acompanhamento/plano_de_suporte_pos_implementacao.md).
+
