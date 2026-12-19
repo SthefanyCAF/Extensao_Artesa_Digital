@@ -36,3 +36,15 @@ Este é o **Projeto de Extensão IV** de uma série de projetos com a mesma arte
 | 3. Capacitação e treinamento | 6 h | Sessões com prática orientada e entrega do guia rápido | [`03-Capacitacao/`](./03-Capacitacao) |
 | 4. Análise e acompanhamento | 4 h | Sessão de análise e suporte pós-implementação | [`04-Analise_Acompanhamento/`](./04-Analise_Acompanhamento) |
 
+## Uma preocupação extra: o limite do MEI
+
+O MEI só pode **faturar até R$ 81.000,00 por ano** (limite em 2025 e 2026; uma lei aprovada em outubro de 2026 sobe o teto para R$ 110 mil em 2027 e R$ 140 mil em 2028). Esse limite conta a **receita bruta**, isto é, tudo o que foi vendido, antes de descontar material e despesas. Quem só olha "o que sobrou" pode passar do teto sem perceber.
+
+O projeto trata isso de três formas:
+
+1. **Dados fictícios sempre abaixo do limite.** O gerador tem uma trava que se recusa a produzir uma base acima de R$ 81.000,00 por ano, com algum mês acima de R$ 6.750,00 ou com projeção anual acima de 70% do limite. Há testes automáticos.
+2. **Aba `Limite_MEI` na planilha**, com acumulado do ano, percentual usado, semáforo (OK, cuidado, atenção, acima do limite) e projeção.
+3. **Regra ética:** a aba serve para acompanhar e planejar, **nunca para deixar de registrar vendas**. Se a projeção se aproximar do limite, a orientação é procurar o Sebrae ou um contador.
+
+Regras, valores do DAS, fontes e datas de consulta: [`Docs/LIMITE_MEI.md`](./Docs/LIMITE_MEI.md). *Este material não substitui orientação contábil.*
+
