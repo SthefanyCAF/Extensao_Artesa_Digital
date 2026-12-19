@@ -1,0 +1,9 @@
+﻿pedido_treino;data;codigo_produto;qtd;forma_pagamento;situacao
+1;22/08/2025;P07;3;pix;pago
+1;22/08/2025;P03;2;pix;pago
+2;22/08/2025;P01;1;dinheiro;pago
+3;23/08/2025;P05;1;fiado;pendente
+4;25/08/2025;P13;2;pix;pago
+4;25/08/2025;P04;1;pix;pago
+5;26/08/2025;P10;1;cartao;pago
+6;27/08/2025;P07;5;dinheiro;pago
