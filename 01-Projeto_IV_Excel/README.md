@@ -200,3 +200,36 @@ Imagens geradas **a partir da planilha de referência** e da **saída real do co
 
 ![Aba Analise](./Docs/imagens/planilha_analise.png)
 
+## O que aprendi
+
+- **Entregar uma ferramenta não basta.** O valor do projeto está na **transferência de conhecimento**: ensinar a usar, a ler os dados e a decidir. Uma planilha perfeita que ninguém usa não resolve nada.
+- **Personalizar a linguagem ajuda a adoção.** Abas como "Entrada de Materiais" e "Vendas", e mensagens como "COMPRAR", fazem a planilha parecer do negócio dela, não de um programador.
+- **Recursos visuais comunicam mais que explicações.** A formatação condicional (estoque baixo em vermelho, semáforo do limite) mostra o que fazer sem ninguém precisar interpretar números.
+- **O acompanhamento consolida o aprendizado.** É nele que aparecem os pequenos detalhes e os ajustes.
+- **Dados mostram o que a intuição não vê.** Ver que vender muito não é o mesmo que lucrar muito (e quanto rende cada hora de trabalho) muda conversas sobre preço.
+- **Dados reais são bagunçados.** O caderno tem datas incompletas, nomes diferentes para o mesmo produto e erros de digitação. Aprendi a padronizar com tabelas de-para, a medir o que sobra (e que só a pessoa resolve) e a separar **dado bruto, dado limpo e gabarito**.
+- **Conferir com números esperados evita confiar às cegas.** Os testes automáticos e o conferidor da planilha apontam o que não bate.
+- **Conhecer as regras do cliente faz parte do projeto.** O limite do MEI conta receita bruta, não lucro. Planejei para que os dados nunca passem do teto e usei a aba de controle para acompanhar, nunca para esconder vendas.
+- **Honestidade sobre os dados.** Deixar claro que os dados são fictícios e o que cada número significa é parte do rigor do trabalho.
+
+## Próximos passos
+
+- Continuar a série: precificação estratégica e canais digitais (Projeto V) e banco de dados com painel no Power BI (Projeto VI), que resolvem os limites do Excel.
+- Registrar o recebimento por **data** (caixa real) e acrescentar o **lucro por hora** na aba `Produtos`.
+- Incluir inventário físico periódico para comparar com o estoque teórico.
+- Atualizar o limite na aba `Limite_MEI` para os novos tetos (R$ 110 mil em 2027 e R$ 140 mil em 2028, conforme a Lei Complementar 238/2026).
+- Testar o passo a passo em um Excel em português e em inglês e registrar as diferenças.
+
+## Tecnologias
+
+Microsoft Excel (PROCV, SOMASE, SOMASES, SEERRO, formatação condicional, validação de dados, proteção de planilha), Python 3 (biblioteca padrão), openpyxl (conferidor), CSV, Mermaid e Git/GitHub.
+
+## Referências
+Veja [`Docs/LIMITE_MEI.md`](./Docs/LIMITE_MEI.md) para as fontes sobre o MEI (Ministério do Empreendedorismo, Agência Senado, Sebrae e outras).
+
+## Autora
+
+Feito por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
+
+- LinkedIn: https://www.linkedin.com/in/sthefanycaf/
+- GitHub: https://github.com/SthefanyCAF
