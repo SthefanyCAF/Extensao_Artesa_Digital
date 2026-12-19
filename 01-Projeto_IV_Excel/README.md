@@ -14,3 +14,25 @@ Muitas microempreendedoras controlam vendas, estoque e dinheiro no caderno ou de
 
 O projeto segue **quatro etapas**: diagnóstico, desenvolvimento, capacitação e análise com acompanhamento. O resultado é uma planilha (`Controle_Artesa.xlsx`) com cadastros, vendas, compras, despesas, estoque com alerta, custo por produto, resumo financeiro mensal e controle do limite do MEI, além de um guia rápido, uma sessão de análise e um plano de suporte.
 
+## Contexto e objetivos
+
+**Público-alvo:** uma artesã microempreendedora individual (MEI), adulta, com renda modesta e pouca experiência com planilhas. **Participantes:** uma pessoa. **Ação:** 21/08/2025 a 04/09/2025, cerca de 20 horas (segunda a sexta, duas horas por dia).
+
+Este é o **Projeto de Extensão IV** de uma série de projetos com a mesma artesã: depois dele vieram a precificação estratégica, o catálogo digital e as redes sociais (Projeto V) e um banco de dados com painel (Projeto VI). A planilha aqui é a base de tudo.
+
+### Objetivos
+1. Digitalizar o controle de estoque e das finanças (do caderno para a planilha).
+2. Reduzir erros e o tempo gasto com contas.
+3. Capacitar a artesã a usar e atualizar a planilha sozinha.
+4. Ajudar a decidir com dados: produtos mais lucrativos, materiais mais caros e ajuste de preços.
+5. *(Acréscimo deste portfólio)* Acompanhar o limite anual do MEI.
+
+### As quatro etapas
+
+| Etapa | Horas | O que acontece | Pasta |
+|---|---|---|---|
+| 1. Diagnóstico e planejamento | 4 h | Entrevista, observação do caderno e definição do escopo | [`01-Diagnostico/`](./01-Diagnostico) |
+| 2. Desenvolvimento e personalização | 6 h | Construção da planilha com a linguagem do artesanato | [`02-Desenvolvimento/`](./02-Desenvolvimento) |
+| 3. Capacitação e treinamento | 6 h | Sessões com prática orientada e entrega do guia rápido | [`03-Capacitacao/`](./03-Capacitacao) |
+| 4. Análise e acompanhamento | 4 h | Sessão de análise e suporte pós-implementação | [`04-Analise_Acompanhamento/`](./04-Analise_Acompanhamento) |
+
