@@ -176,3 +176,27 @@ Mudanças de tempo e de produtividade da participante real **não são medidas a
 - **Excel como limite.** Com mais produtos, mais pessoas ou mais histórico, a planilha fica difícil de manter, e um banco de dados com painel passa a valer a pena (é o caminho do Projeto de Extensão VI).
 - **Não testado no Excel:** nomes de menus e a leitura de números com vírgula decimal.
 
+## Evidências
+
+Imagens geradas **a partir da planilha de referência** e da **saída real do conferidor**, com dados fictícios (sem informação pessoal de ninguém).
+
+### Conferência com o gabarito (saída do comando)
+
+| Etapa de migração | Etapa de acompanhamento |
+|---|---|
+| ![Saída do conferidor na etapa de migração](./Docs/imagens/conferencia_migracao.png) | ![Saída do conferidor na etapa de acompanhamento](./Docs/imagens/conferencia_acompanhamento.png) |
+
+### A planilha
+
+| Vendas (primeiras linhas) | Estoque com o alerta COMPRAR |
+|---|---|
+| ![Aba Vendas](./Docs/imagens/planilha_vendas.png) | ![Aba Materiais com o alerta](./Docs/imagens/planilha_estoque_alerta.png) |
+
+*O alerta aparece porque, **só nesta imagem**, o estoque mínimo da lã foi alterado para 20 (teste do passo 9 do guia). Na planilha real nenhum material fica abaixo do mínimo.*
+
+| Financas | Limite do MEI |
+|---|---|
+| ![Aba Financas](./Docs/imagens/planilha_financas.png) | ![Aba Limite_MEI](./Docs/imagens/planilha_limite_mei.png) |
+
+![Aba Analise](./Docs/imagens/planilha_analise.png)
+
