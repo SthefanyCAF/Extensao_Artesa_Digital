@@ -129,3 +129,50 @@ Para gerar a planilha de referência de novo: `python Src/construir_planilha.py 
 
 Os valores exatos da semente 42 foram calibrados no Python 3.12. O que foi testado e como: os dados, o gabarito, a estrutura da planilha, as fórmulas de limpeza e os cálculos das abas foram testados por programa (LibreOffice); nomes de menus do Excel e a leitura de números com vírgula decimal não foram testados no Excel.
 
+## Resultados (demonstração com dados fictícios)
+
+> Estes números mostram **o que a planilha calcula** com a base fictícia. Não são resultados de uma pessoa real.
+
+### Panorama (janeiro a setembro de 2025)
+
+| Indicador | Valor |
+|---|---|
+| Pedidos / linhas de venda | 239 / 308 |
+| Receita bruta | R$ 25.458,10 |
+| Recebido / a receber (fiado) | R$ 25.274,20 / R$ 183,90 |
+| Compras de material | R$ 10.587,89 |
+| Outras despesas (inclui DAS do MEI) | R$ 2.627,64 |
+| **Limite do MEI usado até setembro** | **31,43%** de R$ 81.000,00 |
+| Projeção do ano (média × 12) | R$ 33.944,13 (41,9% do limite) |
+| Maior mês (maio) | R$ 4.257,10, abaixo da média mensal de referência (R$ 6.750,00) |
+
+### O que a análise mostra
+- **Produtos que mais deixam dinheiro:** manta de bebê (R$ 3.950,55), gorro (R$ 1.656,09), sousplat (R$ 1.412,85), kit lembrancinha (R$ 1.156,55) e painel de macramê (R$ 1.097,83).
+- **Vender muito não é lucrar muito:** o sousplat e o chaveiro vendem mais unidades, mas cada um rende pouco; as bolsas têm margem de 29% a 32% e, por hora trabalhada, rendem cerca de R$ 6,40 a R$ 6,60.
+- **Materiais que pesam:** barbante, lã e fio de algodão somam 72,3% das compras.
+- **Simulação de preço:** subir R$ 10 na bolsa pequena leva a margem de 29,3% para 36,3% (mantidas as quantidades).
+
+Detalhes em [`04-Analise_Acompanhamento/analise_produtos_e_custos.md`](./04-Analise_Acompanhamento/analise_produtos_e_custos.md).
+
+### Objetivos do projeto e como o repositório os trata
+
+| Objetivo | O que o projeto entrega | Onde ver |
+|---|---|---|
+| Digitalização do controle | Planilha com cadastros, vendas, compras, despesas, estoque e finanças; migração do caderno | `02-Desenvolvimento/`, `Docs/COMO_CONSTRUIR_A_PLANILHA.md` |
+| Aumento da produtividade | Totais, preços e custos calculados por fórmula, no lugar de contas à mão | Abas `Vendas`, `Financas`, `Produtos` |
+| Capacitação e autonomia | Prática orientada, guia rápido e lista de autonomia | `03-Capacitacao/`, `04-.../plano_de_suporte_pos_implementacao.md` |
+| Melhora na tomada de decisão | Produtos mais lucrativos, materiais que pesam, ajuste de preços e acompanhamento do limite do MEI | `04-Analise_Acompanhamento/`, aba `Limite_MEI` |
+
+Mudanças de tempo e de produtividade da participante real **não são medidas aqui**: o relatório original descreve o impacto de forma qualitativa, e os dados deste repositório são fictícios.
+
+## Limitações
+
+- **Dados fictícios.** Os padrões (sazonalidade, margens, fiado) vêm de regras programadas; nenhuma conclusão sobre o mercado artesanal pode ser tirada deles.
+- **Sem medição de antes e depois.** Não há linha de base nem metas numéricas medidas com uma pessoa real.
+- **Lucro "de material".** O lucro desconta só o material; o tempo de trabalho aparece apenas no exercício de lucro por hora.
+- **Caixa simplificado.** "Recebido" soma as vendas pagas no mês da venda, não na data do recebimento.
+- **Estoque teórico.** O consumo vem da ficha técnica; perdas e sobras não são medidas.
+- **Receita do MEI pela data da venda,** inclusive fiado não recebido (escolha cautelosa; confirmar a regra com Sebrae ou contador).
+- **Excel como limite.** Com mais produtos, mais pessoas ou mais histórico, a planilha fica difícil de manter, e um banco de dados com painel passa a valer a pena (é o caminho do Projeto de Extensão VI).
+- **Não testado no Excel:** nomes de menus e a leitura de números com vírgula decimal.
+
