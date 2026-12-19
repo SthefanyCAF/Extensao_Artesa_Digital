@@ -1,0 +1,721 @@
+{
+ "semente": 42,
+ "limite_mei_anual": 81000.0,
+ "das_mei_2025": 76.9,
+ "etapas": {
+  "migracao": {
+   "ate": "2025-08-31",
+   "meses": {
+    "2025-01": {
+     "receita_bruta": 1735.7,
+     "recebido": 1735.7,
+     "a_receber": 0.0,
+     "compras": 1225.4,
+     "despesas": 271.81,
+     "resultado_caixa": 238.49
+    },
+    "2025-02": {
+     "receita_bruta": 2018.5,
+     "recebido": 2018.5,
+     "a_receber": 0.0,
+     "compras": 662.34,
+     "despesas": 264.24,
+     "resultado_caixa": 1091.92
+    },
+    "2025-03": {
+     "receita_bruta": 2079.4,
+     "recebido": 2079.4,
+     "a_receber": 0.0,
+     "compras": 954.82,
+     "despesas": 248.75,
+     "resultado_caixa": 875.83
+    },
+    "2025-04": {
+     "receita_bruta": 2272.8,
+     "recebido": 2272.8,
+     "a_receber": 0.0,
+     "compras": 890.54,
+     "despesas": 287.9,
+     "resultado_caixa": 1094.36
+    },
+    "2025-05": {
+     "receita_bruta": 4257.1,
+     "recebido": 4192.2,
+     "a_receber": 64.9,
+     "compras": 1529.57,
+     "despesas": 341.15,
+     "resultado_caixa": 2321.48
+    },
+    "2025-06": {
+     "receita_bruta": 3589.0,
+     "recebido": 3589.0,
+     "a_receber": 0.0,
+     "compras": 1488.65,
+     "despesas": 307.87,
+     "resultado_caixa": 1792.48
+    },
+    "2025-07": {
+     "receita_bruta": 3523.9,
+     "recebido": 3523.9,
+     "a_receber": 0.0,
+     "compras": 1310.28,
+     "despesas": 308.93,
+     "resultado_caixa": 1904.69
+    },
+    "2025-08": {
+     "receita_bruta": 3592.4,
+     "recebido": 3378.0,
+     "a_receber": 214.4,
+     "compras": 1559.57,
+     "despesas": 317.26,
+     "resultado_caixa": 1501.17
+    }
+   },
+   "materiais": {
+    "M01": {
+     "comprado": 102,
+     "consumido": 98.7,
+     "estoque": 3.3,
+     "custo_medio": 26.9406,
+     "total_gasto": 2747.94,
+     "situacao": "OK"
+    },
+    "M02": {
+     "comprado": 140,
+     "consumido": 130.5,
+     "estoque": 9.5,
+     "custo_medio": 14.0843,
+     "total_gasto": 1971.8,
+     "situacao": "OK"
+    },
+    "M03": {
+     "comprado": 150,
+     "consumido": 141.1,
+     "estoque": 8.9,
+     "custo_medio": 8.836,
+     "total_gasto": 1325.4,
+     "situacao": "OK"
+    },
+    "M04": {
+     "comprado": 6,
+     "consumido": 5.02,
+     "estoque": 0.98,
+     "custo_medio": 21.1633,
+     "total_gasto": 126.98,
+     "situacao": "OK"
+    },
+    "M05": {
+     "comprado": 60,
+     "consumido": 41,
+     "estoque": 19,
+     "custo_medio": 0.88,
+     "total_gasto": 52.8,
+     "situacao": "OK"
+    },
+    "M06": {
+     "comprado": 50,
+     "consumido": 43,
+     "estoque": 7,
+     "custo_medio": 3.064,
+     "total_gasto": 153.2,
+     "situacao": "OK"
+    },
+    "M07": {
+     "comprado": 32,
+     "consumido": 30,
+     "estoque": 2,
+     "custo_medio": 11.6937,
+     "total_gasto": 374.2,
+     "situacao": "OK"
+    },
+    "M08": {
+     "comprado": 15,
+     "consumido": 11.8,
+     "estoque": 3.2,
+     "custo_medio": 17.19,
+     "total_gasto": 257.85,
+     "situacao": "OK"
+    },
+    "M09": {
+     "comprado": 40,
+     "consumido": 30,
+     "estoque": 10,
+     "custo_medio": 4.2675,
+     "total_gasto": 170.7,
+     "situacao": "OK"
+    },
+    "M10": {
+     "comprado": 250,
+     "consumido": 197,
+     "estoque": 53,
+     "custo_medio": 0.764,
+     "total_gasto": 191.0,
+     "situacao": "OK"
+    },
+    "M11": {
+     "comprado": 210,
+     "consumido": 197.5,
+     "estoque": 12.5,
+     "custo_medio": 10.711,
+     "total_gasto": 2249.3,
+     "situacao": "OK"
+    }
+   },
+   "produtos": {
+    "P01": {
+     "custo_materiais": 63.3711,
+     "lucro_unitario": 26.5289,
+     "margem": 0.295093,
+     "unidades_vendidas": 16,
+     "lucro_total": 424.46
+    },
+    "P02": {
+     "custo_materiais": 94.9777,
+     "lucro_unitario": 44.9223,
+     "margem": 0.321103,
+     "unidades_vendidas": 14,
+     "lucro_total": 628.91
+    },
+    "P03": {
+     "custo_materiais": 8.0822,
+     "lucro_unitario": 16.8178,
+     "margem": 0.675414,
+     "unidades_vendidas": 84,
+     "lucro_total": 1412.7
+    },
+    "P04": {
+     "custo_materiais": 7.0422,
+     "lucro_unitario": 27.8578,
+     "margem": 0.798219,
+     "unidades_vendidas": 25,
+     "lucro_total": 696.45
+    },
+    "P05": {
+     "custo_materiais": 20.2451,
+     "lucro_unitario": 39.6549,
+     "margem": 0.662019,
+     "unidades_vendidas": 18,
+     "lucro_total": 713.79
+    },
+    "P06": {
+     "custo_materiais": 20.0334,
+     "lucro_unitario": 34.8666,
+     "margem": 0.635092,
+     "unidades_vendidas": 23,
+     "lucro_total": 801.93
+    },
+    "P07": {
+     "custo_materiais": 3.6264,
+     "lucro_unitario": 11.2736,
+     "margem": 0.756615,
+     "unidades_vendidas": 87,
+     "lucro_total": 980.8
+    },
+    "P08": {
+     "custo_materiais": 30.0046,
+     "lucro_unitario": 49.8954,
+     "margem": 0.624473,
+     "unidades_vendidas": 21,
+     "lucro_total": 1047.8
+    },
+    "P09": {
+     "custo_materiais": 16.5343,
+     "lucro_unitario": 28.3657,
+     "margem": 0.631753,
+     "unidades_vendidas": 22,
+     "lucro_total": 624.05
+    },
+    "P10": {
+     "custo_materiais": 67.3515,
+     "lucro_unitario": 52.5485,
+     "margem": 0.438269,
+     "unidades_vendidas": 10,
+     "lucro_total": 525.49
+    },
+    "P11": {
+     "custo_materiais": 40.4109,
+     "lucro_unitario": 24.4891,
+     "margem": 0.377336,
+     "unidades_vendidas": 11,
+     "lucro_total": 269.38
+    },
+    "P12": {
+     "custo_materiais": 36.2643,
+     "lucro_unitario": 82.7357,
+     "margem": 0.695258,
+     "unidades_vendidas": 11,
+     "lucro_total": 910.09
+    },
+    "P13": {
+     "custo_materiais": 16.0665,
+     "lucro_unitario": 33.8335,
+     "margem": 0.678026,
+     "unidades_vendidas": 45,
+     "lucro_total": 1522.51
+    },
+    "P14": {
+     "custo_materiais": 53.555,
+     "lucro_unitario": 136.345,
+     "margem": 0.717983,
+     "unidades_vendidas": 26,
+     "lucro_total": 3544.97
+    }
+   },
+   "mei": {
+    "2025-01": {
+     "receita_bruta": 1735.7,
+     "acumulado": 1735.7,
+     "pct_limite": 0.021428
+    },
+    "2025-02": {
+     "receita_bruta": 2018.5,
+     "acumulado": 3754.2,
+     "pct_limite": 0.046348
+    },
+    "2025-03": {
+     "receita_bruta": 2079.4,
+     "acumulado": 5833.6,
+     "pct_limite": 0.07202
+    },
+    "2025-04": {
+     "receita_bruta": 2272.8,
+     "acumulado": 8106.4,
+     "pct_limite": 0.100079
+    },
+    "2025-05": {
+     "receita_bruta": 4257.1,
+     "acumulado": 12363.5,
+     "pct_limite": 0.152636
+    },
+    "2025-06": {
+     "receita_bruta": 3589.0,
+     "acumulado": 15952.5,
+     "pct_limite": 0.196944
+    },
+    "2025-07": {
+     "receita_bruta": 3523.9,
+     "acumulado": 19476.4,
+     "pct_limite": 0.240449
+    },
+    "2025-08": {
+     "receita_bruta": 3592.4,
+     "acumulado": 23068.8,
+     "pct_limite": 0.2848
+    }
+   },
+   "totais": {
+    "receita_bruta": 23068.8,
+    "recebido": 22789.5,
+    "a_receber": 279.3,
+    "compras": 9621.17,
+    "despesas": 2347.91,
+    "pedidos": 217,
+    "linhas_de_venda": 281,
+    "entradas_de_material": 100,
+    "lancamentos_de_despesa": 71,
+    "projecao_anual": 34603.2,
+    "pct_limite_projetado": 0.4272
+   },
+   "top5_produtos_lucro_total": [
+    "P14",
+    "P13",
+    "P03",
+    "P08",
+    "P07"
+   ],
+   "top5_materiais_gasto": [
+    "M01",
+    "M11",
+    "M02",
+    "M03",
+    "M07"
+   ]
+  },
+  "acompanhamento": {
+   "ate": "2025-09-30",
+   "meses": {
+    "2025-01": {
+     "receita_bruta": 1735.7,
+     "recebido": 1735.7,
+     "a_receber": 0.0,
+     "compras": 1225.4,
+     "despesas": 271.81,
+     "resultado_caixa": 238.49
+    },
+    "2025-02": {
+     "receita_bruta": 2018.5,
+     "recebido": 2018.5,
+     "a_receber": 0.0,
+     "compras": 662.34,
+     "despesas": 264.24,
+     "resultado_caixa": 1091.92
+    },
+    "2025-03": {
+     "receita_bruta": 2079.4,
+     "recebido": 2079.4,
+     "a_receber": 0.0,
+     "compras": 954.82,
+     "despesas": 248.75,
+     "resultado_caixa": 875.83
+    },
+    "2025-04": {
+     "receita_bruta": 2272.8,
+     "recebido": 2272.8,
+     "a_receber": 0.0,
+     "compras": 890.54,
+     "despesas": 287.9,
+     "resultado_caixa": 1094.36
+    },
+    "2025-05": {
+     "receita_bruta": 4257.1,
+     "recebido": 4192.2,
+     "a_receber": 64.9,
+     "compras": 1529.57,
+     "despesas": 341.15,
+     "resultado_caixa": 2321.48
+    },
+    "2025-06": {
+     "receita_bruta": 3589.0,
+     "recebido": 3589.0,
+     "a_receber": 0.0,
+     "compras": 1488.65,
+     "despesas": 307.87,
+     "resultado_caixa": 1792.48
+    },
+    "2025-07": {
+     "receita_bruta": 3523.9,
+     "recebido": 3523.9,
+     "a_receber": 0.0,
+     "compras": 1310.28,
+     "despesas": 308.93,
+     "resultado_caixa": 1904.69
+    },
+    "2025-08": {
+     "receita_bruta": 3592.4,
+     "recebido": 3592.4,
+     "a_receber": 0.0,
+     "compras": 1559.57,
+     "despesas": 317.26,
+     "resultado_caixa": 1715.57
+    },
+    "2025-09": {
+     "receita_bruta": 2389.3,
+     "recebido": 2270.3,
+     "a_receber": 119.0,
+     "compras": 966.72,
+     "despesas": 279.73,
+     "resultado_caixa": 1023.85
+    }
+   },
+   "materiais": {
+    "M01": {
+     "comprado": 114,
+     "consumido": 109.7,
+     "estoque": 4.3,
+     "custo_medio": 26.9347,
+     "total_gasto": 3070.56,
+     "situacao": "OK"
+    },
+    "M02": {
+     "comprado": 150,
+     "consumido": 143.5,
+     "estoque": 6.5,
+     "custo_medio": 14.1327,
+     "total_gasto": 2119.9,
+     "situacao": "OK"
+    },
+    "M03": {
+     "comprado": 170,
+     "consumido": 159.0,
+     "estoque": 11.0,
+     "custo_medio": 8.8682,
+     "total_gasto": 1507.6,
+     "situacao": "OK"
+    },
+    "M04": {
+     "comprado": 8,
+     "consumido": 5.65,
+     "estoque": 2.35,
+     "custo_medio": 21.45,
+     "total_gasto": 171.6,
+     "situacao": "OK"
+    },
+    "M05": {
+     "comprado": 60,
+     "consumido": 45,
+     "estoque": 15,
+     "custo_medio": 0.88,
+     "total_gasto": 52.8,
+     "situacao": "OK"
+    },
+    "M06": {
+     "comprado": 50,
+     "consumido": 45,
+     "estoque": 5,
+     "custo_medio": 3.064,
+     "total_gasto": 153.2,
+     "situacao": "OK"
+    },
+    "M07": {
+     "comprado": 36,
+     "consumido": 34,
+     "estoque": 2,
+     "custo_medio": 11.7689,
+     "total_gasto": 423.68,
+     "situacao": "OK"
+    },
+    "M08": {
+     "comprado": 15,
+     "consumido": 13.0,
+     "estoque": 2.0,
+     "custo_medio": 17.19,
+     "total_gasto": 257.85,
+     "situacao": "OK"
+    },
+    "M09": {
+     "comprado": 40,
+     "consumido": 34,
+     "estoque": 6,
+     "custo_medio": 4.2675,
+     "total_gasto": 170.7,
+     "situacao": "OK"
+    },
+    "M10": {
+     "comprado": 250,
+     "consumido": 230,
+     "estoque": 20,
+     "custo_medio": 0.764,
+     "total_gasto": 191.0,
+     "situacao": "OK"
+    },
+    "M11": {
+     "comprado": 230,
+     "consumido": 218.5,
+     "estoque": 11.5,
+     "custo_medio": 10.7348,
+     "total_gasto": 2469.0,
+     "situacao": "OK"
+    }
+   },
+   "produtos": {
+    "P01": {
+     "custo_materiais": 63.5915,
+     "lucro_unitario": 26.3085,
+     "margem": 0.292642,
+     "unidades_vendidas": 20,
+     "lucro_total": 526.17
+    },
+    "P02": {
+     "custo_materiais": 95.2949,
+     "lucro_unitario": 44.6051,
+     "margem": 0.318836,
+     "unidades_vendidas": 14,
+     "lucro_total": 624.47
+    },
+    "P03": {
+     "custo_materiais": 8.0804,
+     "lucro_unitario": 16.8196,
+     "margem": 0.675486,
+     "unidades_vendidas": 84,
+     "lucro_total": 1412.85
+    },
+    "P04": {
+     "custo_materiais": 7.0663,
+     "lucro_unitario": 27.8336,
+     "margem": 0.797526,
+     "unidades_vendidas": 27,
+     "lucro_total": 751.51
+    },
+    "P05": {
+     "custo_materiais": 20.3324,
+     "lucro_unitario": 39.5676,
+     "margem": 0.660561,
+     "unidades_vendidas": 20,
+     "lucro_total": 791.35
+    },
+    "P06": {
+     "custo_materiais": 20.1179,
+     "lucro_unitario": 34.7821,
+     "margem": 0.633554,
+     "unidades_vendidas": 25,
+     "lucro_total": 869.55
+    },
+    "P07": {
+     "custo_materiais": 3.639,
+     "lucro_unitario": 11.261,
+     "margem": 0.755774,
+     "unidades_vendidas": 90,
+     "lucro_total": 1013.49
+    },
+    "P08": {
+     "custo_materiais": 29.9987,
+     "lucro_unitario": 49.9013,
+     "margem": 0.624547,
+     "unidades_vendidas": 22,
+     "lucro_total": 1097.83
+    },
+    "P09": {
+     "custo_materiais": 16.5313,
+     "lucro_unitario": 28.3686,
+     "margem": 0.631818,
+     "unidades_vendidas": 23,
+     "lucro_total": 652.48
+    },
+    "P10": {
+     "custo_materiais": 67.3367,
+     "lucro_unitario": 52.5633,
+     "margem": 0.438392,
+     "unidades_vendidas": 12,
+     "lucro_total": 630.76
+    },
+    "P11": {
+     "custo_materiais": 40.4021,
+     "lucro_unitario": 24.498,
+     "margem": 0.377472,
+     "unidades_vendidas": 14,
+     "lucro_total": 342.97
+    },
+    "P12": {
+     "custo_materiais": 36.3896,
+     "lucro_unitario": 82.6104,
+     "margem": 0.694205,
+     "unidades_vendidas": 14,
+     "lucro_total": 1156.55
+    },
+    "P13": {
+     "custo_materiais": 16.1022,
+     "lucro_unitario": 33.7978,
+     "margem": 0.677311,
+     "unidades_vendidas": 49,
+     "lucro_total": 1656.09
+    },
+    "P14": {
+     "custo_materiais": 53.674,
+     "lucro_unitario": 136.226,
+     "margem": 0.717357,
+     "unidades_vendidas": 29,
+     "lucro_total": 3950.55
+    }
+   },
+   "mei": {
+    "2025-01": {
+     "receita_bruta": 1735.7,
+     "acumulado": 1735.7,
+     "pct_limite": 0.021428
+    },
+    "2025-02": {
+     "receita_bruta": 2018.5,
+     "acumulado": 3754.2,
+     "pct_limite": 0.046348
+    },
+    "2025-03": {
+     "receita_bruta": 2079.4,
+     "acumulado": 5833.6,
+     "pct_limite": 0.07202
+    },
+    "2025-04": {
+     "receita_bruta": 2272.8,
+     "acumulado": 8106.4,
+     "pct_limite": 0.100079
+    },
+    "2025-05": {
+     "receita_bruta": 4257.1,
+     "acumulado": 12363.5,
+     "pct_limite": 0.152636
+    },
+    "2025-06": {
+     "receita_bruta": 3589.0,
+     "acumulado": 15952.5,
+     "pct_limite": 0.196944
+    },
+    "2025-07": {
+     "receita_bruta": 3523.9,
+     "acumulado": 19476.4,
+     "pct_limite": 0.240449
+    },
+    "2025-08": {
+     "receita_bruta": 3592.4,
+     "acumulado": 23068.8,
+     "pct_limite": 0.2848
+    },
+    "2025-09": {
+     "receita_bruta": 2389.3,
+     "acumulado": 25458.1,
+     "pct_limite": 0.314298
+    }
+   },
+   "totais": {
+    "receita_bruta": 25458.1,
+    "recebido": 25274.2,
+    "a_receber": 183.9,
+    "compras": 10587.89,
+    "despesas": 2627.64,
+    "pedidos": 239,
+    "linhas_de_venda": 308,
+    "entradas_de_material": 109,
+    "lancamentos_de_despesa": 80,
+    "projecao_anual": 33944.13,
+    "pct_limite_projetado": 0.4191
+   },
+   "top5_produtos_lucro_total": [
+    "P14",
+    "P13",
+    "P03",
+    "P12",
+    "P08"
+   ],
+   "top5_materiais_gasto": [
+    "M01",
+    "M11",
+    "M02",
+    "M03",
+    "M07"
+   ]
+  }
+ },
+ "caderno": {
+  "linhas_vendas": 281,
+  "pedidos": 217,
+  "linhas_compras": 100,
+  "linhas_despesas": 71,
+  "linhas_sem_cliente": 76,
+  "erros_de_digitacao": [
+   {
+    "linha_no_arquivo": 120,
+    "pedido": 95,
+    "descricao_digitada": "bolça pequena",
+    "codigo_correto": "P01"
+   },
+   {
+    "linha_no_arquivo": 200,
+    "pedido": 156,
+    "descricao_digitada": "amigurumi ursso",
+    "codigo_correto": "P05"
+   },
+   {
+    "linha_no_arquivo": 59,
+    "pedido": 46,
+    "descricao_digitada": "porta-copo jogo",
+    "codigo_correto": "P04"
+   },
+   {
+    "linha_no_arquivo": 178,
+    "pedido": 139,
+    "descricao_digitada": "tapete barbant",
+    "codigo_correto": "P10"
+   }
+  ],
+  "valor_total_das_linhas": 23068.8
+ },
+ "acompanhamento": {
+  "linhas_vendas": 27,
+  "pedidos": 22,
+  "linhas_compras": 9,
+  "linhas_despesas": 9,
+  "recebimentos_fiado": 2
+ },
+ "pratica": {
+  "linhas_vendas": 8,
+  "valor_total": 573.4
+ }
+}
