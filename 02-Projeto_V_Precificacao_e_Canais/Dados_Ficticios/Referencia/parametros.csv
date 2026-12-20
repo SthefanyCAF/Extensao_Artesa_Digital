@@ -1,0 +1,7 @@
+﻿parametro;valor;unidade;observacao
+valor_hora;8,00;R$/hora;quanto ela quer receber por hora de trabalho (decisão dela)
+margem_desejada;0,2000;% do preço;sobra que ela quer ter depois de pagar tudo, inclusive o próprio trabalho
+taxa_transacao;0,0250;% do preço;taxa média de transação digital (maquininha, link de pagamento) sobre o preço
+horas_produtivas_mes;80,00;horas/mês;horas que ela dedica à produção por mês (usadas para ratear os custos fixos)
+embalagem_por_unidade;0,9000;R$/unidade;sacolinha, etiqueta e cartão por peça vendida
+teto_reajuste;0,1500;% por ciclo;no máximo quanto o preço sobe de uma vez (reajuste gradual, para não assustar a clientela)
