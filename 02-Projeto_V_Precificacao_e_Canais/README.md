@@ -119,3 +119,19 @@ Os canais digitais (WhatsApp + Instagram) trouxeram **51,9%** da receita do per�
 
 ![Indicadores](./Docs/imagens/print_indicadores.png)
 
+## Limitações
+- **Uma participante e 15 dias**: 15 pedidos é uma amostra pequena; percentuais são instáveis e não provam causa.
+- **A calculadora não prevê a reação da clientela** ao preço novo.
+- **Valor da hora e horas por mês** são decisões da artesã; mudar um muda todos os preços.
+- **A "receita por hora" do canal** não desconta o custo do material.
+- **Dados fictícios**: demonstram o método, não um resultado de campo. A semente da fase V foi escolhida (e declarada) por dar uma amostra equilibrada.
+- **Sem fotos**: o catálogo é um modelo; fotos devem ser reais e da própria artesã.
+
+Mais em [`Docs/REFLEXAO_CRITICA.md`](./Docs/REFLEXAO_CRITICA.md).
+
+## Evidências
+- **Conferência automática**: `Tests/conferir_planilha.py` compara 261 valores da planilha com o gabarito (0 divergências); uma alteração deliberada em um preço é detectada.
+- **Recálculo**: as 11 versões da planilha foram recalculadas no LibreOffice, sem erro de fórmula (a versão final tem 2.104 fórmulas). Não foi testada no Excel.
+- **Testes**: 11 testes dos dados (reprodutibilidade, trava do MEI, regras da calculadora) e 5 da planilha.
+- **Prints e gráficos** em [`Docs/imagens/`](./Docs/imagens), feitos a partir dos dados fictícios.
+
