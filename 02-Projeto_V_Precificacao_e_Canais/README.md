@@ -28,3 +28,26 @@ flowchart LR
 | 3. Implementação e Capacitação em Vendas | WhatsApp Business, Instagram e "Social Commerce" | [`03-Catalogo_e_Canais/`](./03-Catalogo_e_Canais/capacitacao_em_vendas.md) |
 | 4. Monitoramento e Análise de Resultados | Origem de cada venda, tempo por canal, indicadores e feedback | [`04-Monitoramento/`](./04-Monitoramento/plano_de_monitoramento.md) |
 
+## Uma preocupação extra: o limite do MEI
+O MEI só pode faturar **R$ 81.000,00 por ano** (2025 e 2026). **Reajustar preços e vender mais aumentam a receita bruta**, então a planilha tem a aba `Limite_MEI_2026` e o gerador de dados tem uma **trava**: recusa a base se 2025 passar do limite, se algum mês passar de R$ 6.750,00 ou se a projeção de 2026 passar de 90% do limite. Regras e fontes: [`../01-Projeto_IV_Excel/Docs/LIMITE_MEI.md`](../01-Projeto_IV_Excel/Docs/LIMITE_MEI.md). *Não substitui orientação contábil.*
+
+## Ressalvas do professor
+O Projeto V foi aprovado com ressalvas (recursos, cronograma, indicadores, coleta de feedback, escalabilidade, reflexão crítica e evidências). Este capítulo trata cada uma delas: veja a tabela em [`Docs/RESSALVAS_DO_PROFESSOR.md`](./Docs/RESSALVAS_DO_PROFESSOR.md), o [`cronograma e recursos`](./Docs/CRONOGRAMA_E_RECURSOS.md) e a [`reflexão crítica`](./Docs/REFLEXAO_CRITICA.md).
+
+## Estrutura deste capítulo
+```text
+02-Projeto_V_Precificacao_e_Canais/
+├── README.md
+├── 01-Diagnostico/analise_de_dados_e_viabilidade.md
+├── 02-Precificacao/
+│   ├── metodologia_da_calculadora.md
+│   └── Precificacao_Artesa.xlsx            # planilha completa (dados fictícios)
+├── 03-Catalogo_e_Canais/
+│   ├── catalogo_digital.md · kit_whatsapp_business.md · kit_instagram.md · capacitacao_em_vendas.md
+├── 04-Monitoramento/plano_de_monitoramento.md
+├── Dados_Ficticios/                         # Referencia, Historico, Monitoramento, Catalogo, Gabarito
+├── Docs/                                    # cronograma, ressalvas, reflexão crítica, passo a passo da planilha, imagens
+├── Src/                                     # gerar_dados_v.py, construir_planilha_v.py, gerar_graficos_v.py
+└── Tests/                                   # testes e conferidor da planilha
+```
+
