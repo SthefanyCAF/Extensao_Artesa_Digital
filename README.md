@@ -19,7 +19,7 @@ flowchart LR
 | Capítulo | Projeto | O que acontece | Status neste repositório |
 |---|---|---|---|
 | IV | Digitalização do controle de estoque e das finanças em Excel | Diagnóstico, planilha personalizada, capacitação e análise, com acompanhamento do limite anual do MEI | ✅ Publicado em [`01-Projeto_IV_Excel/`](./01-Projeto_IV_Excel) |
-| V | Precificação estratégica, catálogo digital, WhatsApp Business e Instagram | Calculadora de preços, catálogo e monitoramento da origem das vendas | 🔜 Planejado |
+| V | Precificação estratégica, catálogo digital, WhatsApp Business e Instagram | Calculadora de preços, catálogo e monitoramento da origem das vendas | ✅ Publicado em [`02-Projeto_V_Precificacao_e_Canais/`](./02-Projeto_V_Precificacao_e_Canais) |
 | VI | Banco de dados e painel interativo | SQLite, Python e Power BI com layout para celular | 🔜 Planejado |
 | VII e VIII | Kit replicável e formação de multiplicadoras | Escalar para um grupo de empreendedoras e avaliar o impacto no longo prazo | 🔜 Planejado (próximo semestre) |
 
@@ -37,13 +37,14 @@ Cada capítulo é uma pasta numerada, com README próprio (objetivo, etapas, res
 Extensao_Artesa_Digital/
 ├── README.md                  # Esta página
 ├── .gitignore                 # Protege dados reais, documentos da participante e credenciais
-└── 01-Projeto_IV_Excel/       # Capítulo IV: planilhas de estoque e finanças (Excel)
+├── 01-Projeto_IV_Excel/       # Capítulo IV: planilhas de estoque e finanças (Excel)
+└── 02-Projeto_V_Precificacao_e_Canais/   # Capítulo V: precificação, catálogo e canais digitais
 ```
 
-Novos capítulos entram como pastas `02-...`, `03-...` e assim por diante.
+Novos capítulos entram como pastas `03-...`, `04-...` e assim por diante.
 
 ## Tecnologias
-Microsoft Excel, Python 3, SQLite e Power BI (nos capítulos seguintes), CSV, Mermaid e Git/GitHub.
+Microsoft Excel, Python 3, WhatsApp Business e Instagram, SQLite e Power BI (nos capítulos seguintes), CSV, Mermaid e Git/GitHub.
 
 ## Autora
 
