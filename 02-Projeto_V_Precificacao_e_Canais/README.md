@@ -73,3 +73,49 @@ python Tests/conferir_planilha.py 02-Precificacao/Precificacao_Artesa.xlsx
 ```
 Para reconstruir a planilha em 11 versões: `python Src/construir_planilha_v.py --todas --saida-pasta _versoes`. Para refazer os gráficos: `python Src/gerar_graficos_v.py` (precisa de `matplotlib`).
 
+## Resultados (demonstração com dados fictícios)
+
+### 1. O que vende não é o que sobra
+Entre os 14 produtos, **as bolsas e o tapete vendem abaixo do custo** quando se conta o trabalho (sobra estimada de -R$ 368,42 na bolsa pequena e -R$ 568,43 na bolsa grande, em 6 meses), embora estejam entre as maiores receitas. Já o sousplat e o chaveiro, de preço baixo, são os mais vendidos **e** dão sobra.
+
+![Sobra estimada por produto](./Docs/imagens/grafico_ranking_sobra.png)
+
+### 2. A calculadora de preços
+Com valor da hora de R$ 8,00, margem desejada de 20% e taxa de transação de 2,5%, **7 dos 14 produtos** estão abaixo da meta de margem. O reajuste é **gradual** (teto de 15% por ciclo): depois do 1º ciclo, 8 de 14 estão na meta, e bolsas e tapete levam de 3 a 4 ciclos. O barbante encareceu **9,3%** desde o capítulo IV.
+
+![Calculadora](./Docs/imagens/print_calculadora.png)
+*Print da planilha com dados fictícios.*
+
+![Margem antes e depois](./Docs/imagens/grafico_margem_antes_depois.png)
+
+### 3. De onde vêm as vendas (15 dias)
+| Canal | Pedidos | Receita | % | Minutos | Receita por hora |
+|---|---|---|---|---|---|
+| WhatsApp | 5 | R$ 411,90 | 25,0% | 465 | R$ 53,15 |
+| Instagram | 4 | R$ 444,10 | 26,9% | 655 | R$ 40,68 |
+| Feira local | 3 | R$ 418,50 | 25,4% | 240 | R$ 104,62 |
+| Indicação | 2 | R$ 343,80 | 20,9% | 0 | sem tempo registrado |
+| Encomenda presencial | 1 | R$ 29,80 | 1,8% | 0 | sem tempo registrado |
+
+Os canais digitais (WhatsApp + Instagram) trouxeram **51,9%** da receita do período. A receita dos 15 dias depois (R$ 1.648,10) ficou **23,3%** acima dos 15 dias antes (R$ 1.336,30), **mas com 15 pedidos isso não prova que o digital causou o aumento** (veja Limitações).
+
+![Origem das vendas](./Docs/imagens/print_origem_vendas.png)
+
+### 4. Limite do MEI
+2025 fechou em **R$ 36.945,70 (45,6% do limite)**. Em 2026, até 24/04, foram R$ 8.332,80; a projeção no ritmo do ano é R$ 26.679,58 (32,9% do limite) e, no teste de estresse (se o ano inteiro tivesse o ritmo dos 15 dias), R$ 40.103,77 (49,5%). Folga confortável, **acompanhada todo mês**.
+
+![Limite do MEI](./Docs/imagens/grafico_limite_mei.png)
+
+### Indicadores
+| Indicador | Meta | Resultado (demonstração) | Meta atingida? |
+|---|---|---|---|
+| Produtos com custo calculado | 14 | 14 | Sim |
+| Margem real na meta depois do 1º ciclo | 12 de 14 (ao fim de 3 ciclos) | 8 | Ainda não (ciclo 1 de 3) |
+| Vendas com origem registrada | ≥ 90% | 100% | Sim |
+| Receita dos canais digitais | ≥ 30% | 51,9% | Sim |
+| Variação da receita (15 dias) | ≥ +10% | +23,3% | Sim (com a ressalva da amostra) |
+| Satisfação média (1 a 5) | ≥ 4 | 4,4 (demonstração) | Sim |
+| Projeção de 2026 sobre o limite do MEI | ≤ 70% | 32,9% | Sim |
+
+![Indicadores](./Docs/imagens/print_indicadores.png)
+
