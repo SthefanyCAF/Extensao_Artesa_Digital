@@ -218,6 +218,7 @@ Imagens geradas **a partir da planilha de referência** e da **saída real do co
 - Registrar o recebimento por **data** (caixa real) e acrescentar o **lucro por hora** na aba `Produtos`.
 - Incluir inventário físico periódico para comparar com o estoque teórico.
 - Atualizar o limite na aba `Limite_MEI` para os novos tetos (R$ 110 mil em 2027 e R$ 140 mil em 2028, conforme a Lei Complementar 238/2026).
+- Deixar o semáforo do limite do MEI mais claro: mostrar a consequência de cada faixa (até 20% acima do teto: sai do SIMEI em janeiro do ano seguinte e paga a diferença com o DAS de janeiro; acima de 20%: desenquadramento retroativo a janeiro do mesmo ano) e acrescentar uma coluna de **nota fiscal emitida** para conferir a planilha com a receita (sugestão recebida na publicação do projeto no LinkedIn; detalhes em `Docs/LIMITE_MEI.md`).
 - Testar o passo a passo em um Excel em português e em inglês e registrar as diferenças.
 
 ## Tecnologias
