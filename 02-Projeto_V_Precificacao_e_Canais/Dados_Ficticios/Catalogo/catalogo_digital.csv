@@ -1,0 +1,15 @@
+﻿codigo;produto;categoria;descricao;medidas_exemplo;materiais;prazo_dias;preco_atual;foto_arquivo;disponivel
+P01;Bolsa de crochê pequena;Bolsas;Bolsa de mão em crochê com forro de tecido, zíper e alça resistente.;20 x 18 cm;Fio de algodão, forro de tecido;5;102,90;fotos/P01_FOTO_REAL_AQUI.jpg;sim
+P02;Bolsa de crochê grande;Bolsas;"Bolsa grande em crochê com forro, zíper e alça reforçada; cabe caderno e garrafa.";32 x 28 cm;Fio de algodão, forro de tecido;8;159,90;fotos/P02_FOTO_REAL_AQUI.jpg;sim
+P03;Sousplat de crochê (unidade);Casa;Sousplat redondo em crochê de barbante, protege a mesa e dá charme ao jantar.;35 cm de diâmetro;Barbante cru;2;24,90;fotos/P03_FOTO_REAL_AQUI.jpg;sim
+P04;Jogo de porta-copos (4 un.);Casa;Jogo com 4 porta-copos em crochê de algodão.;10 cm de diâmetro cada;Fio de algodão;2;34,90;fotos/P04_FOTO_REAL_AQUI.jpg;sim
+P05;Amigurumi urso;Amigurumi;Urso de amigurumi com olhos de segurança, enchimento de fibra antialérgica.;22 cm de altura;Linha para amigurumi, fibra;4;67,90;fotos/P05_FOTO_REAL_AQUI.jpg;sim
+P06;Amigurumi coelho;Amigurumi;Coelho de amigurumi com olhos de segurança, enchimento de fibra antialérgica.;24 cm de altura;Linha para amigurumi, fibra;4;62,90;fotos/P06_FOTO_REAL_AQUI.jpg;sim
+P07;Chaveiro de crochê;Acessórios;"Chaveiro de crochê com argola metálica; várias cores.";8 cm;Linha para amigurumi;1;14,90;fotos/P07_FOTO_REAL_AQUI.jpg;sim
+P08;Painel de macramê pequeno;Decoração;Painel de macramê para parede, com argola de madeira.;40 x 25 cm;Barbante cru, argola de madeira;3;79,90;fotos/P08_FOTO_REAL_AQUI.jpg;sim
+P09;Porta-vaso de macramê;Decoração;Porta-vaso de macramê para pendurar, acompanha argola de madeira.;70 cm de comprimento;Barbante cru, argola de madeira;3;44,90;fotos/P09_FOTO_REAL_AQUI.jpg;sim
+P10;Tapete de barbante redondo;Casa;Tapete redondo de barbante, trama firme e lavável à mão.;60 cm de diâmetro;Barbante cru;6;136,90;fotos/P10_FOTO_REAL_AQUI.jpg;sim
+P11;Cesto organizador de barbante;Casa;Cesto organizador de barbante, ótimo para banheiro, sala e quarto de bebê.;22 x 20 cm;Barbante cru;3;73,90;fotos/P11_FOTO_REAL_AQUI.jpg;sim
+P12;Kit lembrancinha (10 chaveiros);Kits;Kit com 10 chaveiros de crochê, ideal para lembrancinha de festa.;10 chaveiros de 8 cm;Linha para amigurumi, argolas;7;119,00;fotos/P12_FOTO_REAL_AQUI.jpg;sim
+P13;Gorro de crochê;Acessórios;Gorro de crochê em lã acrílica macia, para adulto.;tamanho único (adulto);Lã acrílica baby;3;49,90;fotos/P13_FOTO_REAL_AQUI.jpg;sim
+P14;Manta de bebê;Bebê;Manta de bebê em lã acrílica baby, macia e quentinha.;80 x 100 cm;Lã acrílica baby;10;206,90;fotos/P14_FOTO_REAL_AQUI.jpg;sim
