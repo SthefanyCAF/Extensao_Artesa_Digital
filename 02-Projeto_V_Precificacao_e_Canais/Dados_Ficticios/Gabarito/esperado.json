@@ -1,0 +1,522 @@
+{
+ "semente": 42,
+ "parametros": {
+  "valor_hora": 8.0,
+  "margem_desejada": 0.2,
+  "taxa_transacao": 0.025,
+  "horas_produtivas_mes": 80,
+  "embalagem_por_unidade": 0.9,
+  "teto_reajuste": 0.15
+ },
+ "custo_fixo_mensal": 176.95,
+ "contagens": {
+  "vendas_hist_linhas": 252,
+  "vendas_hist_pedidos": 189,
+  "compras_hist": 80,
+  "despesas_hist": 64,
+  "vendas_mon_linhas": 20,
+  "vendas_mon_pedidos": 15,
+  "tempo_linhas": 31
+ },
+ "materiais": {
+  "M01": {
+   "comprado": 102,
+   "total_gasto": 3003.06,
+   "custo_medio": 29.4418,
+   "custo_medio_iv": 26.9347,
+   "variacao": 0.093079,
+   "encarecendo": "SIM"
+  },
+  "M02": {
+   "comprado": 150,
+   "total_gasto": 2215.2,
+   "custo_medio": 14.768,
+   "custo_medio_iv": 14.1327,
+   "variacao": 0.044952,
+   "encarecendo": "NÃO"
+  },
+  "M03": {
+   "comprado": 160,
+   "total_gasto": 1478.8,
+   "custo_medio": 9.2425,
+   "custo_medio_iv": 8.8682,
+   "variacao": 0.042207,
+   "encarecendo": "NÃO"
+  },
+  "M04": {
+   "comprado": 4,
+   "total_gasto": 90.16,
+   "custo_medio": 22.54,
+   "custo_medio_iv": 21.45,
+   "variacao": 0.050816,
+   "encarecendo": "NÃO"
+  },
+  "M05": {
+   "comprado": 60,
+   "total_gasto": 54.0,
+   "custo_medio": 0.9,
+   "custo_medio_iv": 0.88,
+   "variacao": 0.022727,
+   "encarecendo": "NÃO"
+  },
+  "M06": {
+   "comprado": 30,
+   "total_gasto": 94.9,
+   "custo_medio": 3.1633,
+   "custo_medio_iv": 3.064,
+   "variacao": 0.032419,
+   "encarecendo": "NÃO"
+  },
+  "M07": {
+   "comprado": 36,
+   "total_gasto": 437.84,
+   "custo_medio": 12.1622,
+   "custo_medio_iv": 11.7689,
+   "variacao": 0.03342,
+   "encarecendo": "NÃO"
+  },
+  "M08": {
+   "comprado": 12,
+   "total_gasto": 218.25,
+   "custo_medio": 18.1875,
+   "custo_medio_iv": 17.19,
+   "variacao": 0.058028,
+   "encarecendo": "NÃO"
+  },
+  "M09": {
+   "comprado": 40,
+   "total_gasto": 178.0,
+   "custo_medio": 4.45,
+   "custo_medio_iv": 4.2675,
+   "variacao": 0.042765,
+   "encarecendo": "NÃO"
+  },
+  "M10": {
+   "comprado": 200,
+   "total_gasto": 158.5,
+   "custo_medio": 0.7925,
+   "custo_medio_iv": 0.764,
+   "variacao": 0.037304,
+   "encarecendo": "NÃO"
+  },
+  "M11": {
+   "comprado": 30,
+   "total_gasto": 339.8,
+   "custo_medio": 11.3267,
+   "custo_medio_iv": 10.7348,
+   "variacao": 0.055135,
+   "encarecendo": "NÃO"
+  }
+ },
+ "calculadora": {
+  "P01": {
+   "horas": 4.0,
+   "material": 66.3725,
+   "mao_de_obra": 32.0,
+   "fixos": 8.8475,
+   "embalagem": 0.9,
+   "custo_total": 108.12,
+   "preco_atual": 89.9,
+   "margem_atual": -0.227669,
+   "preco_sugerido": 139.9,
+   "preco_aplicado": 102.9,
+   "margem_nova": -0.075729,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.144605
+  },
+  "P02": {
+   "horas": 7.0,
+   "material": 99.546,
+   "mao_de_obra": 56.0,
+   "fixos": 15.4831,
+   "embalagem": 0.9,
+   "custo_total": 171.9291,
+   "preco_atual": 139.9,
+   "margem_atual": -0.253943,
+   "preco_sugerido": 221.9,
+   "preco_aplicado": 159.9,
+   "margem_nova": -0.100229,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.142959
+  },
+  "P03": {
+   "horas": 0.75,
+   "material": 8.8325,
+   "mao_de_obra": 6.0,
+   "fixos": 1.6589,
+   "embalagem": 0.9,
+   "custo_total": 17.3914,
+   "preco_atual": 24.9,
+   "margem_atual": 0.276549,
+   "preco_sugerido": 22.9,
+   "preco_aplicado": 24.9,
+   "margem_nova": 0.276549,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P04": {
+   "horas": 1.0,
+   "material": 7.384,
+   "mao_de_obra": 8.0,
+   "fixos": 2.2119,
+   "embalagem": 0.9,
+   "custo_total": 18.4959,
+   "preco_atual": 34.9,
+   "margem_atual": 0.445032,
+   "preco_sugerido": 23.9,
+   "preco_aplicado": 34.9,
+   "margem_nova": 0.445032,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P05": {
+   "horas": 3.0,
+   "material": 21.1882,
+   "mao_de_obra": 24.0,
+   "fixos": 6.6356,
+   "embalagem": 0.9,
+   "custo_total": 52.7238,
+   "preco_atual": 59.9,
+   "margem_atual": 0.094803,
+   "preco_sugerido": 68.9,
+   "preco_aplicado": 67.9,
+   "margem_nova": 0.198508,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.133556
+  },
+  "P06": {
+   "horas": 2.666667,
+   "material": 20.9628,
+   "mao_de_obra": 21.3333,
+   "fixos": 5.8983,
+   "embalagem": 0.9,
+   "custo_total": 49.0945,
+   "preco_atual": 54.9,
+   "margem_atual": 0.080747,
+   "preco_sugerido": 63.9,
+   "preco_aplicado": 62.9,
+   "margem_nova": 0.194484,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.145719
+  },
+  "P07": {
+   "horas": 0.416667,
+   "material": 3.7906,
+   "mao_de_obra": 3.3333,
+   "fixos": 0.9216,
+   "embalagem": 0.9,
+   "custo_total": 8.9456,
+   "preco_atual": 14.9,
+   "margem_atual": 0.374624,
+   "preco_sugerido": 11.9,
+   "preco_aplicado": 14.9,
+   "margem_nova": 0.374624,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P08": {
+   "horas": 2.5,
+   "material": 32.6051,
+   "mao_de_obra": 20.0,
+   "fixos": 5.5297,
+   "embalagem": 0.9,
+   "custo_total": 59.0348,
+   "preco_atual": 79.9,
+   "margem_atual": 0.236142,
+   "preco_sugerido": 76.9,
+   "preco_aplicado": 79.9,
+   "margem_nova": 0.236142,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P09": {
+   "horas": 1.5,
+   "material": 17.8842,
+   "mao_de_obra": 12.0,
+   "fixos": 3.3178,
+   "embalagem": 0.9,
+   "custo_total": 34.102,
+   "preco_atual": 44.9,
+   "margem_atual": 0.215489,
+   "preco_sugerido": 44.9,
+   "preco_aplicado": 44.9,
+   "margem_nova": 0.215489,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P10": {
+   "horas": 5.0,
+   "material": 73.6044,
+   "mao_de_obra": 40.0,
+   "fixos": 11.0594,
+   "embalagem": 0.9,
+   "custo_total": 125.5638,
+   "preco_atual": 119.9,
+   "margem_atual": -0.072238,
+   "preco_sugerido": 162.9,
+   "preco_aplicado": 136.9,
+   "margem_nova": 0.057807,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.141785
+  },
+  "P11": {
+   "horas": 2.0,
+   "material": 44.1626,
+   "mao_de_obra": 16.0,
+   "fixos": 4.4238,
+   "embalagem": 0.9,
+   "custo_total": 65.4864,
+   "preco_atual": 64.9,
+   "margem_atual": -0.034035,
+   "preco_sugerido": 84.9,
+   "preco_aplicado": 73.9,
+   "margem_nova": 0.088851,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.138675
+  },
+  "P12": {
+   "horas": 4.0,
+   "material": 37.9065,
+   "mao_de_obra": 32.0,
+   "fixos": 8.8475,
+   "embalagem": 0.9,
+   "custo_total": 79.654,
+   "preco_atual": 119.0,
+   "margem_atual": 0.305639,
+   "preco_sugerido": 102.9,
+   "preco_aplicado": 119.0,
+   "margem_nova": 0.305639,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P13": {
+   "horas": 2.0,
+   "material": 16.99,
+   "mao_de_obra": 16.0,
+   "fixos": 4.4238,
+   "embalagem": 0.9,
+   "custo_total": 38.3137,
+   "preco_atual": 49.9,
+   "margem_atual": 0.207189,
+   "preco_sugerido": 49.9,
+   "preco_aplicado": 49.9,
+   "margem_nova": 0.207189,
+   "status": "OK",
+   "reajuste_pct": 0.0
+  },
+  "P14": {
+   "horas": 10.0,
+   "material": 56.6333,
+   "mao_de_obra": 80.0,
+   "fixos": 22.1187,
+   "embalagem": 0.9,
+   "custo_total": 159.6521,
+   "preco_atual": 189.9,
+   "margem_atual": 0.134283,
+   "preco_sugerido": 206.9,
+   "preco_aplicado": 206.9,
+   "margem_nova": 0.203361,
+   "status": "REAJUSTAR",
+   "reajuste_pct": 0.089521
+  }
+ },
+ "calculadora_resumo": {
+  "produtos_ok_antes": 7,
+  "produtos_a_reajustar": 7,
+  "produtos_ok_depois": 8
+ },
+ "ranking": {
+  "P01": {
+   "unidades": 18,
+   "receita": 1618.2,
+   "sobra_estimada": -368.42,
+   "posicao_unidades": 7
+  },
+  "P02": {
+   "unidades": 16,
+   "receita": 2238.4,
+   "sobra_estimada": -568.43,
+   "posicao_unidades": 9
+  },
+  "P03": {
+   "unidades": 104,
+   "receita": 2589.6,
+   "sobra_estimada": 716.15,
+   "posicao_unidades": 1
+  },
+  "P04": {
+   "unidades": 25,
+   "receita": 872.5,
+   "sobra_estimada": 388.29,
+   "posicao_unidades": 4
+  },
+  "P05": {
+   "unidades": 25,
+   "receita": 1497.5,
+   "sobra_estimada": 141.97,
+   "posicao_unidades": 4
+  },
+  "P06": {
+   "unidades": 28,
+   "receita": 1537.2,
+   "sobra_estimada": 124.12,
+   "posicao_unidades": 3
+  },
+  "P07": {
+   "unidades": 103,
+   "receita": 1534.7,
+   "sobra_estimada": 574.94,
+   "posicao_unidades": 2
+  },
+  "P08": {
+   "unidades": 11,
+   "receita": 878.9,
+   "sobra_estimada": 207.54,
+   "posicao_unidades": 10
+  },
+  "P09": {
+   "unidades": 19,
+   "receita": 853.1,
+   "sobra_estimada": 183.83,
+   "posicao_unidades": 6
+  },
+  "P10": {
+   "unidades": 9,
+   "receita": 1079.1,
+   "sobra_estimada": -77.95,
+   "posicao_unidades": 11
+  },
+  "P11": {
+   "unidades": 17,
+   "receita": 1103.3,
+   "sobra_estimada": -37.55,
+   "posicao_unidades": 8
+  },
+  "P12": {
+   "unidades": 9,
+   "receita": 1071.0,
+   "sobra_estimada": 327.34,
+   "posicao_unidades": 11
+  },
+  "P13": {
+   "unidades": 7,
+   "receita": 349.3,
+   "sobra_estimada": 72.37,
+   "posicao_unidades": 13
+  },
+  "P14": {
+   "unidades": 5,
+   "receita": 949.5,
+   "sobra_estimada": 127.5,
+   "posicao_unidades": 14
+  }
+ },
+ "origem": {
+  "WhatsApp": {
+   "pedidos": 5,
+   "linhas": 7,
+   "unidades": 11,
+   "receita": 411.9,
+   "ticket_medio": 82.38,
+   "minutos": 465,
+   "receita_por_hora": 53.15,
+   "pct_receita": 0.249924
+  },
+  "Instagram": {
+   "pedidos": 4,
+   "linhas": 6,
+   "unidades": 9,
+   "receita": 444.1,
+   "ticket_medio": 111.03,
+   "minutos": 655,
+   "receita_por_hora": 40.68,
+   "pct_receita": 0.269462
+  },
+  "Feira local": {
+   "pedidos": 3,
+   "linhas": 4,
+   "unidades": 5,
+   "receita": 418.5,
+   "ticket_medio": 139.5,
+   "minutos": 240,
+   "receita_por_hora": 104.62,
+   "pct_receita": 0.253929
+  },
+  "Indicação": {
+   "pedidos": 2,
+   "linhas": 2,
+   "unidades": 2,
+   "receita": 343.8,
+   "ticket_medio": 171.9,
+   "minutos": 0,
+   "receita_por_hora": null,
+   "pct_receita": 0.208604
+  },
+  "Encomenda presencial": {
+   "pedidos": 1,
+   "linhas": 1,
+   "unidades": 2,
+   "receita": 29.8,
+   "ticket_medio": 29.8,
+   "minutos": 0,
+   "receita_por_hora": null,
+   "pct_receita": 0.018081
+  }
+ },
+ "receita_monitoramento": 1648.1,
+ "antes_depois": {
+  "antes": {
+   "periodo": "2026-03-26 a 2026-04-09",
+   "pedidos": 14,
+   "unidades": 28,
+   "receita": 1336.3
+  },
+  "depois": {
+   "periodo": "2026-04-10 a 2026-04-24",
+   "pedidos": 15,
+   "unidades": 29,
+   "receita": 1648.1
+  },
+  "variacao_receita": 0.233331
+ },
+ "mei": {
+  "por_mes": {
+   "2025-01": 1735.7,
+   "2025-02": 2018.5,
+   "2025-03": 2079.4,
+   "2025-04": 2272.8,
+   "2025-05": 4257.1,
+   "2025-06": 3589.0,
+   "2025-07": 3523.9,
+   "2025-08": 3592.4,
+   "2025-09": 2389.3,
+   "2025-10": 4006.4,
+   "2025-11": 3506.0,
+   "2025-12": 3975.2,
+   "2026-01": 1748.6,
+   "2026-02": 1645.5,
+   "2026-03": 2158.0,
+   "2026-04": 2780.7
+  },
+  "total_2025": 36945.7,
+  "pct_2025": 0.45612,
+  "acumulado_2026_ate_24abr": 8332.8,
+  "pct_2026_ate_24abr": 0.102874,
+  "dias_decorridos_2026": 114,
+  "projecao_2026_ritmo_do_ano": 26679.58,
+  "pct_projecao_ritmo": 0.329378,
+  "projecao_2026_ritmo_dos_15_dias": 40103.77,
+  "pct_projecao_15_dias": 0.495108
+ },
+ "feedback": {
+  "media_antes": 1.4,
+  "media_depois": 4.4
+ },
+ "tempo_total_min": {
+  "WhatsApp": 465,
+  "Instagram": 655,
+  "Feira local": 240,
+  "Indicação": 0,
+  "Encomenda presencial": 0
+ }
+}
