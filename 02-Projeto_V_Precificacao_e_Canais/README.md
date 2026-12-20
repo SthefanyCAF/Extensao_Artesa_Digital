@@ -135,3 +135,28 @@ Mais em [`Docs/REFLEXAO_CRITICA.md`](./Docs/REFLEXAO_CRITICA.md).
 - **Testes**: 11 testes dos dados (reprodutibilidade, trava do MEI, regras da calculadora) e 5 da planilha.
 - **Prints e gráficos** em [`Docs/imagens/`](./Docs/imagens), feitos a partir dos dados fictícios.
 
+## O que aprendi
+- **Preço é decisão de negócio, e a planilha serve para enxergar a consequência dela.** Ver que a peça mais vendida pode dar prejuízo muda a conversa.
+- **Medir antes de concluir.** 15 dias não bastam para eleger um canal; o valor do monitoramento está em criar o hábito de registrar.
+- **Registrar a origem exige desenho**: o link do Instagram com a mensagem "Vim pelo Instagram" resolve o que a memória não resolve.
+- **Reajuste gradual** respeita a clientela e transforma uma decisão assustadora em experimentos pequenos.
+- **Tecnologia humana e personalizada**: o que a artesã passou a dominar foi o que ela usa (o celular, o WhatsApp), não o que era mais moderno.
+- **Documentar as limitações** (e as ressalvas do professor) deixa o trabalho mais forte, não mais fraco.
+
+## Próximos passos
+- [Projeto VI](../README.md#a-história-em-capítulos): banco de dados SQLite e painel interativo para celular.
+- Projetos VII e VIII: kit replicável para um grupo ou associação e formação de multiplicadoras.
+
+## Tecnologias
+Microsoft Excel (fórmulas, listas suspensas, formatação condicional, gráfico, proteção de planilha), WhatsApp Business, Instagram, Python 3 (biblioteca padrão), openpyxl, matplotlib, Mermaid e Git/GitHub.
+
+## Referências
+- Brasil. Ministério da Educação. Resolução CNE/CES nº 7/2018 (diretrizes para a extensão na educação superior).
+- FREIRE, Paulo. *Extensão ou Comunicação?*
+- Portal do Empreendedor (MEI): regras de faturamento e DAS (veja `../01-Projeto_IV_Excel/Docs/LIMITE_MEI.md`).
+
+## Autora
+Feito por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
+
+- LinkedIn: https://www.linkedin.com/in/sthefanycaf/
+- GitHub: https://github.com/SthefanyCAF
