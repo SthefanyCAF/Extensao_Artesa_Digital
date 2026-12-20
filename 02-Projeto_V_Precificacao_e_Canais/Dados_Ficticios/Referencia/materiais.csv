@@ -1,0 +1,12 @@
+﻿codigo;material;unidade;estoque_minimo;fornecedor;custo_medio_cap_IV
+M01;Barbante cru 500 g;rolo;2;Armarinho Central;26,9347
+M02;Fio de algodão 200 g;novelo;3;Armarinho Central;14,1327
+M03;Linha para amigurumi 100 g;novelo;3;Casa dos Fios;8,8682
+M04;Enchimento de fibra;kg;0,4;Casa dos Fios;21,4500
+M05;Olhos de segurança;par;5;Casa dos Fios;0,8800
+M06;Argola de madeira;unidade;3;Madeiras & Cia;3,0640
+M07;Alça de bolsa;par;1;Armarinho Central;11,7689
+M08;Forro de tecido;metro;0,6;Tecidos do Bairro;17,1900
+M09;Zíper;unidade;3;Armarinho Central;4,2675
+M10;Argola de chaveiro;unidade;10;Casa dos Fios;0,7640
+M11;Lã acrílica baby 100 g;novelo;3;Casa dos Fios;10,7348
