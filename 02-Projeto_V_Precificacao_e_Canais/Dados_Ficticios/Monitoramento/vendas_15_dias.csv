@@ -1,0 +1,21 @@
+﻿pedido;data;codigo_produto;qtd;preco_unitario;origem;forma_pagamento
+429;10/04/2026;P04;2;34,90;WhatsApp;dinheiro
+430;12/04/2026;P11;1;73,90;Instagram;cartao
+430;12/04/2026;P07;2;14,90;Instagram;cartao
+431;14/04/2026;P09;1;44,90;WhatsApp;dinheiro
+432;15/04/2026;P07;2;14,90;Instagram;cartao
+432;15/04/2026;P11;1;73,90;Instagram;cartao
+433;17/04/2026;P06;1;62,90;WhatsApp;dinheiro
+434;17/04/2026;P10;1;136,90;Indicação;pix
+435;18/04/2026;P10;1;136,90;Feira local;pix
+435;18/04/2026;P13;2;49,90;Feira local;pix
+436;18/04/2026;P09;1;44,90;Feira local;dinheiro
+437;18/04/2026;P10;1;136,90;Feira local;dinheiro
+438;20/04/2026;P07;2;14,90;Encomenda presencial;pix
+439;21/04/2026;P14;1;206,90;Indicação;cartao
+440;21/04/2026;P14;1;206,90;Instagram;pix
+441;22/04/2026;P03;4;24,90;WhatsApp;pix
+441;22/04/2026;P13;1;49,90;WhatsApp;pix
+442;23/04/2026;P04;1;34,90;WhatsApp;pix
+442;23/04/2026;P13;1;49,90;WhatsApp;pix
+443;24/04/2026;P07;2;14,90;Instagram;pix
