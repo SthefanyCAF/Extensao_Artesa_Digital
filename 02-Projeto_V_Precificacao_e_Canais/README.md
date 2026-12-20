@@ -51,3 +51,25 @@ O Projeto V foi aprovado com ressalvas (recursos, cronograma, indicadores, colet
 └── Tests/                                   # testes e conferidor da planilha
 ```
 
+## Como reproduzir
+Precisa de Python 3.9+ (a planilha e o conferidor precisam também de `pip install openpyxl`). Os capítulos IV e V devem estar na mesma pasta (o gerador reaproveita o do capítulo IV).
+
+```bash
+# (na pasta 02-Projeto_V_Precificacao_e_Canais)
+# 1) Gerar os dados fictícios (e o gabarito)
+python Src/gerar_dados_v.py
+# Esperado: histórico: vendas=252 (pedidos=189) compras=80 despesas=64 | monitoramento: vendas=20 (pedidos=15)
+#           receita 2025: R$ 36945.70 | 2026 até 24/04: R$ 8332.80 | projeção 2026: R$ 26679.58 (32.9% do limite)
+#           receita dos 15 dias: R$ 1648.10 (antes: R$ 1336.30, variação 23.3%)
+
+# 2) Rodar os testes
+python Tests/test_dados_v.py
+python Tests/test_construir_planilha_v.py
+# Esperado: 11 testes OK e 5 testes OK
+
+# 3) Conferir a planilha pronta (ou a sua, montada com Docs/COMO_CONSTRUIR_A_PLANILHA_V.md)
+python Tests/conferir_planilha.py 02-Precificacao/Precificacao_Artesa.xlsx
+# Esperado: Conferências corretas: 261 | divergências: 0
+```
+Para reconstruir a planilha em 11 versões: `python Src/construir_planilha_v.py --todas --saida-pasta _versoes`. Para refazer os gráficos: `python Src/gerar_graficos_v.py` (precisa de `matplotlib`).
+
