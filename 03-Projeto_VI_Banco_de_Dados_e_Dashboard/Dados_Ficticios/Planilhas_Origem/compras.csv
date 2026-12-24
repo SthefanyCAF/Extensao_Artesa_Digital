@@ -1,0 +1,145 @@
+﻿data;codigo_material;qtd;valor_total;fornecedor
+02/10/2025;M01;6;168,96;Armarinho Central
+04/10/2025;M03;10;94,30;Casa dos Fios
+04/10/2025;M02;10;141,60;Armarinho Central
+04/10/2025;M07;4;49,64;Armarinho Central
+07/10/2025;M03;10;93,10;Casa dos Fios
+13/10/2025;M02;10;145,80;Armarinho Central
+13/10/2025;M05;20;18,00;Casa dos Fios
+13/10/2025;M08;3;53,40;Tecidos do Bairro
+13/10/2025;M09;10;44,80;Armarinho Central
+15/10/2025;M01;6;164,28;Armarinho Central
+15/10/2025;M06;10;32,60;Madeiras & Cia
+18/10/2025;M03;10;93,30;Casa dos Fios
+19/10/2025;M01;6;161,82;Armarinho Central
+20/10/2025;M10;50;39,50;Casa dos Fios
+20/10/2025;M02;10;143,10;Armarinho Central
+20/10/2025;M07;4;48,64;Armarinho Central
+28/10/2025;M02;10;144,60;Armarinho Central
+30/10/2025;M03;10;91,50;Casa dos Fios
+01/11/2025;M02;10;142,50;Armarinho Central
+01/11/2025;M07;4;46,80;Armarinho Central
+01/11/2025;M01;6;160,86;Armarinho Central
+01/11/2025;M08;3;54,42;Tecidos do Bairro
+08/11/2025;M03;10;91,10;Casa dos Fios
+10/11/2025;M01;6;162,30;Armarinho Central
+12/11/2025;M04;2;45,80;Casa dos Fios
+13/11/2025;M02;10;150,30;Armarinho Central
+15/11/2025;M03;10;89,50;Casa dos Fios
+15/11/2025;M01;6;173,34;Armarinho Central
+16/11/2025;M01;6;167,64;Armarinho Central
+16/11/2025;M07;4;49,24;Armarinho Central
+16/11/2025;M09;10;43,10;Armarinho Central
+22/11/2025;M03;10;91,00;Casa dos Fios
+30/11/2025;M02;10;143,50;Armarinho Central
+30/11/2025;M06;10;31,00;Madeiras & Cia
+03/12/2025;M11;10;111,70;Casa dos Fios
+03/12/2025;M02;10;144,40;Armarinho Central
+03/12/2025;M07;4;49,20;Armarinho Central
+03/12/2025;M08;3;54,69;Tecidos do Bairro
+06/12/2025;M01;6;168,66;Armarinho Central
+08/12/2025;M01;6;173,88;Armarinho Central
+09/12/2025;M03;10;95,10;Casa dos Fios
+09/12/2025;M05;20;18,20;Casa dos Fios
+12/12/2025;M02;10;147,70;Armarinho Central
+16/12/2025;M03;10;92,80;Casa dos Fios
+16/12/2025;M10;50;38,50;Casa dos Fios
+19/12/2025;M01;6;163,86;Armarinho Central
+20/12/2025;M02;10;145,30;Armarinho Central
+20/12/2025;M07;4;46,68;Armarinho Central
+24/12/2025;M09;10;43,70;Armarinho Central
+24/12/2025;M11;10;112,20;Casa dos Fios
+25/12/2025;M03;10;88,90;Casa dos Fios
+28/12/2025;M02;10;147,00;Armarinho Central
+31/12/2025;M07;4;48,32;Armarinho Central
+03/01/2026;M01;6;194,10;Armarinho Central
+03/01/2026;M03;10;94,50;Casa dos Fios
+05/01/2026;M10;50;41,00;Casa dos Fios
+05/01/2026;M04;2;44,36;Casa dos Fios
+14/01/2026;M03;10;88,80;Casa dos Fios
+18/01/2026;M02;10;149,70;Armarinho Central
+18/01/2026;M08;3;55,74;Tecidos do Bairro
+29/01/2026;M01;6;188,94;Armarinho Central
+13/02/2026;M02;10;157,20;Armarinho Central
+13/02/2026;M07;4;48,56;Armarinho Central
+13/02/2026;M06;10;31,30;Madeiras & Cia
+17/02/2026;M01;6;185,88;Armarinho Central
+18/02/2026;M03;10;96,20;Casa dos Fios
+26/02/2026;M02;10;152,50;Armarinho Central
+03/03/2026;M01;6;196,20;Armarinho Central
+07/03/2026;M03;10;93,50;Casa dos Fios
+07/03/2026;M10;50;39,50;Casa dos Fios
+07/03/2026;M01;6;188,28;Armarinho Central
+19/03/2026;M02;10;160,00;Armarinho Central
+19/03/2026;M07;4;50,76;Armarinho Central
+19/03/2026;M09;10;46,40;Armarinho Central
+20/03/2026;M03;10;91,50;Casa dos Fios
+20/03/2026;M01;6;193,38;Armarinho Central
+04/04/2026;M03;10;93,70;Casa dos Fios
+04/04/2026;M05;20;17,80;Casa dos Fios
+04/04/2026;M11;10;115,90;Casa dos Fios
+08/04/2026;M01;6;190,68;Armarinho Central
+17/04/2026;M04;2;44,16;Casa dos Fios
+17/04/2026;M01;6;189,96;Armarinho Central
+18/04/2026;M01;6;188,04;Armarinho Central
+21/04/2026;M11;10;108,60;Casa dos Fios
+22/04/2026;M11;10;108,40;Casa dos Fios
+24/04/2026;M03;10;91,80;Casa dos Fios
+02/05/2026;M08;3;55,59;Tecidos do Bairro
+02/05/2026;M06;10;32,00;Madeiras & Cia
+05/05/2026;M11;10;107,90;Casa dos Fios
+06/05/2026;M01;6;184,74;Armarinho Central
+06/05/2026;M02;10;160,40;Armarinho Central
+08/05/2026;M03;10;93,50;Casa dos Fios
+08/05/2026;M02;10;162,70;Armarinho Central
+09/05/2026;M10;50;41,00;Casa dos Fios
+11/05/2026;M03;10;92,30;Casa dos Fios
+16/05/2026;M11;10;112,40;Casa dos Fios
+16/05/2026;M01;6;194,58;Armarinho Central
+17/05/2026;M07;4;49,68;Armarinho Central
+20/05/2026;M01;6;193,20;Armarinho Central
+30/05/2026;M11;10;108,80;Casa dos Fios
+02/06/2026;M01;6;199,38;Armarinho Central
+02/06/2026;M06;10;33,30;Madeiras & Cia
+08/06/2026;M11;10;114,60;Casa dos Fios
+08/06/2026;M02;10;158,50;Armarinho Central
+19/06/2026;M11;10;108,40;Casa dos Fios
+20/06/2026;M11;10;111,10;Casa dos Fios
+20/06/2026;M03;10;90,80;Casa dos Fios
+24/06/2026;M11;10;113,50;Casa dos Fios
+25/06/2026;M01;6;192,54;Armarinho Central
+27/06/2026;M03;10;92,60;Casa dos Fios
+04/07/2026;M11;10;116,40;Casa dos Fios
+04/07/2026;M10;50;39,50;Casa dos Fios
+04/07/2026;M01;6;195,90;Armarinho Central
+16/07/2026;M11;10;115,20;Casa dos Fios
+17/07/2026;M03;10;91,80;Casa dos Fios
+17/07/2026;M02;10;158,00;Armarinho Central
+18/07/2026;M07;4;48,80;Armarinho Central
+18/07/2026;M08;3;57,39;Tecidos do Bairro
+18/07/2026;M05;20;18,40;Casa dos Fios
+18/07/2026;M11;10;114,50;Casa dos Fios
+18/07/2026;M06;10;33,50;Madeiras & Cia
+24/07/2026;M04;2;46,22;Casa dos Fios
+25/07/2026;M01;6;187,38;Armarinho Central
+28/07/2026;M11;10;112,50;Casa dos Fios
+01/08/2026;M03;10;98,30;Casa dos Fios
+01/08/2026;M02;10;157,80;Armarinho Central
+01/08/2026;M09;10;45,60;Armarinho Central
+02/08/2026;M02;10;163,20;Armarinho Central
+02/08/2026;M07;4;51,44;Armarinho Central
+06/08/2026;M01;6;202,20;Armarinho Central
+08/08/2026;M11;10;111,90;Casa dos Fios
+10/08/2026;M03;10;96,90;Casa dos Fios
+15/08/2026;M02;10;154,40;Armarinho Central
+17/08/2026;M08;3;54,63;Tecidos do Bairro
+02/09/2026;M11;10;113,40;Casa dos Fios
+04/09/2026;M01;6;200,34;Armarinho Central
+05/09/2026;M10;50;42,00;Casa dos Fios
+05/09/2026;M11;10;115,80;Casa dos Fios
+05/09/2026;M06;10;33,00;Madeiras & Cia
+05/09/2026;M01;6;192,54;Armarinho Central
+07/09/2026;M02;10;156,10;Armarinho Central
+07/09/2026;M07;4;48,76;Armarinho Central
+09/09/2026;M03;10;96,40;Casa dos Fios
+12/09/2026;M11;10;113,80;Casa dos Fios
