@@ -13,7 +13,8 @@
 flowchart LR
     IV["IV: Planilhas Excel<br/>(estoque e finanças)"] --> V["V: Precificação, catálogo<br/>e canais digitais"]
     V --> VI["VI: Banco de dados SQLite<br/>+ painel para celular"]
-    VI --> K["VII e VIII: kit replicável<br/>para um grupo de empreendedoras"]
+    VI --> VII["VII (1º semestre de 2027):<br/>kit replicável para um grupo"]
+    VII --> VIII["VIII (2º semestre de 2027):<br/>formação de multiplicadoras"]
 ```
 
 | Capítulo | Projeto | O que acontece | Status neste repositório |
@@ -21,7 +22,8 @@ flowchart LR
 | IV | Digitalização do controle de estoque e das finanças em Excel | Diagnóstico, planilha personalizada, capacitação e análise, com acompanhamento do limite anual do MEI | ✅ Publicado em [`01-Projeto_IV_Excel/`](./01-Projeto_IV_Excel) |
 | V | Precificação estratégica, catálogo digital, WhatsApp Business e Instagram | Calculadora de preços, catálogo e monitoramento da origem das vendas | ✅ Publicado em [`02-Projeto_V_Precificacao_e_Canais/`](./02-Projeto_V_Precificacao_e_Canais) |
 | VI | Banco de dados e painel interativo | SQLite e Python para migrar as planilhas, painel para celular (guia e arquivos para o Power BI) e acompanhamento do limite do MEI e das notas fiscais | ✅ Publicado em [`03-Projeto_VI_Banco_de_Dados_e_Dashboard/`](./03-Projeto_VI_Banco_de_Dados_e_Dashboard) |
-| VII e VIII | Kit replicável e formação de multiplicadoras | Escalar para um grupo de empreendedoras e avaliar o impacto no longo prazo | 🔜 Planejado (próximo semestre) |
+| VII | Kit replicável para um grupo de empreendedoras | Levar o modelo a um grupo de 2 a 4 empreendedoras ou a uma associação, com manutenção mais simples (um formulário no lugar da linha de comando) | 🔜 Planejado (1º semestre de 2027) |
+| VIII | Formação de multiplicadoras e avaliação de impacto | Formar multiplicadoras para replicar o kit e avaliar o impacto no longo prazo | 🔜 Planejado (2º semestre de 2027) |
 
 Cada capítulo é uma pasta numerada, com README próprio (objetivo, etapas, resultados da demonstração, limitações, o que aprendi e como reproduzir), no mesmo padrão do portfólio.
 
