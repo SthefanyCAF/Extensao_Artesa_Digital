@@ -73,3 +73,25 @@ O relatório do Projeto V apontou: atuação pouco estruturada, falta de métric
 └── Docs/                              # Cronograma, indicadores, reflexão, ressalvas, passo a passo e imagens
 ```
 
+## Como reproduzir
+
+Pré-requisitos: **Python 3.9+** (o SQLite já vem com ele; precisa ser 3.25 ou mais novo) e `pandas` (`pip install -r requirements.txt`). No **Git Bash**, na pasta deste capítulo:
+
+```bash
+export PYTHONUTF8=1
+python Src/gerar_dados_vi.py        # planilhas fictícias (CSV) e gabarito
+python Src/migrar_para_sqlite.py    # cria Banco/artesa.db e migra
+python Src/conferir_migracao.py     # compara planilha x banco, linha a linha
+python Src/gerar_dashboard.py       # painel em 03-Dashboard/painel_celular.html
+python Tests/test_banco_vi.py       # 25 testes
+```
+
+Esperado, em ordem:
+- `vendas=768 linhas (583 pedidos) | produtos=14 materiais=11 compras=144 despesas=111 feedback=14`
+- `Vendas 768 linhas`, `Integridade do SQLite: ok`, `Chaves estrangeiras com problema: 0`
+- `Registros conferidos corretamente: 816 | divergências: 0`
+- `Ran 25 tests ... OK`
+
+O passo a passo completo (com o Power BI e o registro de uma venda nova) está em [`Docs/COMO_CONSTRUIR_O_BANCO_E_O_PAINEL.md`](./Docs/COMO_CONSTRUIR_O_BANCO_E_O_PAINEL.md).
+*Os dados continuam os dos capítulos IV e V: o gerador do capítulo V ganhou um parâmetro opcional (`ate`) para a simulação continuar até 17/09/2026. Sem ele, os arquivos do capítulo V saem idênticos.*
+
