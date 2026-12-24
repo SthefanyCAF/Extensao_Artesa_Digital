@@ -1,0 +1,15 @@
+﻿codigo;produto;categoria;preco_venda;custo_producao;tempo_producao_min
+P01;Bolsa de crochê pequena;Bolsas;102,90;109,45;240
+P02;Bolsa de crochê grande;Bolsas;159,90;174,07;420
+P03;Sousplat de crochê (unidade);Casa;24,90;17,74;45
+P04;Jogo de porta-copos (4 un.);Casa;34,90;18,69;60
+P05;Amigurumi urso;Amigurumi;67,90;52,83;180
+P06;Amigurumi coelho;Amigurumi;62,90;49,20;160
+P07;Chaveiro de crochê;Acessórios;14,90;8,97;25
+P08;Painel de macramê pequeno;Decoração;79,90;60,27;150
+P09;Porta-vaso de macramê;Decoração;44,90;34,75;90
+P10;Tapete de barbante redondo;Casa;136,90;128,45;300
+P11;Cesto organizador de barbante;Casa;73,90;67,22;120
+P12;Kit lembrancinha (10 chaveiros);Kits;119,00;79,91;240
+P13;Gorro de crochê;Acessórios;49,90;38,18;120
+P14;Manta de bebê;Bebê;206,90;159,19;600

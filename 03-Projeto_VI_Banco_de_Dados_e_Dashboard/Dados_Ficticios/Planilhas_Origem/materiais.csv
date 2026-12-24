@@ -1,0 +1,12 @@
+﻿codigo;material;unidade;custo_unitario;qtd_estoque;estoque_minimo
+M01;Barbante cru 500 g;rolo;30,5969;4;2
+M02;Fio de algodão 200 g;novelo;15,1578;3;3
+M03;Linha para amigurumi 100 g;novelo;9,2928;5;3
+M04;Enchimento de fibra;kg;22,5675;1,25;0,4
+M05;Olhos de segurança;par;0,9050;18;5
+M06;Argola de madeira;unidade;3,2386;11;3
+M07;Alça de bolsa;par;12,2408;3;1
+M08;Forro de tecido;metro;18,3743;2,1;0,6
+M09;Zíper;unidade;4,4720;5;3
+M10;Argola de chaveiro;unidade;0,8029;30;10
+M11;Lã acrílica baby 100 g;novelo;11,2350;12,5;3

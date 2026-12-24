@@ -1,0 +1,4 @@
+﻿chave;valor;descricao
+taxa_transacao;0,0250;taxa média de maquininha e Pix sobre o preço (a mesma da calculadora do capítulo V)
+margem_desejada;0,2000;sobra que ela quer ter, depois de pagar tudo, inclusive o próprio trabalho
+limite_mei_anual;81000,00;limite anual de faturamento do MEI em 2025 e 2026
