@@ -1,0 +1,15 @@
+﻿codigo_produto;produto;categoria;preco_venda;custo_producao;sobra_por_unidade;margem_atual;situacao
+P04;Jogo de porta-copos (4 un.);Casa;34,9;18,69;15,34;0,43947;NA META
+P07;Chaveiro de crochê;Acessórios;14,9;8,97;5,56;0,372987;NA META
+P12;Kit lembrancinha (10 chaveiros);Kits;119;79,91;36,11;0,303487;NA META
+P03;Sousplat de crochê (unidade);Casa;24,9;17,74;6,54;0,26255;NA META
+P08;Painel de macramê pequeno;Decoração;79,9;60,27;17,63;0,220682;NA META
+P13;Gorro de crochê;Acessórios;49,9;38,18;10,47;0,20987;NA META
+P14;Manta de bebê;Bebê;206,9;159,19;42,54;0,205594;NA META
+P09;Porta-vaso de macramê;Decoração;44,9;34,75;9,03;0,201058;NA META
+P05;Amigurumi urso;Amigurumi;67,9;52,83;13,37;0,196944;ABAIXO DA META
+P06;Amigurumi coelho;Amigurumi;62,9;49,2;12,13;0,192806;ABAIXO DA META
+P11;Cesto organizador de barbante;Casa;73,9;67,22;4,83;0,065392;ABAIXO DA META
+P10;Tapete de barbante redondo;Casa;136,9;128,45;5,03;0,036724;ABAIXO DA META
+P01;Bolsa de crochê pequena;Bolsas;102,9;109,45;-9,12;-0,088654;ABAIXO DA META
+P02;Bolsa de crochê grande;Bolsas;159,9;174,07;-18,17;-0,113618;ABAIXO DA META

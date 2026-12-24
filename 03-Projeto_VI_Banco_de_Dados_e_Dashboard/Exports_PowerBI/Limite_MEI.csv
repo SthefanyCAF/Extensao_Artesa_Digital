@@ -1,0 +1,3 @@
+﻿ano;acumulado;limite;pct_limite;ultima_venda;projecao;pct_projecao;faixa;consequencia
+2025;36945,7;81000;0,45612;2025-12-31;36945,7;0,45612;VERDE;Dentro do limite, com folga.
+2026;24605,1;81000;0,303767;2026-09-15;34809,54;0,429747;VERDE;Dentro do limite, com folga.

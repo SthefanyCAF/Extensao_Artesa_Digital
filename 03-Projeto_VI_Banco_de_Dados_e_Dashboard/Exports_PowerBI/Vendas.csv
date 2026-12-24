@@ -1,0 +1,769 @@
+﻿id_venda;pedido;data_venda;ano_mes;ano;codigo_produto;produto;categoria;quantidade;canal_venda;valor_total;sobra_estimada;forma_pagamento;tipo_cliente;nota_fiscal
+1;1;2025-01-04;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;cartao;;
+2;2;2025-01-04;2025-01;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;dinheiro;;
+3;3;2025-01-04;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;cartao;;
+4;4;2025-01-04;2025-01;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+5;4;2025-01-04;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;pix;;
+6;5;2025-01-12;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+7;6;2025-01-13;2025-01;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+8;7;2025-01-14;2025-01;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;dinheiro;;
+9;7;2025-01-14;2025-01;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;dinheiro;;
+10;8;2025-01-15;2025-01;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+11;9;2025-01-16;2025-01;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+12;10;2025-01-17;2025-01;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+13;10;2025-01-17;2025-01;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+14;11;2025-01-18;2025-01;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;fiado;;
+15;12;2025-01-18;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+16;13;2025-01-18;2025-01;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;pix;;
+17;13;2025-01-18;2025-01;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+18;14;2025-01-18;2025-01;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;cartao;;
+19;14;2025-01-18;2025-01;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;cartao;;
+20;15;2025-01-18;2025-01;2025;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;dinheiro;;
+21;15;2025-01-18;2025-01;2025;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;dinheiro;;
+22;16;2025-01-18;2025-01;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+23;17;2025-01-25;2025-01;2025;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;pix;;
+24;18;2025-01-25;2025-01;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;pix;;
+25;19;2025-02-01;2025-02;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+26;19;2025-02-01;2025-02;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+27;20;2025-02-01;2025-02;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+28;20;2025-02-01;2025-02;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+29;21;2025-02-01;2025-02;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+30;22;2025-02-03;2025-02;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+31;22;2025-02-03;2025-02;2025;P01;Bolsa de crochê pequena;Bolsas;2;Não registrado;179,8;-43,59;pix;;
+32;23;2025-02-06;2025-02;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+33;24;2025-02-07;2025-02;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+34;25;2025-02-10;2025-02;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+35;26;2025-02-10;2025-02;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+36;27;2025-02-12;2025-02;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;pix;;
+37;28;2025-02-15;2025-02;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+38;29;2025-02-15;2025-02;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+39;30;2025-02-15;2025-02;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;cartao;;
+40;31;2025-02-15;2025-02;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;dinheiro;;
+41;32;2025-02-16;2025-02;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;fiado;;
+42;32;2025-02-16;2025-02;2025;P09;Porta-vaso de macramê;Decoração;2;Não registrado;89,8;18,05;fiado;;
+43;33;2025-02-16;2025-02;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+44;34;2025-02-18;2025-02;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+45;35;2025-02-21;2025-02;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+46;35;2025-02-21;2025-02;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+47;36;2025-02-21;2025-02;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;fiado;;
+48;37;2025-02-23;2025-02;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+49;38;2025-02-24;2025-02;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+50;39;2025-02-26;2025-02;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+51;40;2025-02-27;2025-02;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+52;41;2025-03-01;2025-03;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+53;42;2025-03-01;2025-03;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+54;43;2025-03-01;2025-03;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;dinheiro;;
+55;44;2025-03-03;2025-03;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;dinheiro;;
+56;45;2025-03-04;2025-03;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+57;45;2025-03-04;2025-03;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+58;46;2025-03-06;2025-03;2025;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;pix;;
+59;47;2025-03-06;2025-03;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;dinheiro;;
+60;48;2025-03-13;2025-03;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;fiado;;
+61;49;2025-03-14;2025-03;2025;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;pix;;
+62;50;2025-03-15;2025-03;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;dinheiro;;
+63;50;2025-03-15;2025-03;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+64;51;2025-03-15;2025-03;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+65;52;2025-03-16;2025-03;2025;P02;Bolsa de crochê grande;Bolsas;2;Não registrado;279,8;-75,33;cartao;;
+66;53;2025-03-17;2025-03;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+67;54;2025-03-17;2025-03;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;dinheiro;;
+68;55;2025-03-20;2025-03;2025;P09;Porta-vaso de macramê;Decoração;2;Não registrado;89,8;18,05;dinheiro;;
+69;56;2025-03-22;2025-03;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+70;56;2025-03-22;2025-03;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+71;57;2025-03-22;2025-03;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+72;58;2025-03-25;2025-03;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+73;59;2025-03-26;2025-03;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+74;60;2025-03-31;2025-03;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+75;60;2025-03-31;2025-03;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+76;61;2025-04-01;2025-04;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+77;62;2025-04-03;2025-04;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+78;63;2025-04-04;2025-04;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+79;63;2025-04-04;2025-04;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+80;64;2025-04-04;2025-04;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+81;65;2025-04-05;2025-04;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+82;65;2025-04-05;2025-04;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+83;66;2025-04-05;2025-04;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+84;67;2025-04-05;2025-04;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;cartao;;
+85;68;2025-04-05;2025-04;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;dinheiro;;
+86;69;2025-04-05;2025-04;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+87;69;2025-04-05;2025-04;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+88;70;2025-04-05;2025-04;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;dinheiro;;
+89;71;2025-04-09;2025-04;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+90;72;2025-04-14;2025-04;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;dinheiro;;
+91;73;2025-04-16;2025-04;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+92;74;2025-04-18;2025-04;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+93;75;2025-04-18;2025-04;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;fiado;;
+94;75;2025-04-18;2025-04;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+95;76;2025-04-19;2025-04;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+96;77;2025-04-19;2025-04;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+97;78;2025-04-19;2025-04;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+98;79;2025-04-21;2025-04;2025;P08;Painel de macramê pequeno;Decoração;2;Não registrado;159,8;35,27;fiado;;
+99;80;2025-04-21;2025-04;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+100;81;2025-04-25;2025-04;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+101;81;2025-04-25;2025-04;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+102;82;2025-04-25;2025-04;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+103;82;2025-04-25;2025-04;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+104;83;2025-04-26;2025-04;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;cartao;;
+105;84;2025-04-27;2025-04;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+106;84;2025-04-27;2025-04;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+107;85;2025-04-27;2025-04;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;cartao;;
+108;85;2025-04-27;2025-04;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;cartao;;
+109;86;2025-04-28;2025-04;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;fiado;;
+110;87;2025-04-29;2025-04;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+111;88;2025-05-01;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+112;89;2025-05-01;2025-05;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+113;90;2025-05-02;2025-05;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+114;91;2025-05-03;2025-05;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;dinheiro;;
+115;92;2025-05-03;2025-05;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+116;92;2025-05-03;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+117;93;2025-05-03;2025-05;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+118;94;2025-05-03;2025-05;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;cartao;;
+119;95;2025-05-03;2025-05;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+120;95;2025-05-03;2025-05;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+121;96;2025-05-03;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+122;96;2025-05-03;2025-05;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;cartao;;
+123;97;2025-05-03;2025-05;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;cartao;;
+124;97;2025-05-03;2025-05;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;cartao;;
+125;98;2025-05-03;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+126;98;2025-05-03;2025-05;2025;P05;Amigurumi urso;Amigurumi;2;Não registrado;119,8;11,14;dinheiro;;
+127;99;2025-05-03;2025-05;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+128;99;2025-05-03;2025-05;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+129;100;2025-05-03;2025-05;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;cartao;;
+130;100;2025-05-03;2025-05;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;cartao;;
+131;101;2025-05-05;2025-05;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+132;101;2025-05-05;2025-05;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+133;102;2025-05-06;2025-05;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+134;103;2025-05-06;2025-05;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;fiado;;
+135;104;2025-05-09;2025-05;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+136;104;2025-05-09;2025-05;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+137;105;2025-05-09;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+138;106;2025-05-11;2025-05;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+139;107;2025-05-12;2025-05;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;dinheiro;;
+140;108;2025-05-12;2025-05;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;fiado;;
+141;109;2025-05-13;2025-05;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+142;110;2025-05-14;2025-05;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+143;111;2025-05-14;2025-05;2025;P09;Porta-vaso de macramê;Decoração;2;Não registrado;89,8;18,05;dinheiro;;
+144;112;2025-05-15;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+145;113;2025-05-15;2025-05;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+146;114;2025-05-15;2025-05;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+147;115;2025-05-16;2025-05;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;fiado;;
+148;116;2025-05-17;2025-05;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+149;116;2025-05-17;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+150;117;2025-05-17;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+151;117;2025-05-17;2025-05;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+152;118;2025-05-17;2025-05;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+153;118;2025-05-17;2025-05;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+154;119;2025-05-17;2025-05;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+155;120;2025-05-17;2025-05;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+156;120;2025-05-17;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+157;121;2025-05-18;2025-05;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+158;122;2025-05-19;2025-05;2025;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;fiado;;
+159;123;2025-05-22;2025-05;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+160;124;2025-05-23;2025-05;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;dinheiro;;
+161;125;2025-05-23;2025-05;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+162;126;2025-05-24;2025-05;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+163;127;2025-05-28;2025-05;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+164;128;2025-05-31;2025-05;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+165;129;2025-06-01;2025-06;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+166;130;2025-06-04;2025-06;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+167;131;2025-06-06;2025-06;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+168;132;2025-06-06;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+169;132;2025-06-06;2025-06;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+170;133;2025-06-07;2025-06;2025;P02;Bolsa de crochê grande;Bolsas;2;Não registrado;279,8;-75,33;dinheiro;;
+171;134;2025-06-07;2025-06;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+172;135;2025-06-07;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+173;136;2025-06-07;2025-06;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+174;136;2025-06-07;2025-06;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+175;137;2025-06-12;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+176;138;2025-06-13;2025-06;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+177;139;2025-06-14;2025-06;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+178;139;2025-06-14;2025-06;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+179;140;2025-06-14;2025-06;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+180;141;2025-06-14;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;cartao;;
+181;142;2025-06-15;2025-06;2025;P08;Painel de macramê pequeno;Decoração;2;Não registrado;159,8;35,27;fiado;;
+182;142;2025-06-15;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;fiado;;
+183;143;2025-06-16;2025-06;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;fiado;;
+184;144;2025-06-16;2025-06;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+185;145;2025-06-16;2025-06;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+186;146;2025-06-17;2025-06;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+187;147;2025-06-18;2025-06;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+188;147;2025-06-18;2025-06;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+189;148;2025-06-20;2025-06;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;cartao;;
+190;148;2025-06-20;2025-06;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;cartao;;
+191;149;2025-06-20;2025-06;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+192;150;2025-06-20;2025-06;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+193;151;2025-06-21;2025-06;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+194;152;2025-06-21;2025-06;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;dinheiro;;
+195;153;2025-06-21;2025-06;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;cartao;;
+196;153;2025-06-21;2025-06;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;cartao;;
+197;154;2025-06-21;2025-06;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+198;155;2025-06-24;2025-06;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+199;156;2025-06-27;2025-06;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+200;156;2025-06-27;2025-06;2025;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;pix;;
+201;157;2025-06-28;2025-06;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+202;158;2025-06-28;2025-06;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+203;159;2025-06-30;2025-06;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;cartao;;
+204;159;2025-06-30;2025-06;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;cartao;;
+205;160;2025-07-02;2025-07;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;fiado;;
+206;161;2025-07-03;2025-07;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+207;161;2025-07-03;2025-07;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;cartao;;
+208;162;2025-07-03;2025-07;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+209;163;2025-07-03;2025-07;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;dinheiro;;
+210;164;2025-07-05;2025-07;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;dinheiro;;
+211;165;2025-07-05;2025-07;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+212;166;2025-07-11;2025-07;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+213;166;2025-07-11;2025-07;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+214;167;2025-07-13;2025-07;2025;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;pix;;
+215;168;2025-07-14;2025-07;2025;P10;Tapete de barbante redondo;Casa;2;Não registrado;239,8;-23,09;pix;;
+216;169;2025-07-17;2025-07;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+217;170;2025-07-19;2025-07;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+218;171;2025-07-19;2025-07;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+219;172;2025-07-19;2025-07;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+220;172;2025-07-19;2025-07;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+221;173;2025-07-19;2025-07;2025;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;dinheiro;;
+222;173;2025-07-19;2025-07;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;dinheiro;;
+223;174;2025-07-19;2025-07;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+224;175;2025-07-19;2025-07;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+225;175;2025-07-19;2025-07;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+226;176;2025-07-23;2025-07;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+227;177;2025-07-24;2025-07;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+228;178;2025-07-24;2025-07;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+229;178;2025-07-24;2025-07;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+230;179;2025-07-25;2025-07;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;dinheiro;;
+231;179;2025-07-25;2025-07;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;dinheiro;;
+232;180;2025-07-28;2025-07;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;cartao;;
+233;181;2025-07-28;2025-07;2025;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;pix;;
+234;182;2025-07-28;2025-07;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;dinheiro;;
+235;183;2025-07-30;2025-07;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;dinheiro;;
+236;184;2025-07-30;2025-07;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+237;185;2025-07-31;2025-07;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+238;186;2025-07-31;2025-07;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+239;186;2025-07-31;2025-07;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+240;187;2025-07-31;2025-07;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;fiado;;
+241;188;2025-08-02;2025-08;2025;P13;Gorro de crochê;Acessórios;2;Não registrado;99,8;20,94;dinheiro;;
+242;189;2025-08-02;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+243;190;2025-08-02;2025-08;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+244;191;2025-08-05;2025-08;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;fiado;;
+245;191;2025-08-05;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;fiado;;
+246;192;2025-08-05;2025-08;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+247;192;2025-08-05;2025-08;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;fiado;;
+248;193;2025-08-05;2025-08;2025;P11;Cesto organizador de barbante;Casa;2;Não registrado;129,8;-7,88;pix;;
+249;194;2025-08-07;2025-08;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+250;195;2025-08-11;2025-08;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+251;196;2025-08-11;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+252;197;2025-08-12;2025-08;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;fiado;;
+253;197;2025-08-12;2025-08;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;fiado;;
+254;198;2025-08-12;2025-08;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+255;199;2025-08-13;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+256;199;2025-08-13;2025-08;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;pix;;
+257;200;2025-08-16;2025-08;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+258;200;2025-08-16;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+259;201;2025-08-16;2025-08;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;dinheiro;;
+260;201;2025-08-16;2025-08;2025;P02;Bolsa de crochê grande;Bolsas;2;Não registrado;279,8;-75,33;dinheiro;;
+261;202;2025-08-16;2025-08;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+262;202;2025-08-16;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+263;203;2025-08-16;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+264;203;2025-08-16;2025-08;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+265;204;2025-08-16;2025-08;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+266;205;2025-08-16;2025-08;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+267;206;2025-08-19;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+268;206;2025-08-19;2025-08;2025;P01;Bolsa de crochê pequena;Bolsas;2;Não registrado;179,8;-43,59;dinheiro;;
+269;207;2025-08-19;2025-08;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+270;208;2025-08-20;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+271;209;2025-08-22;2025-08;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+272;210;2025-08-23;2025-08;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+273;211;2025-08-25;2025-08;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+274;212;2025-08-27;2025-08;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;fiado;;
+275;212;2025-08-27;2025-08;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+276;213;2025-08-27;2025-08;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+277;214;2025-08-28;2025-08;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+278;214;2025-08-28;2025-08;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+279;215;2025-08-29;2025-08;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;cartao;;
+280;216;2025-08-30;2025-08;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+281;217;2025-08-31;2025-08;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+282;218;2025-09-02;2025-09;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+283;219;2025-09-03;2025-09;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+284;219;2025-09-03;2025-09;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+285;220;2025-09-03;2025-09;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+286;221;2025-09-03;2025-09;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+287;222;2025-09-05;2025-09;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;fiado;;
+288;223;2025-09-06;2025-09;2025;P12;Kit lembrancinha (10 chaveiros);Kits;2;Não registrado;238;72,23;dinheiro;;
+289;224;2025-09-06;2025-09;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+290;225;2025-09-06;2025-09;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;cartao;;
+291;225;2025-09-06;2025-09;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+292;226;2025-09-06;2025-09;2025;P01;Bolsa de crochê pequena;Bolsas;2;Não registrado;179,8;-43,59;dinheiro;;
+293;227;2025-09-06;2025-09;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+294;227;2025-09-06;2025-09;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+295;228;2025-09-10;2025-09;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;dinheiro;;
+296;229;2025-09-15;2025-09;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+297;230;2025-09-16;2025-09;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+298;231;2025-09-18;2025-09;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+299;232;2025-09-20;2025-09;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+300;233;2025-09-20;2025-09;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+301;233;2025-09-20;2025-09;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+302;234;2025-09-20;2025-09;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+303;235;2025-09-23;2025-09;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+304;236;2025-09-24;2025-09;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;fiado;;
+305;237;2025-09-25;2025-09;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+306;238;2025-09-26;2025-09;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+307;238;2025-09-26;2025-09;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+308;239;2025-09-27;2025-09;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+309;240;2025-10-02;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+310;240;2025-10-02;2025-10;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+311;241;2025-10-02;2025-10;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+312;242;2025-10-03;2025-10;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;pix;;
+313;243;2025-10-03;2025-10;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+314;243;2025-10-03;2025-10;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+315;244;2025-10-04;2025-10;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+316;245;2025-10-04;2025-10;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+317;245;2025-10-04;2025-10;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;fiado;;
+318;246;2025-10-04;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;cartao;;
+319;246;2025-10-04;2025-10;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;cartao;;
+320;247;2025-10-04;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;dinheiro;;
+321;247;2025-10-04;2025-10;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+322;248;2025-10-04;2025-10;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;dinheiro;;
+323;248;2025-10-04;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+324;249;2025-10-04;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;cartao;;
+325;250;2025-10-04;2025-10;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;dinheiro;;
+326;251;2025-10-05;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;cartao;;
+327;252;2025-10-05;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+328;253;2025-10-07;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+329;254;2025-10-07;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+330;254;2025-10-07;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;fiado;;
+331;255;2025-10-07;2025-10;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+332;256;2025-10-10;2025-10;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+333;257;2025-10-12;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+334;258;2025-10-13;2025-10;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+335;258;2025-10-13;2025-10;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+336;259;2025-10-13;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+337;259;2025-10-13;2025-10;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+338;260;2025-10-15;2025-10;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;dinheiro;;
+339;260;2025-10-15;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+340;261;2025-10-16;2025-10;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+341;262;2025-10-18;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+342;262;2025-10-18;2025-10;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+343;263;2025-10-18;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+344;263;2025-10-18;2025-10;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+345;264;2025-10-18;2025-10;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+346;264;2025-10-18;2025-10;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+347;265;2025-10-19;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+348;266;2025-10-19;2025-10;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+349;267;2025-10-19;2025-10;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+350;268;2025-10-19;2025-10;2025;P14;Manta de bebê;Bebê;1;Não registrado;189,9;25,96;pix;;
+351;269;2025-10-20;2025-10;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;fiado;;
+352;270;2025-10-20;2025-10;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+353;270;2025-10-20;2025-10;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+354;271;2025-10-20;2025-10;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+355;272;2025-10-23;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+356;273;2025-10-24;2025-10;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+357;273;2025-10-24;2025-10;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+358;274;2025-10-25;2025-10;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+359;275;2025-10-25;2025-10;2025;P05;Amigurumi urso;Amigurumi;2;Não registrado;119,8;11,14;pix;;
+360;276;2025-10-26;2025-10;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+361;277;2025-10-28;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+362;278;2025-10-28;2025-10;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+363;279;2025-10-30;2025-10;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;cartao;;
+364;280;2025-10-31;2025-10;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+365;281;2025-10-31;2025-10;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+366;282;2025-11-01;2025-11;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+367;282;2025-11-01;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;pix;;
+368;283;2025-11-01;2025-11;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+369;284;2025-11-01;2025-11;2025;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;dinheiro;;
+370;285;2025-11-01;2025-11;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;cartao;;
+371;286;2025-11-01;2025-11;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+372;287;2025-11-01;2025-11;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+373;287;2025-11-01;2025-11;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+374;288;2025-11-01;2025-11;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;cartao;;
+375;289;2025-11-01;2025-11;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;cartao;;
+376;289;2025-11-01;2025-11;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;cartao;;
+377;290;2025-11-01;2025-11;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+378;291;2025-11-01;2025-11;2025;P11;Cesto organizador de barbante;Casa;2;Não registrado;129,8;-7,88;dinheiro;;
+379;292;2025-11-02;2025-11;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+380;292;2025-11-02;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+381;293;2025-11-05;2025-11;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;fiado;;
+382;294;2025-11-05;2025-11;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+383;294;2025-11-05;2025-11;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+384;295;2025-11-08;2025-11;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+385;295;2025-11-08;2025-11;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+386;296;2025-11-08;2025-11;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+387;297;2025-11-09;2025-11;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+388;298;2025-11-10;2025-11;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+389;298;2025-11-10;2025-11;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;fiado;;
+390;299;2025-11-12;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;pix;;
+391;300;2025-11-12;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;fiado;;
+392;300;2025-11-12;2025-11;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;fiado;;
+393;301;2025-11-13;2025-11;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;fiado;;
+394;302;2025-11-15;2025-11;2025;P05;Amigurumi urso;Amigurumi;2;Não registrado;119,8;11,14;fiado;;
+395;303;2025-11-15;2025-11;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+396;303;2025-11-15;2025-11;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+397;304;2025-11-15;2025-11;2025;P05;Amigurumi urso;Amigurumi;2;Não registrado;119,8;11,14;pix;;
+398;305;2025-11-15;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;dinheiro;;
+399;306;2025-11-15;2025-11;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+400;307;2025-11-16;2025-11;2025;P10;Tapete de barbante redondo;Casa;2;Não registrado;239,8;-23,09;cartao;;
+401;307;2025-11-16;2025-11;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;cartao;;
+402;308;2025-11-21;2025-11;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+403;309;2025-11-22;2025-11;2025;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;pix;;
+404;310;2025-11-23;2025-11;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+405;310;2025-11-23;2025-11;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+406;311;2025-11-25;2025-11;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+407;312;2025-11-29;2025-11;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+408;313;2025-11-29;2025-11;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+409;314;2025-11-30;2025-11;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+410;314;2025-11-30;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;pix;;
+411;315;2025-11-30;2025-11;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+412;315;2025-11-30;2025-11;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+413;316;2025-12-01;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+414;317;2025-12-02;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+415;317;2025-12-02;2025-12;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+416;318;2025-12-03;2025-12;2025;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;pix;;
+417;319;2025-12-03;2025-12;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+418;320;2025-12-03;2025-12;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+419;321;2025-12-06;2025-12;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+420;322;2025-12-06;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;pix;;
+421;323;2025-12-06;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;2;Não registrado;49,8;13,07;cartao;;
+422;324;2025-12-06;2025-12;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;dinheiro;;
+423;325;2025-12-06;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;pix;;
+424;326;2025-12-06;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;dinheiro;;
+425;326;2025-12-06;2025-12;2025;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;dinheiro;;
+426;327;2025-12-08;2025-12;2025;P11;Cesto organizador de barbante;Casa;2;Não registrado;129,8;-7,88;pix;;
+427;328;2025-12-09;2025-12;2025;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;fiado;;
+428;329;2025-12-09;2025-12;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+429;330;2025-12-09;2025-12;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+430;331;2025-12-09;2025-12;2025;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;fiado;;
+431;331;2025-12-09;2025-12;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;fiado;;
+432;332;2025-12-11;2025-12;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+433;332;2025-12-11;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+434;333;2025-12-12;2025-12;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+435;333;2025-12-12;2025-12;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+436;334;2025-12-12;2025-12;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+437;335;2025-12-12;2025-12;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;cartao;;
+438;335;2025-12-12;2025-12;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;cartao;;
+439;336;2025-12-13;2025-12;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;fiado;;
+440;336;2025-12-13;2025-12;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+441;337;2025-12-14;2025-12;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+442;337;2025-12-14;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+443;338;2025-12-16;2025-12;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+444;338;2025-12-16;2025-12;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;fiado;;
+445;339;2025-12-17;2025-12;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+446;340;2025-12-19;2025-12;2025;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+447;340;2025-12-19;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;pix;;
+448;341;2025-12-19;2025-12;2025;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+449;342;2025-12-20;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;fiado;;
+450;343;2025-12-20;2025-12;2025;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+451;343;2025-12-20;2025-12;2025;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+452;344;2025-12-20;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+453;344;2025-12-20;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;dinheiro;;
+454;345;2025-12-22;2025-12;2025;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+455;346;2025-12-22;2025-12;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+456;347;2025-12-24;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+457;347;2025-12-24;2025-12;2025;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+458;348;2025-12-25;2025-12;2025;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+459;348;2025-12-25;2025-12;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+460;349;2025-12-26;2025-12;2025;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;fiado;;
+461;350;2025-12-28;2025-12;2025;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+462;351;2025-12-28;2025-12;2025;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;cartao;;
+463;352;2025-12-29;2025-12;2025;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+464;353;2025-12-31;2025-12;2025;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+465;354;2026-01-01;2026-01;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+466;355;2026-01-01;2026-01;2026;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+467;356;2026-01-02;2026-01;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;fiado;;
+468;356;2026-01-02;2026-01;2026;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;fiado;;
+469;357;2026-01-03;2026-01;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+470;358;2026-01-03;2026-01;2026;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;cartao;;
+471;358;2026-01-03;2026-01;2026;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;cartao;;
+472;359;2026-01-03;2026-01;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+473;360;2026-01-03;2026-01;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+474;361;2026-01-05;2026-01;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+475;361;2026-01-05;2026-01;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+476;362;2026-01-07;2026-01;2026;P06;Amigurumi coelho;Amigurumi;2;Não registrado;109,8;8,65;pix;;
+477;363;2026-01-09;2026-01;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;pix;;
+478;363;2026-01-09;2026-01;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+479;364;2026-01-13;2026-01;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+480;365;2026-01-14;2026-01;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+481;366;2026-01-15;2026-01;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+482;367;2026-01-17;2026-01;2026;P03;Sousplat de crochê (unidade);Casa;5;Não registrado;124,5;32,69;dinheiro;;
+483;368;2026-01-18;2026-01;2026;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;pix;;
+484;369;2026-01-21;2026-01;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+485;370;2026-01-23;2026-01;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;fiado;;
+486;371;2026-01-25;2026-01;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+487;372;2026-01-25;2026-01;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+488;372;2026-01-25;2026-01;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+489;373;2026-01-26;2026-01;2026;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+490;373;2026-01-26;2026-01;2026;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+491;374;2026-01-29;2026-01;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;fiado;;
+492;375;2026-02-01;2026-02;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+493;376;2026-02-05;2026-02;2026;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;fiado;;
+494;377;2026-02-06;2026-02;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;fiado;;
+495;377;2026-02-06;2026-02;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;fiado;;
+496;378;2026-02-07;2026-02;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+497;379;2026-02-07;2026-02;2026;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+498;379;2026-02-07;2026-02;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+499;380;2026-02-08;2026-02;2026;P08;Painel de macramê pequeno;Decoração;2;Não registrado;159,8;35,27;pix;;
+500;381;2026-02-08;2026-02;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+501;382;2026-02-09;2026-02;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+502;383;2026-02-13;2026-02;2026;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+503;383;2026-02-13;2026-02;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+504;384;2026-02-17;2026-02;2026;P08;Painel de macramê pequeno;Decoração;2;Não registrado;159,8;35,27;pix;;
+505;385;2026-02-17;2026-02;2026;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;dinheiro;;
+506;386;2026-02-18;2026-02;2026;P03;Sousplat de crochê (unidade);Casa;3;Não registrado;74,7;19,61;pix;;
+507;386;2026-02-18;2026-02;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+508;387;2026-02-19;2026-02;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+509;388;2026-02-21;2026-02;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;pix;;
+510;389;2026-02-21;2026-02;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+511;389;2026-02-21;2026-02;2026;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+512;390;2026-02-25;2026-02;2026;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+513;391;2026-02-26;2026-02;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;dinheiro;;
+514;391;2026-02-26;2026-02;2026;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+515;392;2026-03-02;2026-03;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+516;392;2026-03-02;2026-03;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+517;393;2026-03-03;2026-03;2026;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;cartao;;
+518;394;2026-03-05;2026-03;2026;P08;Painel de macramê pequeno;Decoração;2;Não registrado;159,8;35,27;pix;;
+519;395;2026-03-07;2026-03;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+520;396;2026-03-07;2026-03;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+521;396;2026-03-07;2026-03;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+522;397;2026-03-07;2026-03;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+523;398;2026-03-07;2026-03;2026;P02;Bolsa de crochê grande;Bolsas;1;Não registrado;139,9;-37,67;dinheiro;;
+524;399;2026-03-07;2026-03;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+525;399;2026-03-07;2026-03;2026;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;dinheiro;;
+526;400;2026-03-07;2026-03;2026;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+527;401;2026-03-07;2026-03;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;cartao;;
+528;402;2026-03-07;2026-03;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;dinheiro;;
+529;403;2026-03-07;2026-03;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+530;404;2026-03-11;2026-03;2026;P07;Chaveiro de crochê;Acessórios;2;Não registrado;29,8;11,11;pix;;
+531;405;2026-03-13;2026-03;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+532;405;2026-03-13;2026-03;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+533;406;2026-03-14;2026-03;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+534;406;2026-03-14;2026-03;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+535;407;2026-03-19;2026-03;2026;P01;Bolsa de crochê pequena;Bolsas;1;Não registrado;89,9;-21,8;pix;;
+536;408;2026-03-20;2026-03;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;fiado;;
+537;409;2026-03-20;2026-03;2026;P10;Tapete de barbante redondo;Casa;1;Não registrado;119,9;-11,55;pix;;
+538;410;2026-03-20;2026-03;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;pix;;
+539;410;2026-03-20;2026-03;2026;P03;Sousplat de crochê (unidade);Casa;4;Não registrado;99,6;26,15;pix;;
+540;411;2026-03-21;2026-03;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+541;412;2026-03-22;2026-03;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+542;413;2026-03-23;2026-03;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+543;414;2026-03-25;2026-03;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+544;415;2026-03-27;2026-03;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Não registrado;119;36,11;pix;;
+545;415;2026-03-27;2026-03;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+546;416;2026-03-31;2026-03;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Não registrado;69,8;30,67;fiado;;
+547;417;2026-04-03;2026-04;2026;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+548;418;2026-04-03;2026-04;2026;P13;Gorro de crochê;Acessórios;1;Não registrado;49,9;10,47;pix;;
+549;419;2026-04-04;2026-04;2026;P03;Sousplat de crochê (unidade);Casa;6;Não registrado;149,4;39,22;pix;;
+550;419;2026-04-04;2026-04;2026;P07;Chaveiro de crochê;Acessórios;1;Não registrado;14,9;5,56;pix;;
+551;420;2026-04-04;2026-04;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Não registrado;34,9;15,34;dinheiro;;
+552;421;2026-04-04;2026-04;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;pix;;
+553;422;2026-04-04;2026-04;2026;P14;Manta de bebê;Bebê;2;Não registrado;379,8;51,93;dinheiro;;
+554;422;2026-04-04;2026-04;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;dinheiro;;
+555;423;2026-04-04;2026-04;2026;P05;Amigurumi urso;Amigurumi;1;Não registrado;59,9;5,57;cartao;;
+556;424;2026-04-05;2026-04;2026;P07;Chaveiro de crochê;Acessórios;3;Não registrado;44,7;16,67;pix;;
+557;425;2026-04-05;2026-04;2026;P08;Painel de macramê pequeno;Decoração;1;Não registrado;79,9;17,63;pix;;
+558;426;2026-04-07;2026-04;2026;P09;Porta-vaso de macramê;Decoração;1;Não registrado;44,9;9,03;pix;;
+559;427;2026-04-08;2026-04;2026;P11;Cesto organizador de barbante;Casa;1;Não registrado;64,9;-3,94;pix;;
+560;428;2026-04-08;2026-04;2026;P06;Amigurumi coelho;Amigurumi;1;Não registrado;54,9;4,33;pix;;
+561;429;2026-04-10;2026-04;2026;P04;Jogo de porta-copos (4 un.);Casa;2;WhatsApp;69,8;30,67;dinheiro;;
+562;430;2026-04-12;2026-04;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;cartao;;
+563;430;2026-04-12;2026-04;2026;P07;Chaveiro de crochê;Acessórios;2;Instagram;29,8;11,11;cartao;;
+564;431;2026-04-14;2026-04;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;dinheiro;;
+565;432;2026-04-15;2026-04;2026;P07;Chaveiro de crochê;Acessórios;2;Instagram;29,8;11,11;cartao;;
+566;432;2026-04-15;2026-04;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;cartao;;
+567;433;2026-04-17;2026-04;2026;P06;Amigurumi coelho;Amigurumi;1;WhatsApp;62,9;12,13;dinheiro;;
+568;434;2026-04-17;2026-04;2026;P10;Tapete de barbante redondo;Casa;1;Indicação;136,9;5,03;pix;;
+569;435;2026-04-18;2026-04;2026;P10;Tapete de barbante redondo;Casa;1;Feira local;136,9;5,03;pix;;
+570;435;2026-04-18;2026-04;2026;P13;Gorro de crochê;Acessórios;2;Feira local;99,8;20,94;pix;;
+571;436;2026-04-18;2026-04;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;dinheiro;;
+572;437;2026-04-18;2026-04;2026;P10;Tapete de barbante redondo;Casa;1;Feira local;136,9;5,03;dinheiro;;
+573;438;2026-04-20;2026-04;2026;P07;Chaveiro de crochê;Acessórios;2;Encomenda presencial;29,8;11,11;pix;;
+574;439;2026-04-21;2026-04;2026;P14;Manta de bebê;Bebê;1;Indicação;206,9;42,54;cartao;;
+575;440;2026-04-21;2026-04;2026;P14;Manta de bebê;Bebê;1;Instagram;206,9;42,54;pix;;
+576;441;2026-04-22;2026-04;2026;P03;Sousplat de crochê (unidade);Casa;4;WhatsApp;99,6;26,15;pix;;
+577;441;2026-04-22;2026-04;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;pix;;
+578;442;2026-04-23;2026-04;2026;P04;Jogo de porta-copos (4 un.);Casa;1;WhatsApp;34,9;15,34;pix;;
+579;442;2026-04-23;2026-04;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;pix;;
+580;443;2026-04-24;2026-04;2026;P07;Chaveiro de crochê;Acessórios;2;Instagram;29,8;11,11;pix;;
+581;444;2026-04-25;2026-04;2026;P03;Sousplat de crochê (unidade);Casa;2;Instagram;49,8;13,07;fiado;PF;não se aplica
+582;445;2026-04-27;2026-04;2026;P06;Amigurumi coelho;Amigurumi;1;Indicação;62,9;12,13;dinheiro;PJ;emitida
+583;446;2026-04-28;2026-04;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;fiado;PF;não se aplica
+584;447;2026-05-02;2026-05;2026;P02;Bolsa de crochê grande;Bolsas;1;WhatsApp;159,9;-18,17;pix;PF;não se aplica
+585;448;2026-05-02;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;fiado;PF;não se aplica
+586;448;2026-05-02;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Instagram;34,9;15,34;fiado;PF;não se aplica
+587;449;2026-05-02;2026-05;2026;P08;Painel de macramê pequeno;Decoração;1;Feira local;79,9;17,63;dinheiro;PF;não se aplica
+588;450;2026-05-02;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;pix;PF;não se aplica
+589;451;2026-05-02;2026-05;2026;P06;Amigurumi coelho;Amigurumi;1;Feira local;62,9;12,13;pix;PF;não se aplica
+590;452;2026-05-02;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;dinheiro;PF;não se aplica
+591;453;2026-05-05;2026-05;2026;P13;Gorro de crochê;Acessórios;2;WhatsApp;99,8;20,94;fiado;PF;não se aplica
+592;454;2026-05-06;2026-05;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;fiado;PF;não se aplica
+593;454;2026-05-06;2026-05;2026;P10;Tapete de barbante redondo;Casa;1;Instagram;136,9;5,03;fiado;PF;não se aplica
+594;455;2026-05-06;2026-05;2026;P02;Bolsa de crochê grande;Bolsas;1;Indicação;159,9;-18,17;cartao;PF;não se aplica
+595;455;2026-05-06;2026-05;2026;P06;Amigurumi coelho;Amigurumi;2;Indicação;125,8;24,25;cartao;PF;não se aplica
+596;456;2026-05-07;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Encomenda presencial;49,9;10,47;pix;PF;não se aplica
+597;457;2026-05-07;2026-05;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;pix;PF;não se aplica
+598;458;2026-05-07;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Instagram;69,8;30,67;pix;PF;não se aplica
+599;458;2026-05-07;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+600;459;2026-05-08;2026-05;2026;P05;Amigurumi urso;Amigurumi;1;Indicação;67,9;13,37;pix;PF;não se aplica
+601;459;2026-05-08;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Indicação;34,9;15,34;pix;PF;não se aplica
+602;460;2026-05-08;2026-05;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+603;460;2026-05-08;2026-05;2026;P02;Bolsa de crochê grande;Bolsas;1;WhatsApp;159,9;-18,17;pix;PF;não se aplica
+604;461;2026-05-09;2026-05;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Encomenda presencial;119;36,11;pix;PF;não se aplica
+605;461;2026-05-09;2026-05;2026;P09;Porta-vaso de macramê;Decoração;1;Encomenda presencial;44,9;9,03;pix;PF;não se aplica
+606;462;2026-05-09;2026-05;2026;P06;Amigurumi coelho;Amigurumi;2;WhatsApp;125,8;24,25;fiado;PF;não se aplica
+607;463;2026-05-09;2026-05;2026;P09;Porta-vaso de macramê;Decoração;1;Indicação;44,9;9,03;pix;PF;não se aplica
+608;464;2026-05-11;2026-05;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+609;464;2026-05-11;2026-05;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;pix;PF;não se aplica
+610;465;2026-05-11;2026-05;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Instagram;119;36,11;pix;PF;não se aplica
+611;465;2026-05-11;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Instagram;69,8;30,67;pix;PF;não se aplica
+612;466;2026-05-12;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+613;466;2026-05-12;2026-05;2026;P09;Porta-vaso de macramê;Decoração;1;Instagram;44,9;9,03;pix;PF;não se aplica
+614;467;2026-05-14;2026-05;2026;P03;Sousplat de crochê (unidade);Casa;4;WhatsApp;99,6;26,15;pix;PF;não se aplica
+615;468;2026-05-15;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+616;469;2026-05-16;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Encomenda presencial;49,9;10,47;dinheiro;PF;não se aplica
+617;470;2026-05-16;2026-05;2026;P11;Cesto organizador de barbante;Casa;2;Instagram;147,8;9,67;pix;PF;não se aplica
+618;471;2026-05-16;2026-05;2026;P07;Chaveiro de crochê;Acessórios;2;Feira local;29,8;11,11;pix;PF;não se aplica
+619;472;2026-05-17;2026-05;2026;P08;Painel de macramê pequeno;Decoração;1;WhatsApp;79,9;17,63;cartao;PJ;emitida
+620;472;2026-05-17;2026-05;2026;P11;Cesto organizador de barbante;Casa;1;WhatsApp;73,9;4,83;cartao;PJ;emitida
+621;473;2026-05-17;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Indicação;34,9;15,34;pix;PF;não se aplica
+622;473;2026-05-17;2026-05;2026;P01;Bolsa de crochê pequena;Bolsas;2;Indicação;205,8;-18,25;pix;PF;não se aplica
+623;474;2026-05-18;2026-05;2026;P14;Manta de bebê;Bebê;1;Instagram;206,9;42,54;pix;PJ;emitida
+624;475;2026-05-19;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;1;WhatsApp;34,9;15,34;pix;PJ;emitida
+625;476;2026-05-20;2026-05;2026;P08;Painel de macramê pequeno;Decoração;2;WhatsApp;159,8;35,27;pix;PF;não se aplica
+626;477;2026-05-21;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Indicação;49,9;10,47;pix;PF;não se aplica
+627;478;2026-05-21;2026-05;2026;P11;Cesto organizador de barbante;Casa;1;WhatsApp;73,9;4,83;dinheiro;PF;não se aplica
+628;479;2026-05-25;2026-05;2026;P10;Tapete de barbante redondo;Casa;1;Instagram;136,9;5,03;dinheiro;PF;não se aplica
+629;479;2026-05-25;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;dinheiro;PF;não se aplica
+630;480;2026-05-26;2026-05;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+631;480;2026-05-26;2026-05;2026;P04;Jogo de porta-copos (4 un.);Casa;1;WhatsApp;34,9;15,34;pix;PF;não se aplica
+632;481;2026-05-27;2026-05;2026;P07;Chaveiro de crochê;Acessórios;1;Indicação;14,9;5,56;cartao;PF;não se aplica
+633;482;2026-05-28;2026-05;2026;P08;Painel de macramê pequeno;Decoração;1;Instagram;79,9;17,63;pix;PF;não se aplica
+634;483;2026-05-30;2026-05;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+635;484;2026-06-02;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;pix;PF;não se aplica
+636;484;2026-06-02;2026-06;2026;P08;Painel de macramê pequeno;Decoração;1;WhatsApp;79,9;17,63;pix;PF;não se aplica
+637;485;2026-06-06;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;cartao;PF;não se aplica
+638;486;2026-06-06;2026-06;2026;P07;Chaveiro de crochê;Acessórios;1;Feira local;14,9;5,56;cartao;PF;não se aplica
+639;487;2026-06-06;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;pix;PF;não se aplica
+640;488;2026-06-06;2026-06;2026;P14;Manta de bebê;Bebê;1;Feira local;206,9;42,54;pix;PJ;pendente
+641;489;2026-06-08;2026-06;2026;P14;Manta de bebê;Bebê;1;WhatsApp;206,9;42,54;pix;PF;não se aplica
+642;490;2026-06-08;2026-06;2026;P02;Bolsa de crochê grande;Bolsas;1;Encomenda presencial;159,9;-18,17;cartao;PF;não se aplica
+643;491;2026-06-12;2026-06;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;dinheiro;PF;não se aplica
+644;492;2026-06-12;2026-06;2026;P06;Amigurumi coelho;Amigurumi;1;Indicação;62,9;12,13;pix;PF;não se aplica
+645;493;2026-06-16;2026-06;2026;P01;Bolsa de crochê pequena;Bolsas;1;Indicação;102,9;-9,12;pix;PF;não se aplica
+646;494;2026-06-18;2026-06;2026;P14;Manta de bebê;Bebê;1;WhatsApp;206,9;42,54;dinheiro;PF;não se aplica
+647;494;2026-06-18;2026-06;2026;P07;Chaveiro de crochê;Acessórios;1;WhatsApp;14,9;5,56;dinheiro;PF;não se aplica
+648;495;2026-06-19;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;Instagram;44,9;9,03;fiado;PF;não se aplica
+649;496;2026-06-19;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;Indicação;44,9;9,03;fiado;PF;não se aplica
+650;496;2026-06-19;2026-06;2026;P14;Manta de bebê;Bebê;2;Indicação;413,8;85,07;fiado;PF;não se aplica
+651;497;2026-06-20;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;dinheiro;PF;não se aplica
+652;498;2026-06-20;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;dinheiro;PF;não se aplica
+653;499;2026-06-20;2026-06;2026;P11;Cesto organizador de barbante;Casa;1;Feira local;73,9;4,83;pix;PF;não se aplica
+654;500;2026-06-20;2026-06;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Feira local;34,9;15,34;pix;PF;não se aplica
+655;500;2026-06-20;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;pix;PF;não se aplica
+656;501;2026-06-20;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;cartao;PF;não se aplica
+657;501;2026-06-20;2026-06;2026;P07;Chaveiro de crochê;Acessórios;2;Feira local;29,8;11,11;cartao;PF;não se aplica
+658;502;2026-06-20;2026-06;2026;P06;Amigurumi coelho;Amigurumi;2;Feira local;125,8;24,25;dinheiro;PF;não se aplica
+659;502;2026-06-20;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;dinheiro;PF;não se aplica
+660;503;2026-06-20;2026-06;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Feira local;119;36,11;pix;PF;não se aplica
+661;503;2026-06-20;2026-06;2026;P05;Amigurumi urso;Amigurumi;1;Feira local;67,9;13,37;pix;PF;não se aplica
+662;504;2026-06-22;2026-06;2026;P03;Sousplat de crochê (unidade);Casa;5;Instagram;124,5;32,69;pix;PF;não se aplica
+663;505;2026-06-22;2026-06;2026;P07;Chaveiro de crochê;Acessórios;3;Encomenda presencial;44,7;16,67;pix;PF;não se aplica
+664;505;2026-06-22;2026-06;2026;P13;Gorro de crochê;Acessórios;2;Encomenda presencial;99,8;20,94;pix;PF;não se aplica
+665;506;2026-06-23;2026-06;2026;P04;Jogo de porta-copos (4 un.);Casa;1;WhatsApp;34,9;15,34;pix;PF;não se aplica
+666;506;2026-06-23;2026-06;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;pix;PF;não se aplica
+667;507;2026-06-24;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;cartao;PF;não se aplica
+668;508;2026-06-25;2026-06;2026;P11;Cesto organizador de barbante;Casa;1;WhatsApp;73,9;4,83;pix;PF;não se aplica
+669;508;2026-06-25;2026-06;2026;P06;Amigurumi coelho;Amigurumi;1;WhatsApp;62,9;12,13;pix;PF;não se aplica
+670;509;2026-06-27;2026-06;2026;P13;Gorro de crochê;Acessórios;2;WhatsApp;99,8;20,94;pix;PF;não se aplica
+671;510;2026-06-27;2026-06;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;cartao;PF;não se aplica
+672;510;2026-06-27;2026-06;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Instagram;119;36,11;cartao;PF;não se aplica
+673;511;2026-06-28;2026-06;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;dinheiro;PF;não se aplica
+674;512;2026-07-01;2026-07;2026;P14;Manta de bebê;Bebê;1;Indicação;206,9;42,54;pix;PF;não se aplica
+675;513;2026-07-02;2026-07;2026;P11;Cesto organizador de barbante;Casa;1;WhatsApp;73,9;4,83;dinheiro;PF;não se aplica
+676;514;2026-07-04;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+677;514;2026-07-04;2026-07;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;pix;PF;não se aplica
+678;515;2026-07-04;2026-07;2026;P07;Chaveiro de crochê;Acessórios;3;Feira local;44,7;16,67;pix;PJ;pendente
+679;515;2026-07-04;2026-07;2026;P03;Sousplat de crochê (unidade);Casa;6;Feira local;149,4;39,22;pix;PJ;pendente
+680;516;2026-07-04;2026-07;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;cartao;PF;não se aplica
+681;517;2026-07-04;2026-07;2026;P07;Chaveiro de crochê;Acessórios;1;Feira local;14,9;5,56;dinheiro;PF;não se aplica
+682;518;2026-07-04;2026-07;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;pix;PF;não se aplica
+683;519;2026-07-04;2026-07;2026;P07;Chaveiro de crochê;Acessórios;1;Feira local;14,9;5,56;pix;PF;não se aplica
+684;519;2026-07-04;2026-07;2026;P06;Amigurumi coelho;Amigurumi;1;Feira local;62,9;12,13;pix;PF;não se aplica
+685;520;2026-07-04;2026-07;2026;P06;Amigurumi coelho;Amigurumi;2;Feira local;125,8;24,25;pix;PF;não se aplica
+686;521;2026-07-06;2026-07;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Indicação;34,9;15,34;pix;PF;não se aplica
+687;522;2026-07-07;2026-07;2026;P09;Porta-vaso de macramê;Decoração;1;Encomenda presencial;44,9;9,03;pix;PF;não se aplica
+688;523;2026-07-08;2026-07;2026;P07;Chaveiro de crochê;Acessórios;1;WhatsApp;14,9;5,56;fiado;PF;não se aplica
+689;524;2026-07-11;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+690;525;2026-07-16;2026-07;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;pix;PF;não se aplica
+691;525;2026-07-16;2026-07;2026;P03;Sousplat de crochê (unidade);Casa;4;WhatsApp;99,6;26,15;pix;PF;não se aplica
+692;526;2026-07-16;2026-07;2026;P14;Manta de bebê;Bebê;2;WhatsApp;413,8;85,07;pix;PF;não se aplica
+693;527;2026-07-17;2026-07;2026;P04;Jogo de porta-copos (4 un.);Casa;1;WhatsApp;34,9;15,34;fiado;PF;não se aplica
+694;527;2026-07-17;2026-07;2026;P06;Amigurumi coelho;Amigurumi;1;WhatsApp;62,9;12,13;fiado;PF;não se aplica
+695;528;2026-07-17;2026-07;2026;P14;Manta de bebê;Bebê;1;Indicação;206,9;42,54;dinheiro;PJ;emitida
+696;528;2026-07-17;2026-07;2026;P08;Painel de macramê pequeno;Decoração;1;Indicação;79,9;17,63;dinheiro;PJ;emitida
+697;529;2026-07-17;2026-07;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Instagram;34,9;15,34;pix;PF;não se aplica
+698;530;2026-07-18;2026-07;2026;P01;Bolsa de crochê pequena;Bolsas;1;Feira local;102,9;-9,12;pix;PF;não se aplica
+699;531;2026-07-18;2026-07;2026;P05;Amigurumi urso;Amigurumi;1;Feira local;67,9;13,37;dinheiro;PF;não se aplica
+700;532;2026-07-18;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;cartao;PF;não se aplica
+701;532;2026-07-18;2026-07;2026;P02;Bolsa de crochê grande;Bolsas;1;Feira local;159,9;-18,17;cartao;PF;não se aplica
+702;533;2026-07-18;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;cartao;PF;não se aplica
+703;534;2026-07-18;2026-07;2026;P09;Porta-vaso de macramê;Decoração;2;Feira local;89,8;18,05;pix;PF;não se aplica
+704;535;2026-07-20;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;fiado;PF;não se aplica
+705;536;2026-07-20;2026-07;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+706;537;2026-07-23;2026-07;2026;P14;Manta de bebê;Bebê;1;Encomenda presencial;206,9;42,54;cartao;PF;não se aplica
+707;538;2026-07-24;2026-07;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;pix;PF;não se aplica
+708;539;2026-07-24;2026-07;2026;P05;Amigurumi urso;Amigurumi;1;Indicação;67,9;13,37;cartao;PF;não se aplica
+709;540;2026-07-25;2026-07;2026;P10;Tapete de barbante redondo;Casa;1;Instagram;136,9;5,03;fiado;PF;não se aplica
+710;540;2026-07-25;2026-07;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;fiado;PF;não se aplica
+711;541;2026-07-28;2026-07;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+712;541;2026-07-28;2026-07;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Instagram;119;36,11;pix;PF;não se aplica
+713;542;2026-07-29;2026-07;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;cartao;PF;não se aplica
+714;543;2026-08-01;2026-08;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;dinheiro;PF;não se aplica
+715;543;2026-08-01;2026-08;2026;P04;Jogo de porta-copos (4 un.);Casa;2;WhatsApp;69,8;30,67;dinheiro;PF;não se aplica
+716;544;2026-08-01;2026-08;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+717;545;2026-08-01;2026-08;2026;P11;Cesto organizador de barbante;Casa;1;Feira local;73,9;4,83;pix;PF;não se aplica
+718;545;2026-08-01;2026-08;2026;P02;Bolsa de crochê grande;Bolsas;1;Feira local;159,9;-18,17;pix;PF;não se aplica
+719;546;2026-08-01;2026-08;2026;P05;Amigurumi urso;Amigurumi;1;Feira local;67,9;13,37;pix;PF;não se aplica
+720;547;2026-08-01;2026-08;2026;P02;Bolsa de crochê grande;Bolsas;1;Feira local;159,9;-18,17;pix;PF;não se aplica
+721;548;2026-08-01;2026-08;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;pix;PF;não se aplica
+722;549;2026-08-01;2026-08;2026;P07;Chaveiro de crochê;Acessórios;3;Feira local;44,7;16,67;dinheiro;PF;não se aplica
+723;550;2026-08-02;2026-08;2026;P06;Amigurumi coelho;Amigurumi;1;WhatsApp;62,9;12,13;cartao;PF;não se aplica
+724;550;2026-08-02;2026-08;2026;P02;Bolsa de crochê grande;Bolsas;2;WhatsApp;319,8;-36,33;cartao;PF;não se aplica
+725;551;2026-08-06;2026-08;2026;P08;Painel de macramê pequeno;Decoração;2;Encomenda presencial;159,8;35,27;pix;PF;não se aplica
+726;552;2026-08-07;2026-08;2026;P13;Gorro de crochê;Acessórios;1;Instagram;49,9;10,47;pix;PF;não se aplica
+727;553;2026-08-08;2026-08;2026;P14;Manta de bebê;Bebê;1;Instagram;206,9;42,54;pix;PF;não se aplica
+728;553;2026-08-08;2026-08;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Instagram;34,9;15,34;pix;PF;não se aplica
+729;554;2026-08-09;2026-08;2026;P03;Sousplat de crochê (unidade);Casa;6;Indicação;149,4;39,22;cartao;PF;não se aplica
+730;555;2026-08-10;2026-08;2026;P12;Kit lembrancinha (10 chaveiros);Kits;2;Indicação;238;72,23;dinheiro;PF;não se aplica
+731;556;2026-08-10;2026-08;2026;P07;Chaveiro de crochê;Acessórios;3;Encomenda presencial;44,7;16,67;pix;PF;não se aplica
+732;556;2026-08-10;2026-08;2026;P06;Amigurumi coelho;Amigurumi;1;Encomenda presencial;62,9;12,13;pix;PF;não se aplica
+733;557;2026-08-12;2026-08;2026;P08;Painel de macramê pequeno;Decoração;1;WhatsApp;79,9;17,63;fiado;PF;não se aplica
+734;558;2026-08-13;2026-08;2026;P05;Amigurumi urso;Amigurumi;1;Instagram;67,9;13,37;dinheiro;PF;não se aplica
+735;559;2026-08-15;2026-08;2026;P14;Manta de bebê;Bebê;1;Indicação;206,9;42,54;pix;PF;não se aplica
+736;560;2026-08-15;2026-08;2026;P04;Jogo de porta-copos (4 un.);Casa;2;Feira local;69,8;30,67;dinheiro;PF;não se aplica
+737;561;2026-08-17;2026-08;2026;P07;Chaveiro de crochê;Acessórios;2;Instagram;29,8;11,11;pix;PF;não se aplica
+738;562;2026-08-17;2026-08;2026;P02;Bolsa de crochê grande;Bolsas;1;Instagram;159,9;-18,17;dinheiro;PF;não se aplica
+739;563;2026-08-28;2026-08;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;fiado;PF;não se aplica
+740;564;2026-08-29;2026-08;2026;P13;Gorro de crochê;Acessórios;1;Indicação;49,9;10,47;cartao;PF;não se aplica
+741;564;2026-08-29;2026-08;2026;P03;Sousplat de crochê (unidade);Casa;4;Indicação;99,6;26,15;cartao;PF;não se aplica
+742;565;2026-09-02;2026-09;2026;P14;Manta de bebê;Bebê;1;WhatsApp;206,9;42,54;pix;PF;não se aplica
+743;566;2026-09-04;2026-09;2026;P09;Porta-vaso de macramê;Decoração;1;WhatsApp;44,9;9,03;pix;PF;não se aplica
+744;566;2026-09-04;2026-09;2026;P10;Tapete de barbante redondo;Casa;1;WhatsApp;136,9;5,03;pix;PF;não se aplica
+745;567;2026-09-05;2026-09;2026;P13;Gorro de crochê;Acessórios;1;WhatsApp;49,9;10,47;dinheiro;PF;não se aplica
+746;568;2026-09-05;2026-09;2026;P13;Gorro de crochê;Acessórios;1;Feira local;49,9;10,47;cartao;PF;não se aplica
+747;569;2026-09-05;2026-09;2026;P08;Painel de macramê pequeno;Decoração;1;Feira local;79,9;17,63;cartao;PF;não se aplica
+748;570;2026-09-05;2026-09;2026;P08;Painel de macramê pequeno;Decoração;1;Feira local;79,9;17,63;pix;PF;não se aplica
+749;571;2026-09-05;2026-09;2026;P07;Chaveiro de crochê;Acessórios;2;Feira local;29,8;11,11;pix;PF;não se aplica
+750;572;2026-09-05;2026-09;2026;P14;Manta de bebê;Bebê;2;Feira local;413,8;85,07;dinheiro;PF;não se aplica
+751;573;2026-09-05;2026-09;2026;P09;Porta-vaso de macramê;Decoração;1;Feira local;44,9;9,03;pix;PF;não se aplica
+752;573;2026-09-05;2026-09;2026;P08;Painel de macramê pequeno;Decoração;1;Feira local;79,9;17,63;pix;PF;não se aplica
+753;574;2026-09-05;2026-09;2026;P03;Sousplat de crochê (unidade);Casa;2;Feira local;49,8;13,07;pix;PF;não se aplica
+754;574;2026-09-05;2026-09;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Feira local;34,9;15,34;pix;PF;não se aplica
+755;575;2026-09-06;2026-09;2026;P03;Sousplat de crochê (unidade);Casa;3;Indicação;74,7;19,61;pix;PF;não se aplica
+756;576;2026-09-07;2026-09;2026;P02;Bolsa de crochê grande;Bolsas;2;WhatsApp;319,8;-36,33;pix;PF;não se aplica
+757;577;2026-09-09;2026-09;2026;P04;Jogo de porta-copos (4 un.);Casa;1;Indicação;34,9;15,34;cartao;PJ;emitida
+758;578;2026-09-09;2026-09;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Encomenda presencial;119;36,11;fiado;PF;não se aplica
+759;578;2026-09-09;2026-09;2026;P09;Porta-vaso de macramê;Decoração;1;Encomenda presencial;44,9;9,03;fiado;PF;não se aplica
+760;579;2026-09-10;2026-09;2026;P03;Sousplat de crochê (unidade);Casa;2;Instagram;49,8;13,07;pix;PJ;emitida
+761;579;2026-09-10;2026-09;2026;P07;Chaveiro de crochê;Acessórios;3;Instagram;44,7;16,67;pix;PJ;emitida
+762;580;2026-09-12;2026-09;2026;P07;Chaveiro de crochê;Acessórios;3;WhatsApp;44,7;16,67;pix;PF;não se aplica
+763;580;2026-09-12;2026-09;2026;P13;Gorro de crochê;Acessórios;2;WhatsApp;99,8;20,94;pix;PF;não se aplica
+764;581;2026-09-13;2026-09;2026;P01;Bolsa de crochê pequena;Bolsas;1;Instagram;102,9;-9,12;pix;PF;não se aplica
+765;581;2026-09-13;2026-09;2026;P12;Kit lembrancinha (10 chaveiros);Kits;1;Instagram;119;36,11;pix;PF;não se aplica
+766;582;2026-09-14;2026-09;2026;P06;Amigurumi coelho;Amigurumi;1;WhatsApp;62,9;12,13;pix;PF;não se aplica
+767;582;2026-09-14;2026-09;2026;P07;Chaveiro de crochê;Acessórios;2;WhatsApp;29,8;11,11;pix;PF;não se aplica
+768;583;2026-09-15;2026-09;2026;P11;Cesto organizador de barbante;Casa;1;Instagram;73,9;4,83;dinheiro;PF;não se aplica
