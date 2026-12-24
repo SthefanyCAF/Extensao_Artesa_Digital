@@ -1,0 +1,769 @@
+﻿pedido;data;codigo_produto;qtd;preco_unitario;origem;forma_pagamento;tipo_cliente;nota_fiscal
+1;04/01/2025;P04;1;34,90;Não registrado;cartao;;
+2;04/01/2025;P10;1;119,90;Não registrado;dinheiro;;
+3;04/01/2025;P04;1;34,90;Não registrado;cartao;;
+4;04/01/2025;P01;1;89,90;Não registrado;pix;;
+4;04/01/2025;P04;2;34,90;Não registrado;pix;;
+5;12/01/2025;P04;1;34,90;Não registrado;pix;;
+6;13/01/2025;P01;1;89,90;Não registrado;pix;;
+7;14/01/2025;P07;1;14,90;Não registrado;dinheiro;;
+7;14/01/2025;P03;3;24,90;Não registrado;dinheiro;;
+8;15/01/2025;P14;1;189,90;Não registrado;pix;;
+9;16/01/2025;P07;2;14,90;Não registrado;pix;;
+10;17/01/2025;P09;1;44,90;Não registrado;pix;;
+10;17/01/2025;P08;1;79,90;Não registrado;pix;;
+11;18/01/2025;P03;6;24,90;Não registrado;fiado;;
+12;18/01/2025;P04;1;34,90;Não registrado;pix;;
+13;18/01/2025;P03;6;24,90;Não registrado;pix;;
+13;18/01/2025;P07;1;14,90;Não registrado;pix;;
+14;18/01/2025;P09;1;44,90;Não registrado;cartao;;
+14;18/01/2025;P07;2;14,90;Não registrado;cartao;;
+15;18/01/2025;P06;2;54,90;Não registrado;dinheiro;;
+15;18/01/2025;P04;2;34,90;Não registrado;dinheiro;;
+16;18/01/2025;P07;1;14,90;Não registrado;pix;;
+17;25/01/2025;P06;2;54,90;Não registrado;pix;;
+18;25/01/2025;P13;2;49,90;Não registrado;pix;;
+19;01/02/2025;P12;1;119,00;Não registrado;pix;;
+19;01/02/2025;P10;1;119,90;Não registrado;pix;;
+20;01/02/2025;P09;1;44,90;Não registrado;dinheiro;;
+20;01/02/2025;P04;1;34,90;Não registrado;dinheiro;;
+21;01/02/2025;P04;1;34,90;Não registrado;dinheiro;;
+22;03/02/2025;P07;3;14,90;Não registrado;pix;;
+22;03/02/2025;P01;2;89,90;Não registrado;pix;;
+23;06/02/2025;P08;1;79,90;Não registrado;pix;;
+24;07/02/2025;P07;2;14,90;Não registrado;pix;;
+25;10/02/2025;P12;1;119,00;Não registrado;pix;;
+26;10/02/2025;P13;1;49,90;Não registrado;pix;;
+27;12/02/2025;P03;6;24,90;Não registrado;pix;;
+28;15/02/2025;P05;1;59,90;Não registrado;fiado;;
+29;15/02/2025;P12;1;119,00;Não registrado;pix;;
+30;15/02/2025;P04;1;34,90;Não registrado;cartao;;
+31;15/02/2025;P08;1;79,90;Não registrado;dinheiro;;
+32;16/02/2025;P13;1;49,90;Não registrado;fiado;;
+32;16/02/2025;P09;2;44,90;Não registrado;fiado;;
+33;16/02/2025;P08;1;79,90;Não registrado;pix;;
+34;18/02/2025;P08;1;79,90;Não registrado;pix;;
+35;21/02/2025;P04;1;34,90;Não registrado;pix;;
+35;21/02/2025;P07;1;14,90;Não registrado;pix;;
+36;21/02/2025;P13;2;49,90;Não registrado;fiado;;
+37;23/02/2025;P06;1;54,90;Não registrado;fiado;;
+38;24/02/2025;P08;1;79,90;Não registrado;pix;;
+39;26/02/2025;P01;1;89,90;Não registrado;pix;;
+40;27/02/2025;P09;1;44,90;Não registrado;dinheiro;;
+41;01/03/2025;P01;1;89,90;Não registrado;pix;;
+42;01/03/2025;P09;1;44,90;Não registrado;pix;;
+43;01/03/2025;P12;1;119,00;Não registrado;dinheiro;;
+44;03/03/2025;P11;1;64,90;Não registrado;dinheiro;;
+45;04/03/2025;P12;1;119,00;Não registrado;pix;;
+45;04/03/2025;P06;1;54,90;Não registrado;pix;;
+46;06/03/2025;P04;2;34,90;Não registrado;pix;;
+47;06/03/2025;P03;5;24,90;Não registrado;dinheiro;;
+48;13/03/2025;P01;1;89,90;Não registrado;fiado;;
+49;14/03/2025;P06;2;54,90;Não registrado;pix;;
+50;15/03/2025;P07;1;14,90;Não registrado;dinheiro;;
+50;15/03/2025;P09;1;44,90;Não registrado;dinheiro;;
+51;15/03/2025;P03;4;24,90;Não registrado;pix;;
+52;16/03/2025;P02;2;139,90;Não registrado;cartao;;
+53;17/03/2025;P03;2;24,90;Não registrado;pix;;
+54;17/03/2025;P07;3;14,90;Não registrado;dinheiro;;
+55;20/03/2025;P09;2;44,90;Não registrado;dinheiro;;
+56;22/03/2025;P10;1;119,90;Não registrado;pix;;
+56;22/03/2025;P05;1;59,90;Não registrado;pix;;
+57;22/03/2025;P05;1;59,90;Não registrado;pix;;
+58;25/03/2025;P11;1;64,90;Não registrado;pix;;
+59;26/03/2025;P08;1;79,90;Não registrado;pix;;
+60;31/03/2025;P02;1;139,90;Não registrado;dinheiro;;
+60;31/03/2025;P09;1;44,90;Não registrado;dinheiro;;
+61;01/04/2025;P05;1;59,90;Não registrado;pix;;
+62;03/04/2025;P04;1;34,90;Não registrado;pix;;
+63;04/04/2025;P14;1;189,90;Não registrado;pix;;
+63;04/04/2025;P07;1;14,90;Não registrado;pix;;
+64;04/04/2025;P04;1;34,90;Não registrado;pix;;
+65;05/04/2025;P07;2;14,90;Não registrado;pix;;
+65;05/04/2025;P12;1;119,00;Não registrado;pix;;
+66;05/04/2025;P04;1;34,90;Não registrado;pix;;
+67;05/04/2025;P07;2;14,90;Não registrado;cartao;;
+68;05/04/2025;P07;3;14,90;Não registrado;dinheiro;;
+69;05/04/2025;P04;1;34,90;Não registrado;pix;;
+69;05/04/2025;P05;1;59,90;Não registrado;pix;;
+70;05/04/2025;P07;3;14,90;Não registrado;dinheiro;;
+71;09/04/2025;P12;1;119,00;Não registrado;pix;;
+72;14/04/2025;P07;2;14,90;Não registrado;dinheiro;;
+73;16/04/2025;P05;1;59,90;Não registrado;fiado;;
+74;18/04/2025;P09;1;44,90;Não registrado;pix;;
+75;18/04/2025;P07;2;14,90;Não registrado;fiado;;
+75;18/04/2025;P06;1;54,90;Não registrado;fiado;;
+76;19/04/2025;P11;1;64,90;Não registrado;pix;;
+77;19/04/2025;P06;1;54,90;Não registrado;dinheiro;;
+78;19/04/2025;P13;1;49,90;Não registrado;dinheiro;;
+79;21/04/2025;P08;2;79,90;Não registrado;fiado;;
+80;21/04/2025;P10;1;119,90;Não registrado;pix;;
+81;25/04/2025;P13;1;49,90;Não registrado;pix;;
+81;25/04/2025;P05;1;59,90;Não registrado;pix;;
+82;25/04/2025;P07;3;14,90;Não registrado;pix;;
+82;25/04/2025;P03;5;24,90;Não registrado;pix;;
+83;26/04/2025;P08;1;79,90;Não registrado;cartao;;
+84;27/04/2025;P07;3;14,90;Não registrado;pix;;
+84;27/04/2025;P01;1;89,90;Não registrado;pix;;
+85;27/04/2025;P01;1;89,90;Não registrado;cartao;;
+85;27/04/2025;P03;3;24,90;Não registrado;cartao;;
+86;28/04/2025;P09;1;44,90;Não registrado;fiado;;
+87;29/04/2025;P13;1;49,90;Não registrado;dinheiro;;
+88;01/05/2025;P13;1;49,90;Não registrado;pix;;
+89;01/05/2025;P02;1;139,90;Não registrado;pix;;
+90;02/05/2025;P11;1;64,90;Não registrado;pix;;
+91;03/05/2025;P14;1;189,90;Não registrado;dinheiro;;
+92;03/05/2025;P14;1;189,90;Não registrado;cartao;;
+92;03/05/2025;P13;1;49,90;Não registrado;cartao;;
+93;03/05/2025;P06;1;54,90;Não registrado;dinheiro;;
+94;03/05/2025;P03;2;24,90;Não registrado;cartao;;
+95;03/05/2025;P01;1;89,90;Não registrado;pix;;
+95;03/05/2025;P07;2;14,90;Não registrado;pix;;
+96;03/05/2025;P13;1;49,90;Não registrado;cartao;;
+96;03/05/2025;P05;1;59,90;Não registrado;cartao;;
+97;03/05/2025;P05;1;59,90;Não registrado;cartao;;
+97;03/05/2025;P02;1;139,90;Não registrado;cartao;;
+98;03/05/2025;P13;1;49,90;Não registrado;dinheiro;;
+98;03/05/2025;P05;2;59,90;Não registrado;dinheiro;;
+99;03/05/2025;P04;1;34,90;Não registrado;pix;;
+99;03/05/2025;P07;2;14,90;Não registrado;pix;;
+100;03/05/2025;P08;1;79,90;Não registrado;cartao;;
+100;03/05/2025;P13;2;49,90;Não registrado;cartao;;
+101;05/05/2025;P02;1;139,90;Não registrado;dinheiro;;
+101;05/05/2025;P04;1;34,90;Não registrado;dinheiro;;
+102;06/05/2025;P14;1;189,90;Não registrado;pix;;
+103;06/05/2025;P14;1;189,90;Não registrado;fiado;;
+104;09/05/2025;P01;1;89,90;Não registrado;pix;;
+104;09/05/2025;P06;1;54,90;Não registrado;pix;;
+105;09/05/2025;P13;1;49,90;Não registrado;pix;;
+106;11/05/2025;P03;2;24,90;Não registrado;pix;;
+107;12/05/2025;P07;1;14,90;Não registrado;dinheiro;;
+108;12/05/2025;P07;1;14,90;Não registrado;fiado;;
+109;13/05/2025;P07;2;14,90;Não registrado;pix;;
+110;14/05/2025;P09;1;44,90;Não registrado;dinheiro;;
+111;14/05/2025;P09;2;44,90;Não registrado;dinheiro;;
+112;15/05/2025;P13;1;49,90;Não registrado;dinheiro;;
+113;15/05/2025;P03;5;24,90;Não registrado;pix;;
+114;15/05/2025;P12;1;119,00;Não registrado;pix;;
+115;16/05/2025;P11;1;64,90;Não registrado;fiado;;
+116;17/05/2025;P09;1;44,90;Não registrado;pix;;
+116;17/05/2025;P13;1;49,90;Não registrado;pix;;
+117;17/05/2025;P13;1;49,90;Não registrado;pix;;
+117;17/05/2025;P04;1;34,90;Não registrado;pix;;
+118;17/05/2025;P09;1;44,90;Não registrado;dinheiro;;
+118;17/05/2025;P06;1;54,90;Não registrado;dinheiro;;
+119;17/05/2025;P05;1;59,90;Não registrado;dinheiro;;
+120;17/05/2025;P03;2;24,90;Não registrado;pix;;
+120;17/05/2025;P13;1;49,90;Não registrado;pix;;
+121;18/05/2025;P07;2;14,90;Não registrado;pix;;
+122;19/05/2025;P14;2;189,90;Não registrado;fiado;;
+123;22/05/2025;P08;1;79,90;Não registrado;pix;;
+124;23/05/2025;P07;2;14,90;Não registrado;dinheiro;;
+125;23/05/2025;P05;1;59,90;Não registrado;pix;;
+126;24/05/2025;P07;1;14,90;Não registrado;pix;;
+127;28/05/2025;P14;1;189,90;Não registrado;pix;;
+128;31/05/2025;P13;1;49,90;Não registrado;pix;;
+129;01/06/2025;P07;2;14,90;Não registrado;pix;;
+130;04/06/2025;P05;1;59,90;Não registrado;fiado;;
+131;06/06/2025;P06;1;54,90;Não registrado;pix;;
+132;06/06/2025;P03;2;24,90;Não registrado;pix;;
+132;06/06/2025;P11;1;64,90;Não registrado;pix;;
+133;07/06/2025;P02;2;139,90;Não registrado;dinheiro;;
+134;07/06/2025;P09;1;44,90;Não registrado;pix;;
+135;07/06/2025;P03;2;24,90;Não registrado;pix;;
+136;07/06/2025;P11;1;64,90;Não registrado;pix;;
+136;07/06/2025;P13;1;49,90;Não registrado;pix;;
+137;12/06/2025;P03;2;24,90;Não registrado;pix;;
+138;13/06/2025;P07;1;14,90;Não registrado;pix;;
+139;14/06/2025;P10;1;119,90;Não registrado;pix;;
+139;14/06/2025;P13;1;49,90;Não registrado;pix;;
+140;14/06/2025;P14;1;189,90;Não registrado;pix;;
+141;14/06/2025;P03;3;24,90;Não registrado;cartao;;
+142;15/06/2025;P08;2;79,90;Não registrado;fiado;;
+142;15/06/2025;P03;3;24,90;Não registrado;fiado;;
+143;16/06/2025;P14;1;189,90;Não registrado;fiado;;
+144;16/06/2025;P13;1;49,90;Não registrado;cartao;;
+145;16/06/2025;P03;4;24,90;Não registrado;pix;;
+146;17/06/2025;P02;1;139,90;Não registrado;pix;;
+147;18/06/2025;P05;1;59,90;Não registrado;dinheiro;;
+147;18/06/2025;P01;1;89,90;Não registrado;dinheiro;;
+148;20/06/2025;P02;1;139,90;Não registrado;cartao;;
+148;20/06/2025;P07;3;14,90;Não registrado;cartao;;
+149;20/06/2025;P09;1;44,90;Não registrado;pix;;
+150;20/06/2025;P13;1;49,90;Não registrado;dinheiro;;
+151;21/06/2025;P14;1;189,90;Não registrado;pix;;
+152;21/06/2025;P13;2;49,90;Não registrado;dinheiro;;
+153;21/06/2025;P07;2;14,90;Não registrado;cartao;;
+153;21/06/2025;P06;1;54,90;Não registrado;cartao;;
+154;21/06/2025;P13;1;49,90;Não registrado;pix;;
+155;24/06/2025;P06;1;54,90;Não registrado;pix;;
+156;27/06/2025;P05;1;59,90;Não registrado;pix;;
+156;27/06/2025;P14;2;189,90;Não registrado;pix;;
+157;28/06/2025;P02;1;139,90;Não registrado;pix;;
+158;28/06/2025;P07;2;14,90;Não registrado;pix;;
+159;30/06/2025;P08;1;79,90;Não registrado;cartao;;
+159;30/06/2025;P07;2;14,90;Não registrado;cartao;;
+160;02/07/2025;P13;1;49,90;Não registrado;fiado;;
+161;03/07/2025;P13;1;49,90;Não registrado;cartao;;
+161;03/07/2025;P09;1;44,90;Não registrado;cartao;;
+162;03/07/2025;P03;5;24,90;Não registrado;pix;;
+163;03/07/2025;P13;2;49,90;Não registrado;dinheiro;;
+164;05/07/2025;P08;1;79,90;Não registrado;dinheiro;;
+165;05/07/2025;P14;1;189,90;Não registrado;cartao;;
+166;11/07/2025;P05;1;59,90;Não registrado;pix;;
+166;11/07/2025;P11;1;64,90;Não registrado;pix;;
+167;13/07/2025;P14;2;189,90;Não registrado;pix;;
+168;14/07/2025;P10;2;119,90;Não registrado;pix;;
+169;17/07/2025;P07;2;14,90;Não registrado;pix;;
+170;19/07/2025;P07;1;14,90;Não registrado;pix;;
+171;19/07/2025;P14;1;189,90;Não registrado;cartao;;
+172;19/07/2025;P08;1;79,90;Não registrado;pix;;
+172;19/07/2025;P07;2;14,90;Não registrado;pix;;
+173;19/07/2025;P04;2;34,90;Não registrado;dinheiro;;
+173;19/07/2025;P07;2;14,90;Não registrado;dinheiro;;
+174;19/07/2025;P08;1;79,90;Não registrado;pix;;
+175;19/07/2025;P07;3;14,90;Não registrado;pix;;
+175;19/07/2025;P06;1;54,90;Não registrado;pix;;
+176;23/07/2025;P14;1;189,90;Não registrado;cartao;;
+177;24/07/2025;P01;1;89,90;Não registrado;pix;;
+178;24/07/2025;P06;1;54,90;Não registrado;pix;;
+178;24/07/2025;P07;2;14,90;Não registrado;pix;;
+179;25/07/2025;P07;2;14,90;Não registrado;dinheiro;;
+179;25/07/2025;P12;1;119,00;Não registrado;dinheiro;;
+180;28/07/2025;P08;1;79,90;Não registrado;cartao;;
+181;28/07/2025;P14;2;189,90;Não registrado;pix;;
+182;28/07/2025;P10;1;119,90;Não registrado;dinheiro;;
+183;30/07/2025;P08;1;79,90;Não registrado;dinheiro;;
+184;30/07/2025;P07;1;14,90;Não registrado;pix;;
+185;31/07/2025;P06;1;54,90;Não registrado;pix;;
+186;31/07/2025;P14;1;189,90;Não registrado;pix;;
+186;31/07/2025;P13;1;49,90;Não registrado;pix;;
+187;31/07/2025;P04;1;34,90;Não registrado;fiado;;
+188;02/08/2025;P13;2;49,90;Não registrado;dinheiro;;
+189;02/08/2025;P13;1;49,90;Não registrado;dinheiro;;
+190;02/08/2025;P10;1;119,90;Não registrado;pix;;
+191;05/08/2025;P01;1;89,90;Não registrado;fiado;;
+191;05/08/2025;P13;1;49,90;Não registrado;fiado;;
+192;05/08/2025;P05;1;59,90;Não registrado;fiado;;
+192;05/08/2025;P14;1;189,90;Não registrado;fiado;;
+193;05/08/2025;P11;2;64,90;Não registrado;pix;;
+194;07/08/2025;P03;2;24,90;Não registrado;pix;;
+195;11/08/2025;P06;1;54,90;Não registrado;dinheiro;;
+196;11/08/2025;P13;1;49,90;Não registrado;cartao;;
+197;12/08/2025;P07;3;14,90;Não registrado;fiado;;
+197;12/08/2025;P08;1;79,90;Não registrado;fiado;;
+198;12/08/2025;P12;1;119,00;Não registrado;pix;;
+199;13/08/2025;P13;1;49,90;Não registrado;pix;;
+199;13/08/2025;P03;3;24,90;Não registrado;pix;;
+200;16/08/2025;P07;3;14,90;Não registrado;pix;;
+200;16/08/2025;P13;1;49,90;Não registrado;pix;;
+201;16/08/2025;P14;1;189,90;Não registrado;dinheiro;;
+201;16/08/2025;P02;2;139,90;Não registrado;dinheiro;;
+202;16/08/2025;P06;1;54,90;Não registrado;pix;;
+202;16/08/2025;P13;1;49,90;Não registrado;pix;;
+203;16/08/2025;P13;1;49,90;Não registrado;pix;;
+203;16/08/2025;P03;2;24,90;Não registrado;pix;;
+204;16/08/2025;P14;1;189,90;Não registrado;cartao;;
+205;16/08/2025;P06;1;54,90;Não registrado;dinheiro;;
+206;19/08/2025;P13;1;49,90;Não registrado;dinheiro;;
+206;19/08/2025;P01;2;89,90;Não registrado;dinheiro;;
+207;19/08/2025;P12;1;119,00;Não registrado;pix;;
+208;20/08/2025;P13;1;49,90;Não registrado;pix;;
+209;22/08/2025;P07;2;14,90;Não registrado;pix;;
+210;23/08/2025;P03;5;24,90;Não registrado;pix;;
+211;25/08/2025;P14;1;189,90;Não registrado;pix;;
+212;27/08/2025;P04;1;34,90;Não registrado;fiado;;
+212;27/08/2025;P06;1;54,90;Não registrado;fiado;;
+213;27/08/2025;P13;1;49,90;Não registrado;pix;;
+214;28/08/2025;P11;1;64,90;Não registrado;pix;;
+214;28/08/2025;P10;1;119,90;Não registrado;pix;;
+215;29/08/2025;P07;1;14,90;Não registrado;cartao;;
+216;30/08/2025;P02;1;139,90;Não registrado;pix;;
+217;31/08/2025;P09;1;44,90;Não registrado;pix;;
+218;02/09/2025;P10;1;119,90;Não registrado;pix;;
+219;03/09/2025;P09;1;44,90;Não registrado;pix;;
+219;03/09/2025;P11;1;64,90;Não registrado;pix;;
+220;03/09/2025;P06;1;54,90;Não registrado;dinheiro;;
+221;03/09/2025;P07;2;14,90;Não registrado;pix;;
+222;05/09/2025;P13;1;49,90;Não registrado;fiado;;
+223;06/09/2025;P12;2;119,00;Não registrado;dinheiro;;
+224;06/09/2025;P01;1;89,90;Não registrado;pix;;
+225;06/09/2025;P14;1;189,90;Não registrado;cartao;;
+225;06/09/2025;P13;1;49,90;Não registrado;cartao;;
+226;06/09/2025;P01;2;89,90;Não registrado;dinheiro;;
+227;06/09/2025;P05;1;59,90;Não registrado;pix;;
+227;06/09/2025;P14;1;189,90;Não registrado;pix;;
+228;10/09/2025;P10;1;119,90;Não registrado;dinheiro;;
+229;15/09/2025;P04;1;34,90;Não registrado;pix;;
+230;16/09/2025;P11;1;64,90;Não registrado;pix;;
+231;18/09/2025;P01;1;89,90;Não registrado;pix;;
+232;20/09/2025;P11;1;64,90;Não registrado;pix;;
+233;20/09/2025;P07;1;14,90;Não registrado;pix;;
+233;20/09/2025;P14;1;189,90;Não registrado;pix;;
+234;20/09/2025;P04;1;34,90;Não registrado;pix;;
+235;23/09/2025;P08;1;79,90;Não registrado;pix;;
+236;24/09/2025;P12;1;119,00;Não registrado;fiado;;
+237;25/09/2025;P05;1;59,90;Não registrado;dinheiro;;
+238;26/09/2025;P06;1;54,90;Não registrado;pix;;
+238;26/09/2025;P13;1;49,90;Não registrado;pix;;
+239;27/09/2025;P13;1;49,90;Não registrado;pix;;
+240;02/10/2025;P06;1;54,90;Não registrado;pix;;
+240;02/10/2025;P07;2;14,90;Não registrado;pix;;
+241;02/10/2025;P10;1;119,90;Não registrado;pix;;
+242;03/10/2025;P03;6;24,90;Não registrado;pix;;
+243;03/10/2025;P03;4;24,90;Não registrado;pix;;
+243;03/10/2025;P07;1;14,90;Não registrado;pix;;
+244;04/10/2025;P07;3;14,90;Não registrado;pix;;
+245;04/10/2025;P05;1;59,90;Não registrado;fiado;;
+245;04/10/2025;P07;1;14,90;Não registrado;fiado;;
+246;04/10/2025;P06;1;54,90;Não registrado;cartao;;
+246;04/10/2025;P04;1;34,90;Não registrado;cartao;;
+247;04/10/2025;P06;1;54,90;Não registrado;dinheiro;;
+247;04/10/2025;P01;1;89,90;Não registrado;dinheiro;;
+248;04/10/2025;P13;1;49,90;Não registrado;dinheiro;;
+248;04/10/2025;P02;1;139,90;Não registrado;dinheiro;;
+249;04/10/2025;P09;1;44,90;Não registrado;cartao;;
+250;04/10/2025;P07;3;14,90;Não registrado;dinheiro;;
+251;05/10/2025;P06;1;54,90;Não registrado;cartao;;
+252;05/10/2025;P06;1;54,90;Não registrado;pix;;
+253;07/10/2025;P06;1;54,90;Não registrado;pix;;
+254;07/10/2025;P06;1;54,90;Não registrado;fiado;;
+254;07/10/2025;P02;1;139,90;Não registrado;fiado;;
+255;07/10/2025;P11;1;64,90;Não registrado;pix;;
+256;10/10/2025;P05;1;59,90;Não registrado;pix;;
+257;12/10/2025;P06;1;54,90;Não registrado;pix;;
+258;13/10/2025;P04;1;34,90;Não registrado;dinheiro;;
+258;13/10/2025;P05;1;59,90;Não registrado;dinheiro;;
+259;13/10/2025;P09;1;44,90;Não registrado;dinheiro;;
+259;13/10/2025;P01;1;89,90;Não registrado;dinheiro;;
+260;15/10/2025;P03;4;24,90;Não registrado;dinheiro;;
+260;15/10/2025;P09;1;44,90;Não registrado;dinheiro;;
+261;16/10/2025;P05;1;59,90;Não registrado;pix;;
+262;18/10/2025;P09;1;44,90;Não registrado;pix;;
+262;18/10/2025;P06;1;54,90;Não registrado;pix;;
+263;18/10/2025;P09;1;44,90;Não registrado;pix;;
+263;18/10/2025;P03;4;24,90;Não registrado;pix;;
+264;18/10/2025;P05;1;59,90;Não registrado;dinheiro;;
+264;18/10/2025;P04;1;34,90;Não registrado;dinheiro;;
+265;19/10/2025;P02;1;139,90;Não registrado;pix;;
+266;19/10/2025;P11;1;64,90;Não registrado;pix;;
+267;19/10/2025;P11;1;64,90;Não registrado;pix;;
+268;19/10/2025;P14;1;189,90;Não registrado;pix;;
+269;20/10/2025;P07;2;14,90;Não registrado;fiado;;
+270;20/10/2025;P04;1;34,90;Não registrado;pix;;
+270;20/10/2025;P01;1;89,90;Não registrado;pix;;
+271;20/10/2025;P07;2;14,90;Não registrado;pix;;
+272;23/10/2025;P02;1;139,90;Não registrado;pix;;
+273;24/10/2025;P07;1;14,90;Não registrado;pix;;
+273;24/10/2025;P03;4;24,90;Não registrado;pix;;
+274;25/10/2025;P08;1;79,90;Não registrado;pix;;
+275;25/10/2025;P05;2;59,90;Não registrado;pix;;
+276;26/10/2025;P09;1;44,90;Não registrado;pix;;
+277;28/10/2025;P02;1;139,90;Não registrado;pix;;
+278;28/10/2025;P07;3;14,90;Não registrado;pix;;
+279;30/10/2025;P07;3;14,90;Não registrado;cartao;;
+280;31/10/2025;P02;1;139,90;Não registrado;pix;;
+281;31/10/2025;P08;1;79,90;Não registrado;pix;;
+282;01/11/2025;P01;1;89,90;Não registrado;pix;;
+282;01/11/2025;P03;3;24,90;Não registrado;pix;;
+283;01/11/2025;P07;1;14,90;Não registrado;pix;;
+284;01/11/2025;P08;1;79,90;Não registrado;dinheiro;;
+285;01/11/2025;P07;3;14,90;Não registrado;cartao;;
+286;01/11/2025;P07;3;14,90;Não registrado;pix;;
+287;01/11/2025;P05;1;59,90;Não registrado;dinheiro;;
+287;01/11/2025;P01;1;89,90;Não registrado;dinheiro;;
+288;01/11/2025;P05;1;59,90;Não registrado;cartao;;
+289;01/11/2025;P05;1;59,90;Não registrado;cartao;;
+289;01/11/2025;P02;1;139,90;Não registrado;cartao;;
+290;01/11/2025;P09;1;44,90;Não registrado;dinheiro;;
+291;01/11/2025;P11;2;64,90;Não registrado;dinheiro;;
+292;02/11/2025;P07;2;14,90;Não registrado;pix;;
+292;02/11/2025;P03;2;24,90;Não registrado;pix;;
+293;05/11/2025;P07;1;14,90;Não registrado;fiado;;
+294;05/11/2025;P04;1;34,90;Não registrado;pix;;
+294;05/11/2025;P07;1;14,90;Não registrado;pix;;
+295;08/11/2025;P13;1;49,90;Não registrado;pix;;
+295;08/11/2025;P07;2;14,90;Não registrado;pix;;
+296;08/11/2025;P06;1;54,90;Não registrado;pix;;
+297;09/11/2025;P11;1;64,90;Não registrado;pix;;
+298;10/11/2025;P06;1;54,90;Não registrado;fiado;;
+298;10/11/2025;P10;1;119,90;Não registrado;fiado;;
+299;12/11/2025;P03;6;24,90;Não registrado;pix;;
+300;12/11/2025;P03;5;24,90;Não registrado;fiado;;
+300;12/11/2025;P12;1;119,00;Não registrado;fiado;;
+301;13/11/2025;P02;1;139,90;Não registrado;fiado;;
+302;15/11/2025;P05;2;59,90;Não registrado;fiado;;
+303;15/11/2025;P09;1;44,90;Não registrado;pix;;
+303;15/11/2025;P07;1;14,90;Não registrado;pix;;
+304;15/11/2025;P05;2;59,90;Não registrado;pix;;
+305;15/11/2025;P03;6;24,90;Não registrado;dinheiro;;
+306;15/11/2025;P09;1;44,90;Não registrado;dinheiro;;
+307;16/11/2025;P10;2;119,90;Não registrado;cartao;;
+307;16/11/2025;P01;1;89,90;Não registrado;cartao;;
+308;21/11/2025;P07;2;14,90;Não registrado;pix;;
+309;22/11/2025;P06;2;54,90;Não registrado;pix;;
+310;23/11/2025;P04;1;34,90;Não registrado;pix;;
+310;23/11/2025;P07;1;14,90;Não registrado;pix;;
+311;25/11/2025;P06;1;54,90;Não registrado;pix;;
+312;29/11/2025;P04;1;34,90;Não registrado;pix;;
+313;29/11/2025;P05;1;59,90;Não registrado;dinheiro;;
+314;30/11/2025;P02;1;139,90;Não registrado;pix;;
+314;30/11/2025;P03;2;24,90;Não registrado;pix;;
+315;30/11/2025;P09;1;44,90;Não registrado;pix;;
+315;30/11/2025;P03;5;24,90;Não registrado;pix;;
+316;01/12/2025;P01;1;89,90;Não registrado;pix;;
+317;02/12/2025;P03;5;24,90;Não registrado;pix;;
+317;02/12/2025;P05;1;59,90;Não registrado;pix;;
+318;03/12/2025;P14;2;189,90;Não registrado;pix;;
+319;03/12/2025;P02;1;139,90;Não registrado;pix;;
+320;03/12/2025;P02;1;139,90;Não registrado;dinheiro;;
+321;06/12/2025;P07;2;14,90;Não registrado;pix;;
+322;06/12/2025;P03;3;24,90;Não registrado;pix;;
+323;06/12/2025;P03;2;24,90;Não registrado;cartao;;
+324;06/12/2025;P09;1;44,90;Não registrado;dinheiro;;
+325;06/12/2025;P03;5;24,90;Não registrado;pix;;
+326;06/12/2025;P03;3;24,90;Não registrado;dinheiro;;
+326;06/12/2025;P11;1;64,90;Não registrado;dinheiro;;
+327;08/12/2025;P11;2;64,90;Não registrado;pix;;
+328;09/12/2025;P06;2;54,90;Não registrado;fiado;;
+329;09/12/2025;P06;1;54,90;Não registrado;pix;;
+330;09/12/2025;P07;3;14,90;Não registrado;pix;;
+331;09/12/2025;P09;1;44,90;Não registrado;fiado;;
+331;09/12/2025;P10;1;119,90;Não registrado;fiado;;
+332;11/12/2025;P07;2;14,90;Não registrado;pix;;
+332;11/12/2025;P01;1;89,90;Não registrado;pix;;
+333;12/12/2025;P04;1;34,90;Não registrado;pix;;
+333;12/12/2025;P07;2;14,90;Não registrado;pix;;
+334;12/12/2025;P07;1;14,90;Não registrado;pix;;
+335;12/12/2025;P02;1;139,90;Não registrado;cartao;;
+335;12/12/2025;P04;1;34,90;Não registrado;cartao;;
+336;13/12/2025;P07;1;14,90;Não registrado;fiado;;
+336;13/12/2025;P05;1;59,90;Não registrado;fiado;;
+337;14/12/2025;P07;1;14,90;Não registrado;pix;;
+337;14/12/2025;P01;1;89,90;Não registrado;pix;;
+338;16/12/2025;P06;1;54,90;Não registrado;fiado;;
+338;16/12/2025;P07;3;14,90;Não registrado;fiado;;
+339;17/12/2025;P07;3;14,90;Não registrado;pix;;
+340;19/12/2025;P10;1;119,90;Não registrado;pix;;
+340;19/12/2025;P03;3;24,90;Não registrado;pix;;
+341;19/12/2025;P12;1;119,00;Não registrado;pix;;
+342;20/12/2025;P01;1;89,90;Não registrado;fiado;;
+343;20/12/2025;P05;1;59,90;Não registrado;pix;;
+343;20/12/2025;P07;1;14,90;Não registrado;pix;;
+344;20/12/2025;P01;1;89,90;Não registrado;dinheiro;;
+344;20/12/2025;P03;3;24,90;Não registrado;dinheiro;;
+345;22/12/2025;P03;4;24,90;Não registrado;pix;;
+346;22/12/2025;P07;3;14,90;Não registrado;pix;;
+347;24/12/2025;P01;1;89,90;Não registrado;pix;;
+347;24/12/2025;P13;1;49,90;Não registrado;pix;;
+348;25/12/2025;P07;2;14,90;Não registrado;pix;;
+348;25/12/2025;P06;1;54,90;Não registrado;pix;;
+349;26/12/2025;P07;3;14,90;Não registrado;fiado;;
+350;28/12/2025;P04;1;34,90;Não registrado;pix;;
+351;28/12/2025;P02;1;139,90;Não registrado;cartao;;
+352;29/12/2025;P06;1;54,90;Não registrado;pix;;
+353;31/12/2025;P01;1;89,90;Não registrado;pix;;
+354;01/01/2026;P06;1;54,90;Não registrado;pix;;
+355;01/01/2026;P07;2;14,90;Não registrado;pix;;
+356;02/01/2026;P07;3;14,90;Não registrado;fiado;;
+356;02/01/2026;P08;1;79,90;Não registrado;fiado;;
+357;03/01/2026;P09;1;44,90;Não registrado;pix;;
+358;03/01/2026;P07;2;14,90;Não registrado;cartao;;
+358;03/01/2026;P13;1;49,90;Não registrado;cartao;;
+359;03/01/2026;P12;1;119,00;Não registrado;pix;;
+360;03/01/2026;P11;1;64,90;Não registrado;pix;;
+361;05/01/2026;P12;1;119,00;Não registrado;pix;;
+361;05/01/2026;P04;1;34,90;Não registrado;pix;;
+362;07/01/2026;P06;2;54,90;Não registrado;pix;;
+363;09/01/2026;P04;2;34,90;Não registrado;pix;;
+363;09/01/2026;P09;1;44,90;Não registrado;pix;;
+364;13/01/2026;P11;1;64,90;Não registrado;pix;;
+365;14/01/2026;P12;1;119,00;Não registrado;pix;;
+366;15/01/2026;P07;1;14,90;Não registrado;pix;;
+367;17/01/2026;P03;5;24,90;Não registrado;dinheiro;;
+368;18/01/2026;P02;1;139,90;Não registrado;pix;;
+369;21/01/2026;P09;1;44,90;Não registrado;pix;;
+370;23/01/2026;P06;1;54,90;Não registrado;fiado;;
+371;25/01/2026;P07;1;14,90;Não registrado;pix;;
+372;25/01/2026;P06;1;54,90;Não registrado;pix;;
+372;25/01/2026;P04;1;34,90;Não registrado;pix;;
+373;26/01/2026;P01;1;89,90;Não registrado;pix;;
+373;26/01/2026;P13;1;49,90;Não registrado;pix;;
+374;29/01/2026;P09;1;44,90;Não registrado;fiado;;
+375;01/02/2026;P07;1;14,90;Não registrado;pix;;
+376;05/02/2026;P03;3;24,90;Não registrado;fiado;;
+377;06/02/2026;P05;1;59,90;Não registrado;fiado;;
+377;06/02/2026;P07;3;14,90;Não registrado;fiado;;
+378;07/02/2026;P07;1;14,90;Não registrado;pix;;
+379;07/02/2026;P01;1;89,90;Não registrado;pix;;
+379;07/02/2026;P04;1;34,90;Não registrado;pix;;
+380;08/02/2026;P08;2;79,90;Não registrado;pix;;
+381;08/02/2026;P04;1;34,90;Não registrado;dinheiro;;
+382;09/02/2026;P11;1;64,90;Não registrado;pix;;
+383;13/02/2026;P01;1;89,90;Não registrado;pix;;
+383;13/02/2026;P09;1;44,90;Não registrado;pix;;
+384;17/02/2026;P08;2;79,90;Não registrado;pix;;
+385;17/02/2026;P01;1;89,90;Não registrado;dinheiro;;
+386;18/02/2026;P03;3;24,90;Não registrado;pix;;
+386;18/02/2026;P05;1;59,90;Não registrado;pix;;
+387;19/02/2026;P07;1;14,90;Não registrado;pix;;
+388;21/02/2026;P04;2;34,90;Não registrado;pix;;
+389;21/02/2026;P12;1;119,00;Não registrado;pix;;
+389;21/02/2026;P03;4;24,90;Não registrado;pix;;
+390;25/02/2026;P07;2;14,90;Não registrado;pix;;
+391;26/02/2026;P05;1;59,90;Não registrado;dinheiro;;
+391;26/02/2026;P02;1;139,90;Não registrado;dinheiro;;
+392;02/03/2026;P11;1;64,90;Não registrado;pix;;
+392;02/03/2026;P05;1;59,90;Não registrado;pix;;
+393;03/03/2026;P10;1;119,90;Não registrado;cartao;;
+394;05/03/2026;P08;2;79,90;Não registrado;pix;;
+395;07/03/2026;P07;3;14,90;Não registrado;pix;;
+396;07/03/2026;P12;1;119,00;Não registrado;pix;;
+396;07/03/2026;P06;1;54,90;Não registrado;pix;;
+397;07/03/2026;P04;1;34,90;Não registrado;dinheiro;;
+398;07/03/2026;P02;1;139,90;Não registrado;dinheiro;;
+399;07/03/2026;P04;1;34,90;Não registrado;dinheiro;;
+399;07/03/2026;P10;1;119,90;Não registrado;dinheiro;;
+400;07/03/2026;P07;2;14,90;Não registrado;pix;;
+401;07/03/2026;P12;1;119,00;Não registrado;cartao;;
+402;07/03/2026;P11;1;64,90;Não registrado;dinheiro;;
+403;07/03/2026;P07;1;14,90;Não registrado;pix;;
+404;11/03/2026;P07;2;14,90;Não registrado;pix;;
+405;13/03/2026;P04;1;34,90;Não registrado;pix;;
+405;13/03/2026;P11;1;64,90;Não registrado;pix;;
+406;14/03/2026;P07;3;14,90;Não registrado;pix;;
+406;14/03/2026;P11;1;64,90;Não registrado;pix;;
+407;19/03/2026;P01;1;89,90;Não registrado;pix;;
+408;20/03/2026;P07;1;14,90;Não registrado;fiado;;
+409;20/03/2026;P10;1;119,90;Não registrado;pix;;
+410;20/03/2026;P04;1;34,90;Não registrado;pix;;
+410;20/03/2026;P03;4;24,90;Não registrado;pix;;
+411;21/03/2026;P05;1;59,90;Não registrado;pix;;
+412;22/03/2026;P07;1;14,90;Não registrado;pix;;
+413;23/03/2026;P06;1;54,90;Não registrado;pix;;
+414;25/03/2026;P09;1;44,90;Não registrado;pix;;
+415;27/03/2026;P12;1;119,00;Não registrado;pix;;
+415;27/03/2026;P07;1;14,90;Não registrado;pix;;
+416;31/03/2026;P04;2;34,90;Não registrado;fiado;;
+417;03/04/2026;P13;1;49,90;Não registrado;pix;;
+418;03/04/2026;P13;1;49,90;Não registrado;pix;;
+419;04/04/2026;P03;6;24,90;Não registrado;pix;;
+419;04/04/2026;P07;1;14,90;Não registrado;pix;;
+420;04/04/2026;P04;1;34,90;Não registrado;dinheiro;;
+421;04/04/2026;P05;1;59,90;Não registrado;pix;;
+422;04/04/2026;P14;2;189,90;Não registrado;dinheiro;;
+422;04/04/2026;P07;3;14,90;Não registrado;dinheiro;;
+423;04/04/2026;P05;1;59,90;Não registrado;cartao;;
+424;05/04/2026;P07;3;14,90;Não registrado;pix;;
+425;05/04/2026;P08;1;79,90;Não registrado;pix;;
+426;07/04/2026;P09;1;44,90;Não registrado;pix;;
+427;08/04/2026;P11;1;64,90;Não registrado;pix;;
+428;08/04/2026;P06;1;54,90;Não registrado;pix;;
+429;10/04/2026;P04;2;34,90;WhatsApp;dinheiro;;
+430;12/04/2026;P11;1;73,90;Instagram;cartao;;
+430;12/04/2026;P07;2;14,90;Instagram;cartao;;
+431;14/04/2026;P09;1;44,90;WhatsApp;dinheiro;;
+432;15/04/2026;P07;2;14,90;Instagram;cartao;;
+432;15/04/2026;P11;1;73,90;Instagram;cartao;;
+433;17/04/2026;P06;1;62,90;WhatsApp;dinheiro;;
+434;17/04/2026;P10;1;136,90;Indicação;pix;;
+435;18/04/2026;P10;1;136,90;Feira local;pix;;
+435;18/04/2026;P13;2;49,90;Feira local;pix;;
+436;18/04/2026;P09;1;44,90;Feira local;dinheiro;;
+437;18/04/2026;P10;1;136,90;Feira local;dinheiro;;
+438;20/04/2026;P07;2;14,90;Encomenda presencial;pix;;
+439;21/04/2026;P14;1;206,90;Indicação;cartao;;
+440;21/04/2026;P14;1;206,90;Instagram;pix;;
+441;22/04/2026;P03;4;24,90;WhatsApp;pix;;
+441;22/04/2026;P13;1;49,90;WhatsApp;pix;;
+442;23/04/2026;P04;1;34,90;WhatsApp;pix;;
+442;23/04/2026;P13;1;49,90;WhatsApp;pix;;
+443;24/04/2026;P07;2;14,90;Instagram;pix;;
+444;25/04/2026;P03;2;24,90;Instagram;fiado;PF;não se aplica
+445;27/04/2026;P06;1;62,90;Indicação;dinheiro;PJ;emitida
+446;28/04/2026;P13;1;49,90;WhatsApp;fiado;PF;não se aplica
+447;02/05/2026;P02;1;159,90;WhatsApp;pix;PF;não se aplica
+448;02/05/2026;P13;1;49,90;Instagram;fiado;PF;não se aplica
+448;02/05/2026;P04;1;34,90;Instagram;fiado;PF;não se aplica
+449;02/05/2026;P08;1;79,90;Feira local;dinheiro;PF;não se aplica
+450;02/05/2026;P13;1;49,90;Feira local;pix;PF;não se aplica
+451;02/05/2026;P06;1;62,90;Feira local;pix;PF;não se aplica
+452;02/05/2026;P13;1;49,90;Feira local;dinheiro;PF;não se aplica
+453;05/05/2026;P13;2;49,90;WhatsApp;fiado;PF;não se aplica
+454;06/05/2026;P11;1;73,90;Instagram;fiado;PF;não se aplica
+454;06/05/2026;P10;1;136,90;Instagram;fiado;PF;não se aplica
+455;06/05/2026;P02;1;159,90;Indicação;cartao;PF;não se aplica
+455;06/05/2026;P06;2;62,90;Indicação;cartao;PF;não se aplica
+456;07/05/2026;P13;1;49,90;Encomenda presencial;pix;PF;não se aplica
+457;07/05/2026;P09;1;44,90;WhatsApp;pix;PF;não se aplica
+458;07/05/2026;P04;2;34,90;Instagram;pix;PF;não se aplica
+458;07/05/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+459;08/05/2026;P05;1;67,90;Indicação;pix;PF;não se aplica
+459;08/05/2026;P04;1;34,90;Indicação;pix;PF;não se aplica
+460;08/05/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+460;08/05/2026;P02;1;159,90;WhatsApp;pix;PF;não se aplica
+461;09/05/2026;P12;1;119,00;Encomenda presencial;pix;PF;não se aplica
+461;09/05/2026;P09;1;44,90;Encomenda presencial;pix;PF;não se aplica
+462;09/05/2026;P06;2;62,90;WhatsApp;fiado;PF;não se aplica
+463;09/05/2026;P09;1;44,90;Indicação;pix;PF;não se aplica
+464;11/05/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+464;11/05/2026;P13;1;49,90;WhatsApp;pix;PF;não se aplica
+465;11/05/2026;P12;1;119,00;Instagram;pix;PF;não se aplica
+465;11/05/2026;P04;2;34,90;Instagram;pix;PF;não se aplica
+466;12/05/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+466;12/05/2026;P09;1;44,90;Instagram;pix;PF;não se aplica
+467;14/05/2026;P03;4;24,90;WhatsApp;pix;PF;não se aplica
+468;15/05/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+469;16/05/2026;P13;1;49,90;Encomenda presencial;dinheiro;PF;não se aplica
+470;16/05/2026;P11;2;73,90;Instagram;pix;PF;não se aplica
+471;16/05/2026;P07;2;14,90;Feira local;pix;PF;não se aplica
+472;17/05/2026;P08;1;79,90;WhatsApp;cartao;PJ;emitida
+472;17/05/2026;P11;1;73,90;WhatsApp;cartao;PJ;emitida
+473;17/05/2026;P04;1;34,90;Indicação;pix;PF;não se aplica
+473;17/05/2026;P01;2;102,90;Indicação;pix;PF;não se aplica
+474;18/05/2026;P14;1;206,90;Instagram;pix;PJ;emitida
+475;19/05/2026;P04;1;34,90;WhatsApp;pix;PJ;emitida
+476;20/05/2026;P08;2;79,90;WhatsApp;pix;PF;não se aplica
+477;21/05/2026;P13;1;49,90;Indicação;pix;PF;não se aplica
+478;21/05/2026;P11;1;73,90;WhatsApp;dinheiro;PF;não se aplica
+479;25/05/2026;P10;1;136,90;Instagram;dinheiro;PF;não se aplica
+479;25/05/2026;P13;1;49,90;Instagram;dinheiro;PF;não se aplica
+480;26/05/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+480;26/05/2026;P04;1;34,90;WhatsApp;pix;PF;não se aplica
+481;27/05/2026;P07;1;14,90;Indicação;cartao;PF;não se aplica
+482;28/05/2026;P08;1;79,90;Instagram;pix;PF;não se aplica
+483;30/05/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+484;02/06/2026;P09;1;44,90;WhatsApp;pix;PF;não se aplica
+484;02/06/2026;P08;1;79,90;WhatsApp;pix;PF;não se aplica
+485;06/06/2026;P09;1;44,90;Feira local;cartao;PF;não se aplica
+486;06/06/2026;P07;1;14,90;Feira local;cartao;PF;não se aplica
+487;06/06/2026;P09;1;44,90;Feira local;pix;PF;não se aplica
+488;06/06/2026;P14;1;206,90;Feira local;pix;PJ;pendente
+489;08/06/2026;P14;1;206,90;WhatsApp;pix;PF;não se aplica
+490;08/06/2026;P02;1;159,90;Encomenda presencial;cartao;PF;não se aplica
+491;12/06/2026;P13;1;49,90;WhatsApp;dinheiro;PF;não se aplica
+492;12/06/2026;P06;1;62,90;Indicação;pix;PF;não se aplica
+493;16/06/2026;P01;1;102,90;Indicação;pix;PF;não se aplica
+494;18/06/2026;P14;1;206,90;WhatsApp;dinheiro;PF;não se aplica
+494;18/06/2026;P07;1;14,90;WhatsApp;dinheiro;PF;não se aplica
+495;19/06/2026;P09;1;44,90;Instagram;fiado;PF;não se aplica
+496;19/06/2026;P09;1;44,90;Indicação;fiado;PF;não se aplica
+496;19/06/2026;P14;2;206,90;Indicação;fiado;PF;não se aplica
+497;20/06/2026;P13;1;49,90;Feira local;dinheiro;PF;não se aplica
+498;20/06/2026;P13;1;49,90;Feira local;dinheiro;PF;não se aplica
+499;20/06/2026;P11;1;73,90;Feira local;pix;PF;não se aplica
+500;20/06/2026;P04;1;34,90;Feira local;pix;PF;não se aplica
+500;20/06/2026;P13;1;49,90;Feira local;pix;PF;não se aplica
+501;20/06/2026;P13;1;49,90;Feira local;cartao;PF;não se aplica
+501;20/06/2026;P07;2;14,90;Feira local;cartao;PF;não se aplica
+502;20/06/2026;P06;2;62,90;Feira local;dinheiro;PF;não se aplica
+502;20/06/2026;P13;1;49,90;Feira local;dinheiro;PF;não se aplica
+503;20/06/2026;P12;1;119,00;Feira local;pix;PF;não se aplica
+503;20/06/2026;P05;1;67,90;Feira local;pix;PF;não se aplica
+504;22/06/2026;P03;5;24,90;Instagram;pix;PF;não se aplica
+505;22/06/2026;P07;3;14,90;Encomenda presencial;pix;PF;não se aplica
+505;22/06/2026;P13;2;49,90;Encomenda presencial;pix;PF;não se aplica
+506;23/06/2026;P04;1;34,90;WhatsApp;pix;PF;não se aplica
+506;23/06/2026;P13;1;49,90;WhatsApp;pix;PF;não se aplica
+507;24/06/2026;P13;1;49,90;Instagram;cartao;PF;não se aplica
+508;25/06/2026;P11;1;73,90;WhatsApp;pix;PF;não se aplica
+508;25/06/2026;P06;1;62,90;WhatsApp;pix;PF;não se aplica
+509;27/06/2026;P13;2;49,90;WhatsApp;pix;PF;não se aplica
+510;27/06/2026;P13;1;49,90;Instagram;cartao;PF;não se aplica
+510;27/06/2026;P12;1;119,00;Instagram;cartao;PF;não se aplica
+511;28/06/2026;P09;1;44,90;WhatsApp;dinheiro;PF;não se aplica
+512;01/07/2026;P14;1;206,90;Indicação;pix;PF;não se aplica
+513;02/07/2026;P11;1;73,90;WhatsApp;dinheiro;PF;não se aplica
+514;04/07/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+514;04/07/2026;P11;1;73,90;Instagram;pix;PF;não se aplica
+515;04/07/2026;P07;3;14,90;Feira local;pix;PJ;pendente
+515;04/07/2026;P03;6;24,90;Feira local;pix;PJ;pendente
+516;04/07/2026;P09;1;44,90;Feira local;cartao;PF;não se aplica
+517;04/07/2026;P07;1;14,90;Feira local;dinheiro;PF;não se aplica
+518;04/07/2026;P09;1;44,90;Feira local;pix;PF;não se aplica
+519;04/07/2026;P07;1;14,90;Feira local;pix;PF;não se aplica
+519;04/07/2026;P06;1;62,90;Feira local;pix;PF;não se aplica
+520;04/07/2026;P06;2;62,90;Feira local;pix;PF;não se aplica
+521;06/07/2026;P04;1;34,90;Indicação;pix;PF;não se aplica
+522;07/07/2026;P09;1;44,90;Encomenda presencial;pix;PF;não se aplica
+523;08/07/2026;P07;1;14,90;WhatsApp;fiado;PF;não se aplica
+524;11/07/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+525;16/07/2026;P13;1;49,90;WhatsApp;pix;PF;não se aplica
+525;16/07/2026;P03;4;24,90;WhatsApp;pix;PF;não se aplica
+526;16/07/2026;P14;2;206,90;WhatsApp;pix;PF;não se aplica
+527;17/07/2026;P04;1;34,90;WhatsApp;fiado;PF;não se aplica
+527;17/07/2026;P06;1;62,90;WhatsApp;fiado;PF;não se aplica
+528;17/07/2026;P14;1;206,90;Indicação;dinheiro;PJ;emitida
+528;17/07/2026;P08;1;79,90;Indicação;dinheiro;PJ;emitida
+529;17/07/2026;P04;1;34,90;Instagram;pix;PF;não se aplica
+530;18/07/2026;P01;1;102,90;Feira local;pix;PF;não se aplica
+531;18/07/2026;P05;1;67,90;Feira local;dinheiro;PF;não se aplica
+532;18/07/2026;P13;1;49,90;Feira local;cartao;PF;não se aplica
+532;18/07/2026;P02;1;159,90;Feira local;cartao;PF;não se aplica
+533;18/07/2026;P13;1;49,90;Feira local;cartao;PF;não se aplica
+534;18/07/2026;P09;2;44,90;Feira local;pix;PF;não se aplica
+535;20/07/2026;P13;1;49,90;Instagram;fiado;PF;não se aplica
+536;20/07/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+537;23/07/2026;P14;1;206,90;Encomenda presencial;cartao;PF;não se aplica
+538;24/07/2026;P09;1;44,90;WhatsApp;pix;PF;não se aplica
+539;24/07/2026;P05;1;67,90;Indicação;cartao;PF;não se aplica
+540;25/07/2026;P10;1;136,90;Instagram;fiado;PF;não se aplica
+540;25/07/2026;P11;1;73,90;Instagram;fiado;PF;não se aplica
+541;28/07/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+541;28/07/2026;P12;1;119,00;Instagram;pix;PF;não se aplica
+542;29/07/2026;P13;1;49,90;WhatsApp;cartao;PF;não se aplica
+543;01/08/2026;P13;1;49,90;WhatsApp;dinheiro;PF;não se aplica
+543;01/08/2026;P04;2;34,90;WhatsApp;dinheiro;PF;não se aplica
+544;01/08/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+545;01/08/2026;P11;1;73,90;Feira local;pix;PF;não se aplica
+545;01/08/2026;P02;1;159,90;Feira local;pix;PF;não se aplica
+546;01/08/2026;P05;1;67,90;Feira local;pix;PF;não se aplica
+547;01/08/2026;P02;1;159,90;Feira local;pix;PF;não se aplica
+548;01/08/2026;P13;1;49,90;Feira local;pix;PF;não se aplica
+549;01/08/2026;P07;3;14,90;Feira local;dinheiro;PF;não se aplica
+550;02/08/2026;P06;1;62,90;WhatsApp;cartao;PF;não se aplica
+550;02/08/2026;P02;2;159,90;WhatsApp;cartao;PF;não se aplica
+551;06/08/2026;P08;2;79,90;Encomenda presencial;pix;PF;não se aplica
+552;07/08/2026;P13;1;49,90;Instagram;pix;PF;não se aplica
+553;08/08/2026;P14;1;206,90;Instagram;pix;PF;não se aplica
+553;08/08/2026;P04;1;34,90;Instagram;pix;PF;não se aplica
+554;09/08/2026;P03;6;24,90;Indicação;cartao;PF;não se aplica
+555;10/08/2026;P12;2;119,00;Indicação;dinheiro;PF;não se aplica
+556;10/08/2026;P07;3;14,90;Encomenda presencial;pix;PF;não se aplica
+556;10/08/2026;P06;1;62,90;Encomenda presencial;pix;PF;não se aplica
+557;12/08/2026;P08;1;79,90;WhatsApp;fiado;PF;não se aplica
+558;13/08/2026;P05;1;67,90;Instagram;dinheiro;PF;não se aplica
+559;15/08/2026;P14;1;206,90;Indicação;pix;PF;não se aplica
+560;15/08/2026;P04;2;34,90;Feira local;dinheiro;PF;não se aplica
+561;17/08/2026;P07;2;14,90;Instagram;pix;PF;não se aplica
+562;17/08/2026;P02;1;159,90;Instagram;dinheiro;PF;não se aplica
+563;28/08/2026;P13;1;49,90;WhatsApp;fiado;PF;não se aplica
+564;29/08/2026;P13;1;49,90;Indicação;cartao;PF;não se aplica
+564;29/08/2026;P03;4;24,90;Indicação;cartao;PF;não se aplica
+565;02/09/2026;P14;1;206,90;WhatsApp;pix;PF;não se aplica
+566;04/09/2026;P09;1;44,90;WhatsApp;pix;PF;não se aplica
+566;04/09/2026;P10;1;136,90;WhatsApp;pix;PF;não se aplica
+567;05/09/2026;P13;1;49,90;WhatsApp;dinheiro;PF;não se aplica
+568;05/09/2026;P13;1;49,90;Feira local;cartao;PF;não se aplica
+569;05/09/2026;P08;1;79,90;Feira local;cartao;PF;não se aplica
+570;05/09/2026;P08;1;79,90;Feira local;pix;PF;não se aplica
+571;05/09/2026;P07;2;14,90;Feira local;pix;PF;não se aplica
+572;05/09/2026;P14;2;206,90;Feira local;dinheiro;PF;não se aplica
+573;05/09/2026;P09;1;44,90;Feira local;pix;PF;não se aplica
+573;05/09/2026;P08;1;79,90;Feira local;pix;PF;não se aplica
+574;05/09/2026;P03;2;24,90;Feira local;pix;PF;não se aplica
+574;05/09/2026;P04;1;34,90;Feira local;pix;PF;não se aplica
+575;06/09/2026;P03;3;24,90;Indicação;pix;PF;não se aplica
+576;07/09/2026;P02;2;159,90;WhatsApp;pix;PF;não se aplica
+577;09/09/2026;P04;1;34,90;Indicação;cartao;PJ;emitida
+578;09/09/2026;P12;1;119,00;Encomenda presencial;fiado;PF;não se aplica
+578;09/09/2026;P09;1;44,90;Encomenda presencial;fiado;PF;não se aplica
+579;10/09/2026;P03;2;24,90;Instagram;pix;PJ;emitida
+579;10/09/2026;P07;3;14,90;Instagram;pix;PJ;emitida
+580;12/09/2026;P07;3;14,90;WhatsApp;pix;PF;não se aplica
+580;12/09/2026;P13;2;49,90;WhatsApp;pix;PF;não se aplica
+581;13/09/2026;P01;1;102,90;Instagram;pix;PF;não se aplica
+581;13/09/2026;P12;1;119,00;Instagram;pix;PF;não se aplica
+582;14/09/2026;P06;1;62,90;WhatsApp;pix;PF;não se aplica
+582;14/09/2026;P07;2;14,90;WhatsApp;pix;PF;não se aplica
+583;15/09/2026;P11;1;73,90;Instagram;dinheiro;PF;não se aplica
