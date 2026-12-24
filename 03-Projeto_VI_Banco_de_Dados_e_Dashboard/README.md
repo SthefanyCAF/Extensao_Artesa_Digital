@@ -41,3 +41,35 @@ flowchart LR
 | 4. Painel | Uma coluna, letra grande, filtro de período; versão em imagem para uso sem internet; guia para refazer no Power BI | [`03-Dashboard/`](./03-Dashboard/guia_power_bi.md) |
 | 5. Capacitação e feedback | Roteiro de 60 a 75 minutos no celular, guia rápido de uma página, formulários e diário de campo | [`04-Capacitacao_e_Feedback/`](./04-Capacitacao_e_Feedback/plano_da_capacitacao.md) |
 
+## Limite do MEI e as notas fiscais (sugestão da comunidade)
+
+O MEI só pode faturar **R$ 81.000,00 por ano** (2025 e 2026). Uma pessoa da comunidade, no post do Projeto IV, lembrou que o limite tem **faixas de tolerância** e que **a receita deve bater com as notas fiscais emitidas** (vendas para empresas exigem nota). Esta é a primeira parte do projeto depois da sugestão, e ela entrou no banco:
+
+- A view **`vw_limite_mei`** mostra o acumulado do ano, a **projeção** pelo ritmo atual e um **semáforo com a consequência de cada faixa**: até 70% (verde), 70 a 90% (amarelo), 90 a 100% (laranja), até 20% acima do limite (sai do MEI no ano seguinte e paga a diferença no DAS de janeiro) e mais de 20% acima (desenquadramento retroativo a 1º de janeiro).
+- A tabela **Vendas** ganhou **`tipo_cliente`** (PF ou PJ) e **`nota_fiscal`** (emitida, pendente ou não se aplica), e a view **`vw_notas_pendentes`** lista o que falta emitir.
+- Os dados fictícios respeitam o teto por uma **trava automática** no gerador.
+
+Regras, fontes e a observação de que **não substitui o contador**: [`01-Projeto_IV_Excel/Docs/LIMITE_MEI.md`](../01-Projeto_IV_Excel/Docs/LIMITE_MEI.md).
+
+## Ressalvas do professor
+
+O relatório do Projeto V apontou: atuação pouco estruturada, falta de métricas claras, metodologia de feedback, reflexão crítica e escalabilidade. O mapa de onde cada uma é tratada está em [`Docs/RESSALVAS_DO_PROFESSOR.md`](./Docs/RESSALVAS_DO_PROFESSOR.md); os principais documentos são [`CRONOGRAMA_E_RECURSOS.md`](./Docs/CRONOGRAMA_E_RECURSOS.md), [`INDICADORES_DE_AVALIACAO.md`](./Docs/INDICADORES_DE_AVALIACAO.md) e [`REFLEXAO_CRITICA.md`](./Docs/REFLEXAO_CRITICA.md).
+
+## Estrutura da pasta
+
+```text
+03-Projeto_VI_Banco_de_Dados_e_Dashboard/
+├── README.md                          # Esta página
+├── requirements.txt                   # pandas (e, opcionais, matplotlib e playwright)
+├── 01-Diagnostico/                    # As 4 perguntas, as limitações e os requisitos
+├── 02-Banco_de_Dados/                 # Modelagem (diagrama e dicionário) e migração
+├── 03-Dashboard/                      # Guia do Power BI e o painel em HTML para celular
+├── 04-Capacitacao_e_Feedback/         # Roteiro, guia rápido de uma página, formulários e diário
+├── Banco/sql/                         # schema.sql, views.sql e consultas de exemplo (artesa.db é gerado, não versionado)
+├── Src/                               # Gerador de dados, criação do banco, migração, conferência, registro de venda, painel e gráficos
+├── Tests/                             # 25 testes automáticos
+├── Dados_Ficticios/                   # "Planilhas" de origem (CSV) e gabarito
+├── Exports_PowerBI/                   # CSV prontos para importar no Power BI
+└── Docs/                              # Cronograma, indicadores, reflexão, ressalvas, passo a passo e imagens
+```
+
