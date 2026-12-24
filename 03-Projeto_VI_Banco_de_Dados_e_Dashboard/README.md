@@ -131,3 +131,16 @@ Coluna única, fonte mínima de 16 px, seletor de período no topo. Abre no nave
 
 Detalhes e leitura crítica: [`Docs/INDICADORES_DE_AVALIACAO.md`](./Docs/INDICADORES_DE_AVALIACAO.md).
 
+## Limitações e evidências
+
+**Evidências.** O repositório não guarda fotos nem relatos reais. O que existe aqui: o **código** que gera, migra e confere os dados; o **painel** (HTML e imagem); os **testes**; os **documentos** de cronograma, capacitação e indicadores. No projeto real, a evidência visual da capacitação é uma fotografia, e o uso do dia a dia ficou registrado no **diário de campo** e nos **formulários** (privados).
+
+**Limitações** (detalhes em [`Docs/REFLEXAO_CRITICA.md`](./Docs/REFLEXAO_CRITICA.md)):
+- **A manutenção do banco ainda depende de quem desenvolve.** A autonomia plena não foi alcançada; é o tema do Projeto VII.
+- O **estoque de materiais não baixa sozinho** quando uma venda é registrada.
+- O painel depende de **internet** no momento da consulta; a imagem estática funciona sem ela, mas **não é interativa e fica desatualizada**.
+- Cerca de **10 semanas** é pouco para ver efeito no faturamento; por isso o faturamento não é indicador.
+- **Dados fictícios:** o repositório demonstra o **método**; os resultados de campo estão no relatório privado.
+- A **sobra estimada** por peça mistura preços antigos de venda com o custo de hoje. Para decidir preço, use a **margem atual**.
+- O **painel em HTML é uma réplica** do painel do Power BI; o `.pbix` não é versionado (regra do repositório).
+
