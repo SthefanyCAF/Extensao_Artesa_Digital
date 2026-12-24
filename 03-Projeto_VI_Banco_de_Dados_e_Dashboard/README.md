@@ -95,3 +95,39 @@ Esperado, em ordem:
 O passo a passo completo (com o Power BI e o registro de uma venda nova) está em [`Docs/COMO_CONSTRUIR_O_BANCO_E_O_PAINEL.md`](./Docs/COMO_CONSTRUIR_O_BANCO_E_O_PAINEL.md).
 *Os dados continuam os dos capítulos IV e V: o gerador do capítulo V ganhou um parâmetro opcional (`ate`) para a simulação continuar até 17/09/2026. Sem ele, os arquivos do capítulo V saem idênticos.*
 
+## Resultados da demonstração (dados fictícios)
+
+### O painel
+Coluna única, fonte mínima de 16 px, seletor de período no topo. Abre no navegador do celular, **sem internet** e sem instalar nada ([`painel_celular.html`](./03-Dashboard/painel_celular.html)); a imagem abaixo é a **versão estática** (ano de 2026) para consultar sem conexão.
+
+<p align="center"><img src="./Docs/imagens/painel_celular.png" alt="Painel do ateliê no celular, em coluna única" width="320"></p>
+
+### As quatro perguntas e as respostas do banco
+
+| Pergunta | Resposta (de jan/2025 a 15/09/2026) | *View* |
+|---|---|---|
+| **Quanto eu faturo?** | R$ **61.550,80** em **583 pedidos** (ticket médio R$ 105,58). Melhor mês: maio de 2025, R$ 4.257,10 | `vw_faturamento_mensal` |
+| **O que mais vendo?** | **Chaveiro de crochê** (250 un.), depois o sousplat (230 un.) e o gorro (105 un.). Quem mais **fatura** é a manta de bebê (R$ 10.180,80) | `vw_produto_ranking` |
+| **De onde vêm as vendas?** (desde 10/04/2026) | **WhatsApp 29,7%**, feira local 23,5%, Instagram 21,7%, indicação 18,0% e encomenda presencial 7,1%. **Canais digitais somam 51,4%** de R$ 17.920,40 em 155 pedidos | `vw_origem_vendas` |
+| **Qual peça dá mais lucro?** | **Jogo de porta-copos** tem a maior margem (**43,9%**). **8 de 14** peças estão na meta de 20%; as **bolsas** continuam abaixo do custo (pequena −8,9%, grande −11,4%), como o capítulo V já indicava | `vw_margem_produto` |
+
+![Margem por peça](./Docs/imagens/grafico_margem_produtos.png)
+
+### Limite do MEI
+- 2025: R$ 36.945,70 (**45,6%** do limite de R$ 81.000,00).
+- 2026 até 15/09: R$ 24.605,10 (**30,4%**); no ritmo atual, o ano fecha perto de R$ 34.809,54 (**43,0%**). Faixa **VERDE**.
+- **2 pedidos para empresa (PJ) estão com a nota fiscal pendente** (R$ 206,90 e R$ 194,10), dos 9 pedidos PJ registrados desde 25/04/2026.
+
+![Limite do MEI em 2026](./Docs/imagens/grafico_limite_mei_2026.png)
+
+### Os indicadores (valores de demonstração)
+
+| Indicador | Meta | Exemplo fictício |
+|---|---|---|
+| Redução do tempo de controle manual | ≥ 30% | 3,0 h → 1,8 h por semana (**−40%**) |
+| Uso autônomo do painel | Navega sozinha | **4 de 5** tarefas sozinha (registrar venda, com apoio) |
+| Satisfação | Nota ≥ 4 | **4** |
+| Integridade da migração | 100% conferidos | **816 registros, 0 divergências** (medido de verdade, sobre os dados fictícios) |
+
+Detalhes e leitura crítica: [`Docs/INDICADORES_DE_AVALIACAO.md`](./Docs/INDICADORES_DE_AVALIACAO.md).
+
