@@ -167,4 +167,6 @@ Detalhes e leitura crítica: [`Docs/INDICADORES_DE_AVALIACAO.md`](./Docs/INDICAD
 
 ## Autora
 Feita por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
-LinkedIn: <https://www.linkedin.com/in/sthefanycaf/> · GitHub: <https://github.com/SthefanyCAF>
+
+· LinkedIn: <https://www.linkedin.com/in/sthefanycaf/>
+· GitHub: <https://github.com/SthefanyCAF>
