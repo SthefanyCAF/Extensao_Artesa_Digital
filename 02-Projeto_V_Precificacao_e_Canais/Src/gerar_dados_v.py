@@ -141,7 +141,13 @@ def calcular_precos(custos_medios, precos_atuais):
     return out
 
 
-def simular_v(semente):
+def simular_v(semente, ate=None):
+    """Simula o histórico e o monitoramento do capítulo V.
+
+    `ate` (opcional, usado pelo capítulo VI): continua a simulação depois dos 15 dias de monitoramento, até essa data,
+    com os preços novos e a origem de cada venda registrada. É uma 3ª fase que roda DEPOIS das anteriores: com `ate=None`
+    (padrão) nada muda e os arquivos do capítulo V saem idênticos.
+    """
     est, ult_pedido, vendas_iv = estoque_inicial_v()
     rng = random.Random(semente + DESLOCAMENTO_SEMENTE)
     estoque = dict(est)
@@ -267,9 +273,49 @@ def simular_v(semente):
         if G4.dia_de_feira(d):
             tempo.append({"data": d, "canal": "Feira local", "minutos": 240})
         d += timedelta(days=1)
-    return {"hist_vendas": hist_vendas, "hist_compras": hist_compras, "hist_desp": hist_desp,
-            "mon_vendas": mon_vendas, "tempo": tempo, "custos_medios": custos_medios, "calc": calc,
-            "vendas_iv": vendas_iv}
+    resultado = {"hist_vendas": hist_vendas, "hist_compras": hist_compras, "hist_desp": hist_desp,
+                 "mon_vendas": mon_vendas, "tempo": tempo, "custos_medios": custos_medios, "calc": calc,
+                 "vendas_iv": vendas_iv}
+    if ate is not None:
+        resultado.update(_fase_vi(rng, rodar, vendas, compras, despesas, estoque, cartao_mes, linhas_mes, precos_novos, ate))
+    return resultado
+
+
+def _fase_vi(rng, rodar, vendas, compras, despesas, estoque, cartao_mes, linhas_mes, precos_novos, ate):
+    """3ª fase (capítulo VI): de 25/04/2026 até `ate`, com preços novos e origem registrada em todas as vendas."""
+    n0 = len(vendas)
+    rodar(MON_FIM + timedelta(days=1), ate, precos_novos, True, 1.0)
+    novas = vendas[n0:]
+    pedidos_online = sorted({v["pedido"] for v in novas if v["origem"] is None})
+    pool = []
+    while len(pool) < len(pedidos_online):
+        ciclo = ["WhatsApp"] * 4 + ["Instagram"] * 3 + ["Indicação"] * 2 + ["Encomenda presencial"]
+        rng.shuffle(ciclo)
+        pool += ciclo
+    origem_ped = dict(zip(pedidos_online, pool))
+    for v in novas:
+        if v["origem"] is None:
+            v["origem"] = origem_ped[v["pedido"]]
+    # despesas recorrentes que o capítulo V ainda não tinha (abril em diante, até `ate`)
+    d = date(2026, 4, 1)
+    while d <= ate:
+        ano, mes = d.year, d.month
+        for dia, cat, val in ((5, "Internet e celular", 64.90), (20, "DAS MEI", DAS_2026)):
+            quando = date(ano, mes, dia)
+            if MON_FIM < quando <= ate:
+                despesas.append({"data": quando, "categoria": cat, "valor": val})
+        fim_mes = G4.ultimo_dia(ano, mes)
+        if fim_mes <= ate:
+            if linhas_mes.get((ano, mes)):
+                despesas.append({"data": fim_mes, "categoria": "Embalagem", "valor": round(0.9 * linhas_mes[(ano, mes)], 2)})
+            if cartao_mes.get((ano, mes)):
+                despesas.append({"data": fim_mes, "categoria": "Taxa de maquininha", "valor": round(0.032 * cartao_mes[(ano, mes)], 2)})
+        if (ano, mes) == (2026, 8) and date(2026, 8, 10) <= ate:
+            despesas.append({"data": date(2026, 8, 10), "categoria": "Divulgação", "valor": round(rng.uniform(25, 40), 2)})
+        d = date(ano + (mes == 12), mes % 12 + 1, 1)
+    despesas.sort(key=lambda x: (x["data"], x["categoria"]))
+    return {"vi_vendas": novas, "todas_compras": list(compras), "todas_despesas": list(despesas),
+            "estoque_final": dict(estoque), "precos_aplicados": dict(precos_novos)}
 
 
 # ------------------------------------------------------------------ gabarito
