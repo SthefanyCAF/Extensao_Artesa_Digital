@@ -12,7 +12,7 @@
 ```mermaid
 flowchart LR
     IV["IV: Planilhas Excel<br/>(estoque e finanças)"] --> V["V: Precificação, catálogo<br/>e canais digitais"]
-    V --> VI["VI: Banco de dados SQLite<br/>+ painel no Power BI"]
+    V --> VI["VI: Banco de dados SQLite<br/>+ painel para celular"]
     VI --> K["VII e VIII: kit replicável<br/>para um grupo de empreendedoras"]
 ```
 
@@ -20,7 +20,7 @@ flowchart LR
 |---|---|---|---|
 | IV | Digitalização do controle de estoque e das finanças em Excel | Diagnóstico, planilha personalizada, capacitação e análise, com acompanhamento do limite anual do MEI | ✅ Publicado em [`01-Projeto_IV_Excel/`](./01-Projeto_IV_Excel) |
 | V | Precificação estratégica, catálogo digital, WhatsApp Business e Instagram | Calculadora de preços, catálogo e monitoramento da origem das vendas | ✅ Publicado em [`02-Projeto_V_Precificacao_e_Canais/`](./02-Projeto_V_Precificacao_e_Canais) |
-| VI | Banco de dados e painel interativo | SQLite, Python e Power BI com layout para celular | 🔜 Planejado |
+| VI | Banco de dados e painel interativo | SQLite e Python para migrar as planilhas, painel para celular (guia e arquivos para o Power BI) e acompanhamento do limite do MEI e das notas fiscais | ✅ Publicado em [`03-Projeto_VI_Banco_de_Dados_e_Dashboard/`](./03-Projeto_VI_Banco_de_Dados_e_Dashboard) |
 | VII e VIII | Kit replicável e formação de multiplicadoras | Escalar para um grupo de empreendedoras e avaliar o impacto no longo prazo | 🔜 Planejado (próximo semestre) |
 
 Cada capítulo é uma pasta numerada, com README próprio (objetivo, etapas, resultados da demonstração, limitações, o que aprendi e como reproduzir), no mesmo padrão do portfólio.
@@ -38,13 +38,14 @@ Extensao_Artesa_Digital/
 ├── README.md                  # Esta página
 ├── .gitignore                 # Protege dados reais, documentos da participante e credenciais
 ├── 01-Projeto_IV_Excel/       # Capítulo IV: planilhas de estoque e finanças (Excel)
-└── 02-Projeto_V_Precificacao_e_Canais/   # Capítulo V: precificação, catálogo e canais digitais
+├── 02-Projeto_V_Precificacao_e_Canais/   # Capítulo V: precificação, catálogo e canais digitais
+└── 03-Projeto_VI_Banco_de_Dados_e_Dashboard/   # Capítulo VI: banco SQLite, migração e painel para celular
 ```
 
-Novos capítulos entram como pastas `03-...`, `04-...` e assim por diante.
+Novos capítulos entram como pastas `04-...`, `05-...` e assim por diante.
 
 ## Tecnologias
-Microsoft Excel, Python 3, WhatsApp Business e Instagram, SQLite e Power BI (nos capítulos seguintes), CSV, Mermaid e Git/GitHub.
+Microsoft Excel, Python 3, WhatsApp Business e Instagram, SQLite, pandas, HTML/JavaScript (painel para celular) e Power BI (guia e CSV), CSV, Mermaid e Git/GitHub.
 
 ## Autora
 
