@@ -1,0 +1,4 @@
+# Projeto VI (dados fictícios). Python 3.9+ e SQLite 3.25+ (já vem com o Python).
+pandas>=2.0          # migração das planilhas para o banco
+matplotlib>=3.7      # gráficos do README (opcional)
+playwright>=1.40     # só para gerar a imagem estática do painel (opcional; depois: python -m playwright install chromium)
