@@ -144,3 +144,27 @@ Detalhes e leitura crítica: [`Docs/INDICADORES_DE_AVALIACAO.md`](./Docs/INDICAD
 - A **sobra estimada** por peça mistura preços antigos de venda com o custo de hoje. Para decidir preço, use a **margem atual**.
 - O **painel em HTML é uma réplica** do painel do Power BI; o `.pbix` não é versionado (regra do repositório).
 
+## O que aprendi
+
+- **Começar pelas perguntas.** Um painel nasce das perguntas de quem decide, não dos dados que existem. Quatro perguntas viraram quatro *views*.
+- **O banco protege o dado.** Regras no próprio banco (chave estrangeira, lista de canais, valor positivo) pegam erros que a planilha deixava passar. E um **teste que estraga o banco de propósito** mostra que o conferidor funciona.
+- **Conferir a migração, de verdade.** "Migrei" não basta: 816 registros comparados linha a linha, por outro caminho, é o que dá segurança.
+- **A solução se molda a quem usa.** Celular, letra grande, uma coluna e uma imagem para quando falta internet pesaram mais do que o gráfico mais bonito.
+- **Ouvir a comunidade melhora o projeto.** A dica sobre as faixas do MEI e as notas fiscais virou semáforo, dois campos e um aviso.
+- **Dizer o que ainda não está pronto.** A manutenção depende de mim: escrevi isso no README, não escondi.
+
+## Próximos passos
+1. **Projetos VII e VIII:** levar o modelo a um **grupo de 2 a 4 empreendedoras** ou a uma associação, com manutenção mais simples (um formulário no lugar da linha de comando) e comparação de resultados.
+2. Baixar o **estoque** automaticamente ao registrar uma venda (ficha técnica no banco).
+3. Guardar **compras e despesas** no banco, para o painel mostrar o resultado do mês.
+4. Medir o **tempo** com cronômetro em uma semana real, antes e depois.
+
+## Referências
+- Documentação do SQLite: <https://www.sqlite.org/docs.html>
+- Documentação do pandas: <https://pandas.pydata.org/docs/>
+- Documentação do Power BI (medidas DAX e layout de telefone): <https://learn.microsoft.com/power-bi/>
+- Limite do MEI e DAS: ver [`LIMITE_MEI.md`](../01-Projeto_IV_Excel/Docs/LIMITE_MEI.md) (Lei Complementar 123/2006 e Portal do Empreendedor).
+
+## Autora
+Feita por **Sthéfany Ferreira**, em transição para Engenharia de Dados.
+LinkedIn: <https://www.linkedin.com/in/sthefanycaf/> · GitHub: <https://github.com/SthefanyCAF>
