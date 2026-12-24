@@ -1,0 +1,295 @@
+{
+ "periodo": {
+  "inicio": "2025-01-01",
+  "fim": "2026-09-17"
+ },
+ "contagens": {
+  "vendas_linhas": 768,
+  "pedidos": 583,
+  "produtos": 14,
+  "materiais": 11,
+  "compras": 144,
+  "despesas": 111,
+  "feedback_linhas": 14,
+  "vendas_com_origem": 208
+ },
+ "faturamento_total": 61550.8,
+ "faturamento_por_ano": {
+  "2025": 36945.7,
+  "2026": 24605.1
+ },
+ "mensal": {
+  "2025-01": {
+   "faturamento": 1735.7,
+   "pedidos": 18
+  },
+  "2025-02": {
+   "faturamento": 2018.5,
+   "pedidos": 22
+  },
+  "2025-03": {
+   "faturamento": 2079.4,
+   "pedidos": 20
+  },
+  "2025-04": {
+   "faturamento": 2272.8,
+   "pedidos": 27
+  },
+  "2025-05": {
+   "faturamento": 4257.1,
+   "pedidos": 41
+  },
+  "2025-06": {
+   "faturamento": 3589.0,
+   "pedidos": 31
+  },
+  "2025-07": {
+   "faturamento": 3523.9,
+   "pedidos": 28
+  },
+  "2025-08": {
+   "faturamento": 3592.4,
+   "pedidos": 30
+  },
+  "2025-09": {
+   "faturamento": 2389.3,
+   "pedidos": 22
+  },
+  "2025-10": {
+   "faturamento": 4006.4,
+   "pedidos": 42
+  },
+  "2025-11": {
+   "faturamento": 3506.0,
+   "pedidos": 34
+  },
+  "2025-12": {
+   "faturamento": 3975.2,
+   "pedidos": 38
+  },
+  "2026-01": {
+   "faturamento": 1748.6,
+   "pedidos": 21
+  },
+  "2026-02": {
+   "faturamento": 1645.5,
+   "pedidos": 17
+  },
+  "2026-03": {
+   "faturamento": 2158.0,
+   "pedidos": 25
+  },
+  "2026-04": {
+   "faturamento": 2943.3,
+   "pedidos": 30
+  },
+  "2026-05": {
+   "faturamento": 4026.3,
+   "pedidos": 37
+  },
+  "2026-06": {
+   "faturamento": 3299.2,
+   "pedidos": 28
+  },
+  "2026-07": {
+   "faturamento": 3398.6,
+   "pedidos": 31
+  },
+  "2026-08": {
+   "faturamento": 2863.4,
+   "pedidos": 22
+  },
+  "2026-09": {
+   "faturamento": 2522.2,
+   "pedidos": 19
+  }
+ },
+ "ranking": {
+  "P04": {
+   "unidades": 76,
+   "faturamento": 2652.4,
+   "custo_producao": 18.69,
+   "sobra": 1165.72
+  },
+  "P10": {
+   "unidades": 28,
+   "faturamento": 3476.2,
+   "custo_producao": 128.45,
+   "sobra": -207.32
+  },
+  "P01": {
+   "unidades": 43,
+   "faturamento": 3930.7,
+   "custo_producao": 109.45,
+   "sobra": -873.98
+  },
+  "P07": {
+   "unidades": 250,
+   "faturamento": 3725.0,
+   "custo_producao": 8.97,
+   "sobra": 1389.15
+  },
+  "P03": {
+   "unidades": 230,
+   "faturamento": 5727.0,
+   "custo_producao": 17.74,
+   "sobra": 1503.5
+  },
+  "P14": {
+   "unidades": 52,
+   "faturamento": 10180.8,
+   "custo_producao": 159.19,
+   "sobra": 1648.39
+  },
+  "P09": {
+   "unidades": 63,
+   "faturamento": 2828.7,
+   "custo_producao": 34.75,
+   "sobra": 568.85
+  },
+  "P08": {
+   "unidades": 46,
+   "faturamento": 3675.4,
+   "custo_producao": 60.27,
+   "sobra": 811.05
+  },
+  "P06": {
+   "unidades": 71,
+   "faturamento": 4041.9,
+   "custo_producao": 49.2,
+   "sobra": 447.73
+  },
+  "P13": {
+   "unidades": 105,
+   "faturamento": 5239.5,
+   "custo_producao": 38.18,
+   "sobra": 1099.35
+  },
+  "P12": {
+   "unidades": 32,
+   "faturamento": 3808.0,
+   "custo_producao": 79.91,
+   "sobra": 1155.54
+  },
+  "P05": {
+   "unidades": 51,
+   "faturamento": 3102.9,
+   "custo_producao": 52.83,
+   "sobra": 330.87
+  },
+  "P11": {
+   "unidades": 45,
+   "faturamento": 3046.5,
+   "custo_producao": 67.22,
+   "sobra": -54.51
+  },
+  "P02": {
+   "unidades": 42,
+   "faturamento": 6115.8,
+   "custo_producao": 174.07,
+   "sobra": -1348.09
+  }
+ },
+ "produto_mais_vendido": "P07",
+ "produto_mais_lucrativo": "P14",
+ "origem": {
+  "Encomenda presencial": {
+   "pedidos": 11,
+   "faturamento": 1281.0,
+   "pct": 0.071483
+  },
+  "Feira local": {
+   "pedidos": 43,
+   "faturamento": 4214.8,
+   "pct": 0.235196
+  },
+  "Indicação": {
+   "pedidos": 22,
+   "faturamento": 3220.0,
+   "pct": 0.179683
+  },
+  "Instagram": {
+   "pedidos": 34,
+   "faturamento": 3880.0,
+   "pct": 0.216513
+  },
+  "WhatsApp": {
+   "pedidos": 45,
+   "faturamento": 5324.6,
+   "pct": 0.297125
+  }
+ },
+ "mei": {
+  "limite": 81000.0,
+  "acumulado_2026": 24605.1,
+  "pct_2026": 0.303767,
+  "projecao_2026_ritmo_do_ano": 34809.54,
+  "pct_projecao": 0.429747,
+  "total_2025": 36945.7,
+  "maior_mes": 4257.1
+ },
+ "notas_fiscais": {
+  "pedidos_pj": 9,
+  "pedidos_com_nota_pendente": [
+   488,
+   515
+  ]
+ },
+ "estoque_abaixo_do_minimo": [],
+ "materiais": {
+  "M01": {
+   "custo_unitario": 30.5969,
+   "qtd_estoque": 4.0
+  },
+  "M02": {
+   "custo_unitario": 15.1578,
+   "qtd_estoque": 3.0
+  },
+  "M03": {
+   "custo_unitario": 9.2928,
+   "qtd_estoque": 5.0
+  },
+  "M04": {
+   "custo_unitario": 22.5675,
+   "qtd_estoque": 1.25
+  },
+  "M05": {
+   "custo_unitario": 0.905,
+   "qtd_estoque": 18.0
+  },
+  "M06": {
+   "custo_unitario": 3.2386,
+   "qtd_estoque": 11.0
+  },
+  "M07": {
+   "custo_unitario": 12.2408,
+   "qtd_estoque": 3.0
+  },
+  "M08": {
+   "custo_unitario": 18.3743,
+   "qtd_estoque": 2.1
+  },
+  "M09": {
+   "custo_unitario": 4.472,
+   "qtd_estoque": 5.0
+  },
+  "M10": {
+   "custo_unitario": 0.8029,
+   "qtd_estoque": 30.0
+  },
+  "M11": {
+   "custo_unitario": 11.235,
+   "qtd_estoque": 12.5
+  }
+ },
+ "indicadores": {
+  "horas_antes": 3.0,
+  "horas_depois": 1.8,
+  "reducao_tempo": 0.4,
+  "media_escala_antes": 1.75,
+  "media_escala_depois": 4.0,
+  "satisfacao": 4,
+  "tarefas_sozinha": 4,
+  "tarefas_total": 5
+ }
+}
